@@ -3,5 +3,4 @@
 Everything I want to keep is here.
 
 ### Characters
-
-abc
+_Ελληνικα_ ΑΒΓΔΕΖΗΙΘΚΛΜΝΗΞΟΠΡΣΤΥΦΧΨΩαβγδεζηιθκλμνξοπρζτυφχψω
