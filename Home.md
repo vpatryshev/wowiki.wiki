@@ -1,14 +1,19 @@
+
+***
 # Wowiki
 
 Everything I want to keep is here.
 
 ### Characters
-- *Ελληνικα* ΑΒΓΔΕΖΗΙΘΚΛΜΝΗΞΟΠΡΣΤΥΦΧΨΩαβγδεζηιθκλμνξοπρζτυφχψω
-- *wide ones* 𝟘𝟙𝟚𝟛𝟜𝟝𝟞𝟟𝟠𝟡ℂℕℙQℝℤ
-- *other languages* ѢѣёЎў¿¡א
-- *numbers and measures* ¼½∞°
-- *logic* ⊤⊥⊣⊢⊨—∀∃∧∨→¬≡
-- *arrows* ↣ ↠ ↔ ⇸ ↠ ⇻ ⇒ ↦ ⇔ → ⇁ ← ↔ ↖ ↗ ↘ ↙ ↓ ↑ ⇑ 
-- *sets and functions* ∅⊆⊂∉∈∘×
-- *relations* ≡≠≺↔≅∩∪
-- *Z-notation* ▷ ◁ ⩤ ⩥ ≥ ≤  ≘   ⟨⟩ ◠ •  · ⨁
+| Topic | Chars |
+| ----------- | ----------- |
+| *Ελληνικα* | ΑΒΓΔΕΖΗΙΘΚΛΜΝΗΞΟΠΡΣΤΥΦΧΨΩ αβγδεζηιθκλμνξοπρζτυφχψω | 
+|  *wide ones* | 𝟘𝟙𝟚𝟛𝟜𝟝𝟞𝟟𝟠𝟡 𝔸𝔹ℂ𝔻𝔼𝔽𝔾ℍ𝕀𝕁𝕂𝕃𝕄ℕ𝕆ℙℚℝ𝕊𝕋𝕌𝕍𝕎𝕏𝕐ℤ | 
+|  *other languages* | ѢѣёЎў ¿¡ א | 
+|  *numbers and measures* | ¼½ ∞ ° | 
+|  *logic* | ⊤⊥ ⊣⊢⊨ — ∀∃ ∧∨→ ¬ ≡ | 
+|  *arrows* | ↣ ↠ ↔ ⇸ ↠ ⇻ ⇒ ↦ ⇔ → ⇁ ← ↔ ↖ ↗ ↘ ↙ ↓ ↑ ⇑ | 
+|  *sets and functions* | ∅⊆⊂∉∈∘× | 
+|  *relations* | ≡≠≺↔≅∩∪ | 
+|  *Z-notation* | ▷ ◁ ⩤ ⩥ ≥ ≤  ≘   ⟨⟩ ◠ •  · ⨁ | 
+| *Emoticons* |  😀😠😡😢🙏🆗👍|
