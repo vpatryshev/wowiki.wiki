@@ -12,7 +12,7 @@ Everything I want to keep is here.
 |  *other languages* | ѢѣёЎў ¿¡ א | 
 |  *numbers and measures* | ¼½ ∞ ° | 
 |  *logic* | ⊤⊥ ⊣⊢⊨ — ∀∃ ∧∨→ ¬ ≡ | 
-|  *arrows* | ↣ ↠ ↔ ⇸ ↠ ⇻ ⇒ ↦ ⇔ → ⇁ ← ↔ ↖ ↗ ↘ ↙ ↓ ↑ ⇑ | 
+|  *arrows* | ↣ ↠ ↔ ⇸ ↠ ⇻ ⇒ ↦ ⇔ → ⇁ ← ↔ ↖ ↗ ↘ ↙ ↓ ↑ ⇑  [more](http://xahlee.info/comp/unicode_arrows.html) |
 |  *sets and functions* | ∅⊆⊂∉∈∘× | 
 |  *relations* | ≡≠≺↔≅∩∪ | 
 |  *Z-notation* | ▷ ◁ ⩤ ⩥ ≥ ≤  ≘   ⟨⟩ ◠ •  · ⨁ | 
