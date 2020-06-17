@@ -21,33 +21,32 @@ Everything I want to keep is here.
 ### Links
 
 #### Internets
-[set up https on aws](https://hackernoon.com/how-to-set-up-https-for-your-domain-on-aws-8f771686603d)
-[akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
+- [set up https on aws](https://hackernoon.com/how-to-set-up-https-for-your-domain-on-aws-8f771686603d)
+- [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
 
 #### Scala
-[Generalized Type Constraints in Scala](https://blog.bruchez.name/2015/11/generalized-type-constraints-in-scala.html)
-[Scala Generalized Type constraints](https://herringtondarkholme.github.io/2014/09/30/scala-operator/)
-[Implicit Design Patterns in Scala](https://www.lihaoyi.com/post/ImplicitDesignPatternsinScala.html)
-[Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
-[What do <:<, <%<, and =:= mean in Scala 2.8, and where are they documented?](https://stackoverflow.com/questions/3427345/what-do-and-mean-in-scala-2-8-and-where-are-they-documented)
+- [Generalized Type Constraints in Scala](https://blog.bruchez.name/2015/11/generalized-type-constraints-in-scala.html)
+- [Scala Generalized Type constraints](https://herringtondarkholme.github.io/2014/09/30/scala-operator/)
+- [Implicit Design Patterns in Scala](https://www.lihaoyi.com/post/ImplicitDesignPatternsinScala.html)
+- [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
+- [What do <:<, <%<, and =:= mean in Scala 2.8, and where are they documented?](https://stackoverflow.com/questions/3427345/what-do-and-mean-in-scala-2-8-and-where-are-they-documented)
 
 #### Rust
-[Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
+- [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
 
 #### Javascript
-[JavaScript Promises: An introduction](https://web.dev/promises/)
+- [JavaScript Promises: An introduction](https://web.dev/promises/)
 
 #### FP
-[Optics by Example, book](https://leanpub.com/optics-by-example)
-[The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html?fbclid=IwAR3OOTD_vHaO9Ec5_iWozG-VZA2kA1z1CKc8_9bRIwIos4YXpu76-xoO58s)
-
-[Макеев. Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
+- [Optics by Example, book](https://leanpub.com/optics-by-example)
+- [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html?fbclid=IwAR3OOTD_vHaO9Ec5_iWozG-VZA2kA1z1CKc8_9bRIwIos4YXpu76-xoO58s)
+- [Макеев. Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
 
 #### Math, Logic
-[Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
-[Lawvere Theories and Monads](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/hyland-power-lawvere-theories-and-monads.pdf)
-[brief course](https://gumroad.com/l/lcbk02)
+- [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
+- [Lawvere Theories and Monads](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/hyland-power-lawvere-theories-and-monads.pdf)
+- [brief course](https://gumroad.com/l/lcbk02)
 
 #### Литература
-[Чуковский. "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
-[Ремарк. Триумфальная Арка](http://www.eunet.lv/library/win/INPROZ/REMARK/triumf.txt)
+- [Чуковский. "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
+- [Ремарк. Триумфальная Арка](http://www.eunet.lv/library/win/INPROZ/REMARK/triumf.txt)
