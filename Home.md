@@ -12,11 +12,12 @@ Everything I want to keep is here.
 |  *other languages* | ѢѣёЎў ¿¡ א | 
 |  *numbers and measures* | ¼½ ∞ ° | 
 |  *logic* | ⊤⊥ ⊣⊢⊨ — ∀∃ ∧∨→ ¬ ≡ | 
-|  *arrows* | ↣ ↠ ↔ ⇸ ↠ ⇻ ⇒ ↦ ⇔ → ⇁ ← ↔ ↖ ↗ ↘ ↙ ↓ ↑ ⇑  [more](http://xahlee.info/comp/unicode_arrows.html) |
-|  *sets and functions* | ∅⊆⊂∉∈∘× | 
-|  *relations* | ≡≠≺↔≅∩∪ | 
+|  *arrows* | ↣ ↠ ↔ ⇸ ↠ ⇻ ⇒ ↦ ⇔ → ⇁ ← ↔ ↖ ↗ ↘ ↙ ↓ ↑ ⇑  [more](http://xahlee.info/comp/unicode_arrows.html) [official](https://unicode-table.com/en/sets/arrows-symbols/
+) |
+|  *sets and functions* | ∅⊆⊂∉∈∘×∩∪ | 
+|  *relations* | ≡≠≺↔≅ | 
 |  *Z-notation* | ▷ ◁ ⩤ ⩥ ≥ ≤  ≘   ⟨⟩ ◠ •  · ⨁ | 
-| *Emoticons* |  😀😠😡😢🙏🆗👍|
+| *Emoticons* |  😀😠😡😢🙏🆗👍 [see also](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Facebook_like_thumb.png/897px-Facebook_like_thumb.png)|
 
 ### Links
 
