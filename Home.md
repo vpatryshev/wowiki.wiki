@@ -49,5 +49,13 @@ Everything I want to keep is here.
 - [brief course](https://gumroad.com/l/lcbk02)
 
 #### Литература
-- [Чуковский. "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
-- [Ремарк. Триумфальная Арка](http://www.eunet.lv/library/win/INPROZ/REMARK/triumf.txt)
+- [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
+- [Ремарк, Триумфальная Арка](http://www.eunet.lv/library/win/INPROZ/REMARK/triumf.txt)
+- [Чуковский, "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
+
+## Some Combinators
+- <code>ι = λf.((fS)K)</code>
+- <code>C = λfλgλx f(gx)</code> // just composition
+- <code>L = λxλf = f x x</code> // lifting (?)
+- <code>S = λcLc</code> // e.g.
+
