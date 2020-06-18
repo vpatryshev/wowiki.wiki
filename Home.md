@@ -31,6 +31,11 @@ Everything I want to keep is here.
 - [Implicit Design Patterns in Scala](https://www.lihaoyi.com/post/ImplicitDesignPatternsinScala.html)
 - [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
 - [What do <:<, <%<, and =:= mean in Scala 2.8, and where are they documented?](https://stackoverflow.com/questions/3427345/what-do-and-mean-in-scala-2-8-and-where-are-they-documented)
+- ##### Scala Mad, Tagless Final
+  - Talk1 [youtube](https://www.youtube.com/watch?v=IjrR5isbGo0), [slides](https://docs.google.com/presentation/d/13aIIeicm4r-9iorLmVBuezPnzkyh1E-bDDxuNtp8e4w/edit#slide=id.g8873dc9f6e_0_649),[code](https://github.com/hablapps/tagless-final-tutorial)
+  - Talk2, J.J.Vázquez [youtube](https://www.youtube.com/watch?v=F5hXgAcK0xk),
+[slides](https://docs.google.com/presentation/d/13aIIeicm4r-9iorLmVBuezPnzkyh1E-bDDxuNtp8e4w/edit#slide=id.g8873dc9f6e_0_649), [code](https://github.com/juanjovazquez/tagless-dotty)
+  - [Talk3](https://www.meetup.com/Scala-Programming-Madrid/events/271222433/)
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
