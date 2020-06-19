@@ -48,6 +48,7 @@ Everything I want to keep is here.
 - [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html?fbclid=IwAR3OOTD_vHaO9Ec5_iWozG-VZA2kA1z1CKc8_9bRIwIos4YXpu76-xoO58s)
 - [Макеев, Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
 - [Шевченко, О Haskell по-человечески](https://www.ohaskell.guide/pdf/ohaskell.pdf)
+- [Oleg Kiselyov, Hiromi Ishii, "Freer Monads, More Extensible Effects"](http://okmij.org/ftp/Haskell/extensible/more.pdf)
 
 #### Math, Logic
 - [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
@@ -56,11 +57,19 @@ Everything I want to keep is here.
 - [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
 - [ncatlab, Material Set Theory](https://ncatlab.org/nlab/show/material+set+theory)
 - [M.Shulman, Comparing Material and Structural Set Theories](https://arxiv.org/pdf/1808.05204.pdf)
+- [Awodey, Butz, Simpson, Streicher, "Relating first-order set theories, toposes and categories of
+classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
+- [list of first order theories](https://en.wikipedia.org/wiki/List_of_first-order_theories#Set_theories)
+- [History of Lambda-calculus and Combinatory Logic](http://www.users.waitrose.com/~hindley/SomePapers_PDFs/2006CarHin,HistlamRp.pdf)
+- [Paul Downen and Zena. M. Ariola, "A Tutorial on Computational Classical Logic and
+the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-intro.pdf)
+- [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 
 #### Литература
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
 - [Ремарк, Триумфальная Арка](http://www.eunet.lv/library/win/INPROZ/REMARK/triumf.txt)
 - [Чуковский, "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
+- [Andrey Gavrilov, "Chainik, Fira and Andrey"](https://www.litmir.me/br/?b=200265)
 
 ## Some Combinators
 - <code>ι = λf.((fS)K)</code>
@@ -69,4 +78,4 @@ Everything I want to keep is here.
 - <code>S = λcLc</code> // e.g.
 
 # mix
-- [list of first order theories](https://en.wikipedia.org/wiki/List_of_first-order_theories#Set_theories)
+[ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
