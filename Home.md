@@ -77,5 +77,6 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - <code>L = λxλf = f x x</code> // lifting (?)
 - <code>S = λcLc</code> // e.g.
 
-# mix
+# AI, ML
 [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
+[Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be&fbclid=IwAR2G-7Uz-WPuvYwhM2kWtfC1MdNSFZWr9SklwalGjAZmINfaE5yuhSWw3Yk)
