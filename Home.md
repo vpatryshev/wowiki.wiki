@@ -46,7 +46,8 @@ Everything I want to keep is here.
 #### FP
 - [Optics by Example, book](https://leanpub.com/optics-by-example)
 - [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html?fbclid=IwAR3OOTD_vHaO9Ec5_iWozG-VZA2kA1z1CKc8_9bRIwIos4YXpu76-xoO58s)
-- [Макеев. Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
+- [Макеев, Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
+- [Шевченко, О Haskell по-человечески](https://www.ohaskell.guide/pdf/ohaskell.pdf)
 
 #### Math, Logic
 - [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
@@ -64,3 +65,5 @@ Everything I want to keep is here.
 - <code>L = λxλf = f x x</code> // lifting (?)
 - <code>S = λcLc</code> // e.g.
 
+# mix
+- [list of first order theories](https://en.wikipedia.org/wiki/List_of_first-order_theories#Set_theories)
