@@ -53,6 +53,9 @@ Everything I want to keep is here.
 - [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
 - [Lawvere Theories and Monads](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/hyland-power-lawvere-theories-and-monads.pdf)
 - [brief course](https://gumroad.com/l/lcbk02)
+- [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
+- [ncatlab, Material Set Theory](https://ncatlab.org/nlab/show/material+set+theory)
+- [M.Shulman, Comparing Material and Structural Set Theories](https://arxiv.org/pdf/1808.05204.pdf)
 
 #### Литература
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
