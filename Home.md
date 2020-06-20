@@ -36,6 +36,7 @@ Everything I want to keep is here.
   - Talk2, J.J.Vázquez [youtube](https://www.youtube.com/watch?v=F5hXgAcK0xk),
 [slides](https://docs.google.com/presentation/d/13aIIeicm4r-9iorLmVBuezPnzkyh1E-bDDxuNtp8e4w/edit#slide=id.g8873dc9f6e_0_649), [code](https://github.com/juanjovazquez/tagless-dotty)
   - [Talk3](https://www.meetup.com/Scala-Programming-Madrid/events/271222433/)
+- [Scala Zen](https://scalalaz.ru/)
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
@@ -45,12 +46,14 @@ Everything I want to keep is here.
 
 #### FP
 - [Optics by Example, book](https://leanpub.com/optics-by-example)
-- [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html?fbclid=IwAR3OOTD_vHaO9Ec5_iWozG-VZA2kA1z1CKc8_9bRIwIos4YXpu76-xoO58s)
+- [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html)
 - [Макеев, Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
 - [Шевченко, О Haskell по-человечески](https://www.ohaskell.guide/pdf/ohaskell.pdf)
 - [Oleg Kiselyov, Hiromi Ishii, "Freer Monads, More Extensible Effects"](http://okmij.org/ftp/Haskell/extensible/more.pdf)
 - [Zraffer, linvect](https://gist.github.com/zraffer/b79bca5627a103ed5b255233065076aa)
 - [Exceeder, Presheaf.js](https://github.com/exceeder/presheaf/tree/master/public/js)
+- [Scott encoding of Algebraic Data Types](https://kseo.github.io/posts/2016-12-13-scott-encoding.html)
+- [Impredicative Encodings of Inductive Types in HoTT](https://homotopytypetheory.org/2017/10/11/impredicative-encodings-of-inductive-types-in-hott/)
 
 #### Math, Logic
 - [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
@@ -66,6 +69,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Paul Downen and Zena. M. Ariola, "A Tutorial on Computational Classical Logic and
 the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-intro.pdf)
 - [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
+- [GRAMATICAS MATRICIALES DE GRAFOS](https://repositorio.uam.es/bitstream/handle/10486/1815/5599_perez_velasco_pedro.pdf)
 
 #### Литература
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
@@ -81,7 +85,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 
 # AI, ML
 - [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
-- [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be&fbclid=IwAR2G-7Uz-WPuvYwhM2kWtfC1MdNSFZWr9SklwalGjAZmINfaE5yuhSWw3Yk)
+- [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be)
 
 #Misc
 - [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
