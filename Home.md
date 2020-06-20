@@ -54,6 +54,8 @@ Everything I want to keep is here.
 - [Exceeder, Presheaf.js](https://github.com/exceeder/presheaf/tree/master/public/js)
 - [Scott encoding of Algebraic Data Types](https://kseo.github.io/posts/2016-12-13-scott-encoding.html)
 - [Impredicative Encodings of Inductive Types in HoTT](https://homotopytypetheory.org/2017/10/11/impredicative-encodings-of-inductive-types-in-hott/)
+- [de Goes, Tagless Horror](https://degoes.net/articles/tagless-horror)
+- [Shapeless Party Tricks in the Enterprise](https://github.com/ceedubs/shapeless-party-tricks-in-the-enterprise)
 
 #### Math, Logic
 - [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
@@ -70,6 +72,12 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-intro.pdf)
 - [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [GRAMATICAS MATRICIALES DE GRAFOS](https://repositorio.uam.es/bitstream/handle/10486/1815/5599_perez_velasco_pedro.pdf)
+- [Anel, "Ambiguity in Math" (video)](https://www.youtube.com/watch?v=MTG2CGJMvaU)
+- [Hinze, Wu, Gibbons, "Conjugate Hylomorphisms"](http://www.cs.ox.ac.uk/people/nicolas.wu/papers/Hylomorphisms.pdf)
+- [Rice's theorem](https://en.wikipedia.org/wiki/Rice%27s_theorem) all non-trivial, semantic properties of programs are undecidable.
+- [Admissible numbering](https://en.wikipedia.org/wiki/Admissible_numbering#Rogers'_equivalence_theorem) Rogers' equivalence theorem shows that all acceptable programming systems are equivalent to each other in the formal sense of numbering theory.
+- [Kleene's T predicate](https://en.wikipedia.org/wiki/Kleene%27s_T_predicate) Informally, the T predicate tells whether a particular computer program will halt when run with a particular input, and the corresponding U function is used to obtain the results of the computation if the program does halt.
+- [S<sup>m</sup><sub>n</sub> theorem](https://en.wikipedia.org/wiki/Smn_theorem) (also called the translation lemma, parameter theorem, and the parameterization theorem) for a given programming language and positive integers m and n, there exists a particular algorithm that accepts as input the source code of a program with m + n free variables, together with m values. This algorithm generates source code that effectively substitutes the values for the first m free variables, leaving the rest of the variables free.
 
 #### Литература
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
