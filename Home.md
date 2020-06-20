@@ -49,6 +49,8 @@ Everything I want to keep is here.
 - [Макеев, Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
 - [Шевченко, О Haskell по-человечески](https://www.ohaskell.guide/pdf/ohaskell.pdf)
 - [Oleg Kiselyov, Hiromi Ishii, "Freer Monads, More Extensible Effects"](http://okmij.org/ftp/Haskell/extensible/more.pdf)
+- [Zraffer, linvect](https://gist.github.com/zraffer/b79bca5627a103ed5b255233065076aa)
+- [Exceeder, Presheaf.js](https://github.com/exceeder/presheaf/tree/master/public/js)
 
 #### Math, Logic
 - [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
@@ -78,5 +80,9 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - <code>S = λcLc</code> // e.g.
 
 # AI, ML
-[ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
-[Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be&fbclid=IwAR2G-7Uz-WPuvYwhM2kWtfC1MdNSFZWr9SklwalGjAZmINfaE5yuhSWw3Yk)
+- [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
+- [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be&fbclid=IwAR2G-7Uz-WPuvYwhM2kWtfC1MdNSFZWr9SklwalGjAZmINfaE5yuhSWw3Yk)
+
+#Misc
+- [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
+- [Prius hacks](https://www.google.com/search?safe=off&q=prius+software+hacks&oq=prius+software+hacks&gs_l=psy-ab.3..0.14132.22738.0.24083.24.23.1.0.0.0.104.1733.22j1.23.0....0...1.1.64.psy-ab..0.24.1733.6..35i39k1j0i131k1j0i67k1j0i20k1j0i22i30k1.tL9eaZf-1r8)
