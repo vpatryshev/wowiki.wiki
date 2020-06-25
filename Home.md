@@ -57,6 +57,12 @@ Everything I want to keep is here.
 - [de Goes, Tagless Horror](https://degoes.net/articles/tagless-horror)
 - [Shapeless Party Tricks in the Enterprise](https://github.com/ceedubs/shapeless-party-tricks-in-the-enterprise)
 - [Linear Lambda Calculus](http://oleg.fi/gists/posts/2019-06-26-linear-church-encodings.html)
+- #### ADT, GADT
+  - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
+  - [ADT (wiki)](https://en.wikipedia.org/wiki/Algebraic_data_type)
+  - [ADT explained on SO](https://stackoverflow.com/questions/16770/haskells-algebraic-data-types/5917133#5917133)
+  - [GADT (wiki)](https://en.wikipedia.org/wiki/Generalized_algebraic_data_type)
+  - [Cheney, Hinze, "First-Class Phantom Types"](https://ecommons.cornell.edu/bitstream/handle/1813/5614/TR2003-1901.pdf?sequence=1&isAllowed=y)
 
 #### Math, Logic
 - [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
