@@ -82,6 +82,10 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Чуковский, "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
 - [Andrey Gavrilov, "Chainik, Fira and Andrey"](https://www.litmir.me/br/?b=200265)
 
+#### Social Networks
+- [mocum](https://mokum.place/)
+- [zulip (categories group)](https://categorytheory.zulipchat.com/login/#reload:267733478396) 
+
 ## Some Combinators
 - <code>ι = λf.((fS)K)</code>
 - <code>C = λfλgλx f(gx)</code> // just composition
