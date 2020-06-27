@@ -85,6 +85,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 #### Social Networks
 - [mocum](https://mokum.place/)
 - [zulip (categories group)](https://categorytheory.zulipchat.com/login/#reload:267733478396) 
+- [scuttlebutt (decentralized platform)](https://scuttlebutt.nz/)
 
 ## Some Combinators
 - <code>ι = λf.((fS)K)</code>
