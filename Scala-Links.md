@@ -14,3 +14,6 @@
   - [Type Parameters and Type Members](https://typelevel.org/blog/2015/07/13/type-members-parameters.html)
   - [when are two methods less alike](https://typelevel.org/blog/2015/07/16/method-equiv.html#when-are-two-methods-less-alike)
   - [If I forget a refinement](https://typelevel.org/blog/2015/07/19/forget-refinement-aux.html)
+
+- [Scala Love 2020](https://www.youtube.com/playlist?list=PLBqWQH1MiwBSThMSFV4k4dGTZkS0mfbxo)
+- [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
