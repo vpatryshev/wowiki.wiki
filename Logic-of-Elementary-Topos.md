@@ -23,13 +23,15 @@ We can define the three usual connectives, ∧, ∨, ⇒
 ### Conjunction ∧: Ω×Ω → Ω
 It's a classifying arrow χ<sub>(true,true)</sub> for the monomorphism (true,true): 1 ↣ Ω×Ω:<br/>
 <a href="http://presheaf.com/?d=d3h23711m2k28j325c62522o5m2h2226"><img src="http://presheaf.com/cache/d3h23711m2k28j325c62522o5m2h2226.png" title="click to go to presheaf.com for editing"/></a>
+
 (source: Johnstone, 1.49)
 
 ### Implication ⇒: Ω×Ω → Ω
-Implication is a classifying arrow χ<sub>(Ω<sub>1</sub> ↣ Ω×Ω)</sub><br>:
-<a href="http://presheaf.com/?d=d232qj533j1m262vd73601j1w126d2e"><img src="http://presheaf.com/cache/d232qj533j1m262vd73601j1w126d2e.png" title="click to go to presheaf.com for editing"/></a><br/>
+Implication is a classifying arrow χ<sub>(Ω<sub>1</sub> ↣ Ω×Ω)</sub>:<br/>
+<a href="http://presheaf.com/?d=d4d5d5u6m6r5d1yv2864542d4of6l63"><img src="http://presheaf.com/cache/d4d5d5u6m6r5d1yv2864542d4of6l63.png" title="click to go to presheaf.com for editing"/></a></a><br/>
 Where Ω<sub>1</sub> is a "partial order" on Ω, that is, an equalizer of first projection π<sub>1</sub> and conjunction ∧:<br/>
 <a href="http://presheaf.com/?d=d4i2y3n135z1h5j3q2m2s6r6a634g5r3m"><img src="http://presheaf.com/cache/d4i2y3n135z1h5j3q2m2s6r6a634g5r3m.png" title="click to go to presheaf.com for editing"/></a>
+
 (source: Johnstone, 3.51)
 
 ### Disjunction ∨: Ω×Ω → Ω
@@ -38,7 +40,7 @@ Disjunction is build using union of subobjects. So, let's build a union first.
 
 #### Union of Subobjects
 Given X<sub>1</sub> ↣ X and X<sub>2</sub> ↣ X, we build X<sub>1</sub>∩X<sub>1</sub> ↣ X, and then a pushout<br/>
-<a href="http://presheaf.com/?d=d5g71d2o4s3s3g2a67582w52n26223z"><img src="http://presheaf.com/cache/d5g71d2o4s3s3g2a67582w52n26223z.png" title="click to go to presheaf.com for editing"/></a>.
+<a href="http://presheaf.com/?d=d5g71d2o4s3s3g2a67582w52n26223z"><img src="http://presheaf.com/cache/d5g71d2o4s3s3g2a67582w52n26223z.png" title="click to go to presheaf.com for editing"/></a>.<br/>
 It's easy to show that we have a subobject, X<sub>1</sub>∪X<sub>2</sub>↣ X.
 
 Now let's build a disjunction ∨.
