@@ -1,7 +1,8 @@
 # Logic of Elementary Topos
 
 ## Definition
-A topos T is a CCC with a subobject classifier Ω - such an object, with a monomorphism true: 1 ↣ Ω that any monomorphism f: A ↣ B is a pullback <a href="http://presheaf.com/?d=du6s2f71183h5t82z1f4h6k202v5s22"><img src="http://presheaf.com/cache/du6s2f71183h5t82z1f4h6k202v5s22.png" title="click to go to presheaf.com for editing"/></a>
+A topos T is a CCC with a subobject classifier Ω - such an object, with a monomorphism true: 1 ↣ Ω that any monomorphism f: A ↣ B is a pullback <a href="http://presheaf.com/?d=du6s2f71183h5t82z1f4h6k202v5s22"><img src="http://presheaf.com/cache/du6s2f71183h5t82z1f4h6k202v5s22.png" title="click to go to presheaf.com for editing"/></a><br/>
+for some χ<sub>f</sub>. This arrow, χ<sub>f</sub>, is called a classifying arrow for f (it's like a characteristic function for a set inclusion).
 
 It was a definition. For a topos, we can define logical operations in Ω.
 
