@@ -54,8 +54,10 @@ Everything I want to keep is here.
   - [GADT (wiki)](https://en.wikipedia.org/wiki/Generalized_algebraic_data_type)
   - [Cheney, Hinze, "First-Class Phantom Types"](https://ecommons.cornell.edu/bitstream/handle/1813/5614/TR2003-1901.pdf?sequence=1&isAllowed=y)
 - [Fritz Henglein, "Kleene meets Church: Regular expressions as types"](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/27/slides/fritz.pdf)
-
+- [Gordon Plotkin and John Power, "Semantics for algebraic operations"](http://homepages.inf.ed.ac.uk/gdp/publications/sem_alg_ops.pdf)
+- [Gordon Plotkin and John Power, "Algebraic Operations and Generic Effects"](http://homepages.inf.ed.ac.uk/gdp/publications/alg_ops_gen_effects.pdf)
 #### [[Math, Logic]]
+- [effects bibliography (github)](https://github.com/yallop/effects-bibliography)
 
 #### Литература
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
