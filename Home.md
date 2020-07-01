@@ -34,32 +34,8 @@ Everything I want to keep is here.
 #### Javascript
 - [JavaScript Promises: An introduction](https://web.dev/promises/)
 
-#### FP
-- [Optics by Example, book](https://leanpub.com/optics-by-example)
-- [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html)
-- [Макеев, Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
-- [Шевченко, О Haskell по-человечески](https://www.ohaskell.guide/pdf/ohaskell.pdf)
-- [Oleg Kiselyov, Hiromi Ishii, "Freer Monads, More Extensible Effects"](http://okmij.org/ftp/Haskell/extensible/more.pdf)
-- [Zraffer, linvect](https://gist.github.com/zraffer/b79bca5627a103ed5b255233065076aa)
-- [Exceeder, Presheaf.js](https://github.com/exceeder/presheaf/tree/master/public/js)
-- [Scott encoding of Algebraic Data Types](https://kseo.github.io/posts/2016-12-13-scott-encoding.html)
-- [Impredicative Encodings of Inductive Types in HoTT](https://homotopytypetheory.org/2017/10/11/impredicative-encodings-of-inductive-types-in-hott/)
-- [de Goes, Tagless Horror](https://degoes.net/articles/tagless-horror)
-- [Shapeless Party Tricks in the Enterprise](https://github.com/ceedubs/shapeless-party-tricks-in-the-enterprise)
-- [Linear Lambda Calculus](http://oleg.fi/gists/posts/2019-06-26-linear-church-encodings.html)
-- #### ADT, GADT
-  - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
-  - [ADT (wiki)](https://en.wikipedia.org/wiki/Algebraic_data_type)
-  - [ADT explained on SO](https://stackoverflow.com/questions/16770/haskells-algebraic-data-types/5917133#5917133)
-  - [GADT (wiki)](https://en.wikipedia.org/wiki/Generalized_algebraic_data_type)
-  - [Cheney, Hinze, "First-Class Phantom Types"](https://ecommons.cornell.edu/bitstream/handle/1813/5614/TR2003-1901.pdf?sequence=1&isAllowed=y)
-- [Fritz Henglein, "Kleene meets Church: Regular expressions as types"](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/27/slides/fritz.pdf)
-- [Gordon Plotkin and John Power, "Semantics for algebraic operations"](http://homepages.inf.ed.ac.uk/gdp/publications/sem_alg_ops.pdf)
-- [Gordon Plotkin and John Power, "Algebraic Operations and Generic Effects"](http://homepages.inf.ed.ac.uk/gdp/publications/alg_ops_gen_effects.pdf)
+#### [[FP]]
 #### [[Math, Logic]]
-- [Andrej Bauer, "What is algebraic about algebraic effects and handlers?"](https://arxiv.org/abs/1807.05923)
-- [Andrej Bauer, "Parallelism and Concurrency" (youtube)](https://www.youtube.com/watch?v=atYp386EGo8)
-- [effects bibliography (github)](https://github.com/yallop/effects-bibliography)
 
 #### Литература
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
