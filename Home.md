@@ -57,6 +57,8 @@ Everything I want to keep is here.
 - [Gordon Plotkin and John Power, "Semantics for algebraic operations"](http://homepages.inf.ed.ac.uk/gdp/publications/sem_alg_ops.pdf)
 - [Gordon Plotkin and John Power, "Algebraic Operations and Generic Effects"](http://homepages.inf.ed.ac.uk/gdp/publications/alg_ops_gen_effects.pdf)
 #### [[Math, Logic]]
+- [Andrej Bauer, "What is algebraic about algebraic effects and handlers?"](https://arxiv.org/abs/1807.05923)
+- [Andrej Bauer, "Parallelism and Concurrency" (youtube)](https://www.youtube.com/watch?v=atYp386EGo8)
 - [effects bibliography (github)](https://github.com/yallop/effects-bibliography)
 
 #### Литература
