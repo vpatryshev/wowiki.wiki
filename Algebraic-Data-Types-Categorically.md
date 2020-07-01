@@ -25,6 +25,8 @@ E.g., given a "base type" **A**, the functor **1+A×X** is polynomial; its fixpo
 sources:
   - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
   - [ADT (wiki)](https://en.wikipedia.org/wiki/Algebraic_data_type)
+  - [Recursive types (wiki)](https://en.wikipedia.org/wiki/Recursive_data_type)
   - [ADT explained on SO](https://stackoverflow.com/questions/16770/haskells-algebraic-data-types/5917133#5917133)
+  - [SPJ, Washburn, Weirich, slides](https://www.cis.upenn.edu/~sweirich/talks/GADT.pdf)
   - [GADT (wiki)](https://en.wikipedia.org/wiki/Generalized_algebraic_data_type)
   - [Cheney, Hinze, "First-Class Phantom Types"](https://ecommons.cornell.edu/bitstream/handle/1813/5614/TR2003-1901.pdf?sequence=1&isAllowed=y)
