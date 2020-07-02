@@ -10,6 +10,7 @@
 - [de Goes, Tagless Horror](https://degoes.net/articles/tagless-horror)
 - [Shapeless Party Tricks in the Enterprise](https://github.com/ceedubs/shapeless-party-tricks-in-the-enterprise)
 - [Linear Lambda Calculus](http://oleg.fi/gists/posts/2019-06-26-linear-church-encodings.html)
+- [Substructural type systems](https://en.wikipedia.org/wiki/Substructural_type_system)
 - #### ADT, GADT
   - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
   - [ADT (wiki)](https://en.wikipedia.org/wiki/Algebraic_data_type)
