@@ -23,3 +23,4 @@
 - [Andrej Bauer, "What is algebraic about algebraic effects and handlers?"](https://arxiv.org/abs/1807.05923)
 - [Andrej Bauer, "Parallelism and Concurrency" (youtube)](https://www.youtube.com/watch?v=atYp386EGo8)
 - [effects bibliography (github)](https://github.com/yallop/effects-bibliography)
+- [reference compendium by xacid.dreamwidth.org](https://xacid.dreamwidth.org)
