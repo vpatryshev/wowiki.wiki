@@ -1,26 +1,44 @@
 # Algebraic Data Types, Categorically
 
+## Algebraic Theories
+You can look them up, or look up [Lawvere theory](https://en.wikipedia.org/wiki/Lawvere_theory).
+An algebraic theory **T** consists of, in its simplest form, of one data type and a collection of operation symbols of finite arity.
+In addition, an algebraic theory may have axioms of the form expression<sub>1</sub> = expression<sub>2</sub>. 
 
-Suppose we are in a CCC(cartesian-closed category) **C**, as may functional programmers imagine themselves in. In the terms of such category, I'm trying to express the notions of ADT and GADT.
+A model of an algebraic theory in a CCC(cartesian-closed category) **C** is an object **X** and an arrow **X<sup>n</sup> → X**, defined for each operations of arity n. If the theory has axioms, these axioms should hold in the model (that is, a certain square should be commutative).
 
-First, a couple of definitions.
+If a theory **T** does not have axioms, it's also known as language. It is the language of legitimate expressions of the theory, and it can be expressed in BNF. When we talk about types, we may not need axioms (probably, not sure, axioms introduce dependent types).
+
+## Types
+
+We will keep in mind that there lurks an algebraic theory somewhere in the back of our minds.
+
+Suppose we are in a CCC **C**, as may functional programmers imagine themselves in. In the terms of such category, I'm trying to express the notions of ADT and GADT.
+
+Now, a couple of definitions.
 
 ### Polynomial Functor
-Any functor **P[X]** that takes an object **X** and maps it to a polynomial object, **P[X] = Σ c<sub>i</sub>× X<sup>i</sup>**
+Any functor **P[X]** that takes an object **X** and maps it to a polynomial object, **P[X] = Σ c<sub>i</sub>× X<sup>i</sup>**.
+
+As you see, an algebraic theory (with no axioms) **T**, when modeled in a category **C**, gives us a polynomial functor **P(T)**,  built out of **T**'s signatures, and also a natural transformation from **P[X]** to **X**. That is, a model of **T** is an algebra over the functor **P(T)**. We can also go into whether **P(T)** is a monad, but that's a different story.
 
 ### Fixed point of a functor **F**
 Fixed point of **F** is an object **X** such that **F[X] ≅ X**. There may be more than one fixed point. The smallest one is an initial object in the category of **F**-algebras **C<sup>F</sup>** (arrows of the form **F[X]→X**); the biggest one is a terminal object in the category of **F**-coalgebras (arrows of the form **X→F[X]**).
 
+It's pretty obvious how an initial object **I** in the category of algebras over **F** is a fixed point of **F** (hint: look how algebras **F[I]→I** and **F[F[I]]→F[I]** can be mapped to each other).
+
+Now, for a given theory **T**, in the category of algebras over **P(T)** there can exist an initial object, that is, the one that has a unique algebra morphism to any algebra **P[I] → I**. How can it be produced? Since **P** is a polynomial, we can view the solution as a root of a polynomial equation **P[X] ≅ X**, but traditionally things are done in a different way. People call the solution an "algebraic data type".
+
 ## Algebraic Data Type (ADT) _aka_ Recursive Data Type
 These types are the following:
-- a predefined ("base") type (bool, int, whatever is defined as a "base type" in your category (or theory));
+- a predefined ("base") type (this could be a union of Bool, Int, Char... whatever types are defined as "base" in your category);
 - a value of a polynomial functor on base types;
 - a fixed point of an algebraic data type.
 
 E.g., given a "base type" **A**, the functor **1+A×X** is polynomial; its fixpoint, **X=1+A×X**, is an ADT that represents the type of lists of values of **A**.
 
 ## Generalized Algebraic Data Type (GADT)
-
+(TO BE CONTINUED...)
 
 sources:
   - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
