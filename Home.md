@@ -30,6 +30,11 @@ Everything I want to keep is here.
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
+- [How Rust optimizes async/await I](https://tmandry.gitlab.io/blog/posts/optimizing-await-1/)
+- [How Rust optimizes async/await II](https://tmandry.gitlab.io/blog/posts/optimizing-await-2/)
+- [Closures](https://doc.rust-lang.org/stable/book/ch13-01-closures.html)
+- [The little book of rust macros](https://danielkeep.github.io/tlborm/book/index.html)
+- [Macros, Internal Rules](https://danielkeep.github.io/tlborm/book/pat-internal-rules.html)
 
 #### Javascript
 - [JavaScript Promises: An introduction](https://web.dev/promises/)
@@ -61,3 +66,4 @@ Everything I want to keep is here.
 #Misc
 - [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
 - [Prius hacks](https://www.google.com/search?safe=off&q=prius+software+hacks&oq=prius+software+hacks&gs_l=psy-ab.3..0.14132.22738.0.24083.24.23.1.0.0.0.104.1733.22j1.23.0....0...1.1.64.psy-ab..0.24.1733.6..35i39k1j0i131k1j0i67k1j0i20k1j0i22i30k1.tL9eaZf-1r8)
+- [A.E., "On the Electrodynamics of Moving Bodies"](https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies)
