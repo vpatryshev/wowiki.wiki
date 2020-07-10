@@ -5,7 +5,7 @@ You can look them up, or look up [Lawvere theory](https://en.wikipedia.org/wiki/
 An algebraic theory **T** consists of, in its simplest form, of one data type and a collection of operation symbols of finite arity.
 In addition, an algebraic theory may have axioms of the form expression<sub>1</sub> = expression<sub>2</sub>. 
 
-A model of an algebraic theory in a CCC(cartesian-closed category) **C** is an object **X** and an arrow **X<sup>n</sup> → X**, defined for each operations of arity n. If the theory has axioms, these axioms should hold in the model (that is, a certain square should be commutative).
+A model of an algebraic theory in a CCC(cartesian-closed category) **C** is an object **X** and an arrow **X<sup>n</sup> → X**, defined for each operation of arity n. If the theory has axioms, these axioms should hold in the model (that is, a certain square should be commutative).
 
 If a theory **T** does not have axioms, it's also known as language. It is the language of legitimate expressions of the theory, and it can be expressed in BNF. When we talk about types, we may not need axioms (probably, not sure, axioms introduce dependent types).
 
