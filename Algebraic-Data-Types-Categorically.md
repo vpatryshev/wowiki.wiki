@@ -11,7 +11,7 @@ If a theory **T** does not have axioms, it's also known as language. It is the l
 
 ## Types
 
-We will keep in mind that there lurks an algebraic theory somewhere in the back of our minds.
+Keep in mind that there lurks an algebraic theory somewhere behind all those "types".
 
 Suppose we are in a CCC **C**, as may functional programmers imagine themselves in. In the terms of such category, I'm trying to express the notions of ADT and GADT.
 
