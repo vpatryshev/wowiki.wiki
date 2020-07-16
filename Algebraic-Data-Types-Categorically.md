@@ -9,6 +9,13 @@ A model of an algebraic theory in a CCC(cartesian-closed category) **C** is an o
 
 If a theory **T** does not have axioms, it's also known as language. It is the language of legitimate expressions of the theory, and it can be expressed in BNF. When we talk about types, we may not need axioms (probably, not sure, axioms introduce dependent types).
 
+## Multisorted Algebraic Theories
+A slightly more complicated kind of algebraic theory is the one where there's more than one data type. In this case operations have signatures that specify argument types and the result types.
+
+As an example, take vector spaces over ℝ - we have operations on ℝ, operations (addition) for vectors, and multiplication of vectors by numbers; there are also some axioms. 
+
+Or you can take a theory of matrices, where we have a distinct type of matrix for each pair of dimensions, <code>n</code> and <code>m</code>, and operations of addition and multiplications defined accordingly.
+
 ## Types
 
 Keep in mind that there lurks an algebraic theory somewhere behind all those "types".
@@ -31,14 +38,24 @@ Now, for a given theory **T**, in the category of algebras over **P(T)** there c
 
 ## Algebraic Data Type (ADT) _aka_ Recursive Data Type
 These types are the following:
-- a predefined ("base") type (this could be a union of Bool, Int, Char... whatever types are defined as "base" in your category);
-- a value of a polynomial functor on base types;
+- a "constant value" (there can be more than one such value)
+- a value of a polynomial functor on a given;
 - a fixed point of an algebraic data type.
 
 E.g., given a "base type" **A**, the functor **1+A×X** is polynomial; its fixpoint, **X=1+A×X**, is an ADT that represents the type of lists of values of **A**.
 
+Here we have just a free model of a single-sorted algebraic theory; it is an initial algebra.
+
 ## Generalized Algebraic Data Type (GADT)
-(TO BE CONTINUED...)
+
+For a "generalized" type, we extends our theory with more than one type. If you read a wiki page on GADT (in Haskell), they'll tell you, basically, that if you have just one "initial" type, it's not a GADT, it's an ADT. I think, if it's generalized, it should include, right? Let's think logically, if possible
+
+So, keeping in mind a multisorted algebraic theory, we define a GADT like this:
+
+These types are the following:
+- a collection of predefined ("base") types (this could be Bool, Int, Char... whatever types are defined as "base" in your category);
+- a value of a polynomial functor on base types;
+- a fixed point of an algebraic data type.
 
 sources:
   - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
