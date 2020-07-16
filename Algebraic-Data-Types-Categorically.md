@@ -1,5 +1,9 @@
 # Algebraic Data Types, Categorically
 
+# _<font color="red">WIP</font>_
+
+
+
 ## Algebraic Theories
 You can look them up, or look up [Lawvere theory](https://en.wikipedia.org/wiki/Lawvere_theory).
 An algebraic theory **T** consists of, in its simplest form, of one data type and a collection of operation symbols of finite arity.
