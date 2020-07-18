@@ -14,7 +14,7 @@ A model of an algebraic theory in a CCC(cartesian-closed category) **C** is an o
 If a theory **T** does not have axioms, it's also known as language. It is the language of legitimate expressions of the theory, and it can be expressed in BNF. When we talk about types, we may not need axioms (probably, not sure, axioms introduce dependent types).
 
 ## Multisorted Algebraic Theories
-A slightly more complicated kind of algebraic theory is the one where there's more than one data type. In this case operations have signatures that specify argument types and the result types.
+A slightly more complicated kind of algebraic theory is the one where there's more than one data type (aka 'sort'). In this case operations have signatures that specify argument types and the result types.
 
 As an example, take vector spaces over ℝ - we have operations on ℝ, operations (addition) for vectors, and multiplication of vectors by numbers; there are also some axioms. 
 
