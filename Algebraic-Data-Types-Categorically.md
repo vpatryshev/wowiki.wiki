@@ -1,15 +1,15 @@
-# Algebraic Data Types, Categorically
+# WORK IN PROGRESS #
 
-# _<font color="red">WIP</font>_
+# Algebraic Data Types, Categorically
 
 
 
 ## Algebraic Theories
 You can look them up, or look up [Lawvere theory](https://en.wikipedia.org/wiki/Lawvere_theory).
 An algebraic theory **T** consists of, in its simplest form, of one data type and a collection of operation symbols of finite arity.
-In addition, an algebraic theory may have axioms of the form expression<sub>1</sub> = expression<sub>2</sub>. 
+In addition, an algebraic theory may have axioms of the form expression<sub>1</sub> = expression<sub>2</sub>. The theory of monoids is an example: it has a nullary operation `Zero` and a binary operation `Op`, with axioms for `Op`'s associativity and `Zero` being a neutral element for `Op`.
 
-A model of an algebraic theory in a CCC(cartesian-closed category) **C** is an object **X** and an arrow **X<sup>n</sup> → X**, defined for each operation of arity n. If the theory has axioms, these axioms should hold in the model (that is, a certain square should be commutative).
+A model of an algebraic theory in a CCC(cartesian-closed category) **C** is an object **X** and an arrow **X<sup>n</sup> → X**, defined for each operation of arity **n**. If the theory has axioms, these axioms should hold in the model (that is, a certain square should be commutative). We can represent such a model as just one arrow **T[X] → X** where **T[X]** is a union of **X<sup>n</sup> → X** for each operation of arity **n**, that is, essentially, a polynomial; e.g. for monoids (forgetting its axioms, that is, for *magmas*), the functor **T[X]** is **1+X<sup>2</sup>**.
 
 If a theory **T** does not have axioms, it's also known as language. It is the language of legitimate expressions of the theory, and it can be expressed in BNF. When we talk about types, we may not need axioms (probably, not sure, axioms introduce dependent types).
 
@@ -19,6 +19,8 @@ A slightly more complicated kind of algebraic theory is the one where there's mo
 As an example, take vector spaces over ℝ - we have operations on ℝ, operations (addition) for vectors, and multiplication of vectors by numbers; there are also some axioms. 
 
 Or you can take a theory of matrices, where we have a distinct type of matrix for each pair of dimensions, <code>n</code> and <code>m</code>, and operations of addition and multiplications defined accordingly.
+
+Modeling a multisorted algebra is a little bit trickier. Say, we do it in sets. We need a set for each data type, and we need, for each operation, a function from the Cartesian product of sets of the appropriate argument types to the set of result type. E.g. for matrices, for the operation of multiplying n×m matrices with m×k matrices, we need a map **M<sub>n,m</sub>(ℝ) × M<sub>m,k</sub>(ℝ) → M<sub>n,k</sub>(ℝ)**.
 
 ## Types
 
@@ -31,7 +33,7 @@ Now, a couple of definitions.
 ### Polynomial Functor
 Any functor **P[X]** that takes an object **X** and maps it to a polynomial object, **P[X] = Σ c<sub>i</sub>× X<sup>i</sup>**.
 
-As you see, an algebraic theory (with no axioms) **T**, when modeled in a category **C**, gives us a polynomial functor **P(T)**,  built out of **T**'s signatures, and also a natural transformation from **P[X]** to **X**. That is, a model of **T** is an algebra over the functor **P(T)**. We can also go into whether **P(T)** is a monad, but that's a different story.
+As you see, an algebraic theory (with no axioms) **T**, when modeled in a category **C**, gives us a polynomial functor **P[T]**,  built out of **T**'s signatures, and also a natural transformation from **P[X]** to **X**. That is, a model of **T** is an algebra over the functor **P[T]**. We can also go into whether **P(T)** is a monad, but that's a different story.
 
 ### Fixed point of a functor **F**
 Fixed point of **F** is an object **X** such that **F[X] ≅ X**. There may be more than one fixed point. The smallest one is an initial object in the category of **F**-algebras **C<sup>F</sup>** (arrows of the form **F[X]→X**); the biggest one is a terminal object in the category of **F**-coalgebras (arrows of the form **X→F[X]**).
