@@ -9,7 +9,7 @@ You can look them up, or look up [Lawvere theory](https://en.wikipedia.org/wiki/
 An algebraic theory **T** consists of, in its simplest form, of one data type and a collection of operation symbols of finite arity.
 In addition, an algebraic theory may have axioms of the form expression<sub>1</sub> = expression<sub>2</sub>. The theory of monoids is an example: it has a nullary operation `Zero` and a binary operation `Op`, with axioms for `Op`'s associativity and `Zero` being a neutral element for `Op`.
 
-A model of an algebraic theory in a CCC(cartesian-closed category) **C** is an object **X** and an arrow **X<sup>n</sup> → X**, defined for each operation of arity **n**. If the theory has axioms, these axioms should hold in the model (that is, a certain square should be commutative). We can represent such a model as just one arrow **T[X] → X** where **T[X]** is a union of **X<sup>n</sup> → X** for each operation of arity **n**, that is, essentially, a polynomial; e.g. for monoids (forgetting its axioms, that is, for *magmas*), the functor **T[X]** is **1+X<sup>2</sup>**.
+A model of an algebraic theory in a CCC(cartesian-closed category) **C** is an object **X** and an arrow **X<sup>n</sup> → X**, defined for each operation of arity **n**. If the theory has axioms, these axioms should hold in the model (that is, a certain square should be commutative). We can represent such a model as just one arrow **P<sub>T</sub>[X] → X** where **P<sub>T</sub>[X]** is a union of **X<sup>n</sup> → X** for each operation of arity **n**, that is, essentially, a polynomial; e.g. for monoids (forgetting its axioms, that is, for *magmas*), the functor **P<sub>T</sub>[X]** is **1+X<sup>2</sup>**.
 
 If a theory **T** does not have axioms, it's also known as language. It is the language of legitimate expressions of the theory, and it can be expressed in BNF. When we talk about types, we may not need axioms (probably, not sure, axioms introduce dependent types).
 
@@ -28,27 +28,30 @@ Keep in mind that there lurks an algebraic theory somewhere behind all those "ty
 
 Suppose we are in a CCC **C**, as may functional programmers imagine themselves in. In the terms of such category, I'm trying to express the notions of ADT and GADT.
 
-Now, a couple of definitions.
+First, a couple of definitions.
 
 ### Polynomial Functor
 Any functor **P[X]** that takes an object **X** and maps it to a polynomial object, **P[X] = Σ c<sub>i</sub>× X<sup>i</sup>**.
 
-As you see, an algebraic theory (with no axioms) **T**, when modeled in a category **C**, gives us a polynomial functor **P[T]**,  built out of **T**'s signatures, and also a natural transformation from **P[X]** to **X**. That is, a model of **T** is an algebra over the functor **P[T]**. We can also go into whether **P(T)** is a monad, but that's a different story.
+As you see, an algebraic theory (with no axioms) **T**, when modeled in a category **C**, gives us a polynomial functor **P<sub>T</sub>**,  built out of **T**'s signatures, and also a natural transformation from **P<sub>T</sub>[X]** to **X**. That is, a model of **T** is an algebra over the functor **P<sub>T</sub>**. We can also go into whether **P<sub>T</sub>** is a monad, but that's a different story.
 
 ### Fixed point of a functor **F**
 Fixed point of **F** is an object **X** such that **F[X] ≅ X**. There may be more than one fixed point. The smallest one is an initial object in the category of **F**-algebras **C<sup>F</sup>** (arrows of the form **F[X]→X**); the biggest one is a terminal object in the category of **F**-coalgebras (arrows of the form **X→F[X]**).
 
 It's pretty obvious how an initial object **I** in the category of algebras over **F** is a fixed point of **F** (hint: look how algebras **F[I]→I** and **F[F[I]]→F[I]** can be mapped to each other).
 
-Now, for a given theory **T**, in the category of algebras over **P(T)** there can exist an initial object, that is, the one that has a unique algebra morphism to any algebra **P[I] → I**. How can it be produced? Since **P** is a polynomial, we can view the solution as a root of a polynomial equation **P[X] ≅ X**, but traditionally things are done in a different way. People call the solution an "algebraic data type".
+Now, for a given theory **T**, in the category of algebras over **P<sub>T</sub>** there *can* exist an initial object **P<sub>T</sub>[I] → I**, that is, the one that has a unique algebra morphism **f: I → X** to any algebra **P<sub>T</sub>[X] → X**. How can it be produced? Since **P<sub>T</sub>** is a polynomial, we can view such a solution as a root of a polynomial equation **P<sub>T</sub>[X] ≅ X**. If we are talking about models in the category of sets, we are looking for a minimal solution of **P<sub>T</sub>[X] ≅ X**. It can be build constructively; and it's called an "algebraic data type". Such an algebra, if we ignore axioms, is a *tree*.
 
 ## Algebraic Data Type (ADT) _aka_ Recursive Data Type
 These types are the following:
+- a "variable name"
 - a "constant value" (there can be more than one such value)
-- a value of a polynomial functor on a given;
+- a value of a polynomial functor on a given set;
 - a fixed point of an algebraic data type.
 
-E.g., given a "base type" **A**, the functor **1+A×X** is polynomial; its fixpoint, **X=1+A×X**, is an ADT that represents the type of lists of values of **A**.
+E.g., given a "base type" **A**, the functor **1+A×X** is polynomial (it corresponds to a theory with unary operations indexed by set **A**; its fixpoint, **X=1+A×X**, is an ADT that represents the type of lists of values of **A**.
+
+Another example, *magma*. A magma theory consists of one binary operation, call it **m**. Accordingly an algebra for magma theory is a set **X** with an operation **X×X → X**. A minimal fixpoint for such an operation (that is, an initial algebra)... !!!!!!!! TO BE CONTINUED
 
 Here we have just a free model of a single-sorted algebraic theory; it is an initial algebra.
 
