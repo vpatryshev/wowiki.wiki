@@ -44,27 +44,32 @@ Now, for a given theory **T**, in the category of algebras over **P<sub>T</sub>*
 
 ## Algebraic Data Type (ADT) _aka_ Recursive Data Type
 These types are the following:
-- a "variable name"
-- a "constant value" (there can be more than one such value)
-- a value of a polynomial functor on a given set;
-- a fixed point of an algebraic data type.
+- a "variable" (an abstraction of an arbitrary element of a given set **X**)
+- a "constant value" (a specific element of a given set **X**; there can be more than one such value)
+- a value of a polynomial functor on a given set (since constants are a part of a polynomial, the line above can be omitted);
+- a fixed point of a polynomial functor.
 
-E.g., given a "base type" **A**, the functor **1+A×X** is polynomial (it corresponds to a theory with unary operations indexed by set **A**; its fixpoint, **X=1+A×X**, is an ADT that represents the type of lists of values of **A**.
+E.g., given a set **A**, the functor **1+A×X** is polynomial (it corresponds to a theory with unary operations indexed by set **A**; its fixpoint, **X=1+A×X**, is an ADT that represents the type of lists of values of **A**.
 
-Another example, *magma*. A magma theory consists of one binary operation, call it **m**. Accordingly an algebra for magma theory is a set **X** with an operation **X×X → X**. A minimal fixpoint for such an operation (that is, an initial algebra)... !!!!!!!! TO BE CONTINUED
+Another example, *magma*. A magma theory consists of one binary operation, call it **m**. Accordingly an algebra for magma theory is a set **X** with an operation **A + X×X → X**, for a given set **A**. A minimal fixpoint for such an operation (that is, an initial algebra) is a binary tree with values of **A** at leaves.
 
-Here we have just a free model of a single-sorted algebraic theory; it is an initial algebra.
+What we have in these cases is just a free model of a single-sorted algebraic theory; it is an initial algebra.
 
 ## Generalized Algebraic Data Type (GADT)
 
-For a "generalized" type, we extends our theory with more than one type. If you read a wiki page on GADT (in Haskell), they'll tell you, basically, that if you have just one "initial" type, it's not a GADT, it's an ADT. I think, if it's generalized, it should include, right? Let's think logically, if possible
+For a "generalized" type, we extends our theory with more than one type. If you read a wiki page on GADT (in Haskell), they'll tell you, basically, that if you have just one "initial" type, it's not a GADT, it's an ADT. I think, if it's generalized, it should include, right? Let's think logically, if possible.
 
 So, keeping in mind a multisorted algebraic theory, we define a GADT like this:
 
 These types are the following:
-- a collection of predefined ("base") types (this could be Bool, Int, Char... whatever types are defined as "base" in your category);
-- a value of a polynomial functor on base types;
-- a fixed point of an algebraic data type.
+- a collection of predefined ("base") types (this could be `Bool`, `Int`, `Char`... whatever types are defined as "base" in your category);
+- a value of a polynomial functor on GADT;
+- a fixed point of a GADT.
+
+Similarly to the case of ADT, we have a tree, but this time we need to attribute a type to the base value at each node.
+
+For instance, for a vector space **𝕍** over **ℝ**, we have a theory that has **0** and **1** in **ℝ**; multiplication and addition for **ℝ**, that is, ** 
+
 
 sources:
   - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
