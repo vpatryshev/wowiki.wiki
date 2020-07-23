@@ -43,13 +43,15 @@ It's pretty obvious how an initial object **I** in the category of algebras over
 Now, for a given theory **T**, in the category of algebras over **P<sub>T</sub>** there *can* exist an initial object **P<sub>T</sub>[I] → I**, that is, the one that has a unique algebra morphism **f: I → X** to any algebra **P<sub>T</sub>[X] → X**. How can it be produced? Since **P<sub>T</sub>** is a polynomial, we can view such a solution as a root of a polynomial equation **P<sub>T</sub>[X] ≅ X**. If we are talking about models in the category of sets, we are looking for a minimal solution of **P<sub>T</sub>[X] ≅ X**. It can be build constructively; and it's called an "algebraic data type". Such an algebra, if we ignore axioms, is a *tree*.
 
 ## Algebraic Data Type (ADT) _aka_ Recursive Data Type
-These types are the following:
-- a "variable" (an abstraction of an arbitrary element of a given set **X**)
-- a "constant value" (a specific element of a given set **X**; there can be more than one such value)
-- a value of a polynomial functor on a given set (since constants are a part of a polynomial, the line above can be omitted);
-- a fixed point of a polynomial functor.
+Given an algebraic theory **T** (with no axioms), the corresponding ADT (in Sets) is defined like this:
 
-E.g., given a set **A**, the functor **1+A×X** is polynomial (it corresponds to a theory with unary operations indexed by set **A**; its fixpoint, **X=1+A×X**, is an ADT that represents the type of lists of values of **A**.
+These types are the following:
+- a "simple value" for each nullary operation of **T**
+- an operation tag followed by a tuple of ADT values, for each operation of the theory.
+
+This definition gives us an initial algebra in Sets for the theory **T**, or, in other words, a minimal fixed point **X** = P<sub>T</sub>[X]**.
+
+E.g., given a theory with a nullary operation **a<sub>0</sub>** and set of unary operations **A**, the functor **a<sub>0</sub>+A×X** is polynomial (it corresponds to a theory with unary operations indexed by set **A**; its fixpoint, **X=<sub>0</sub>+A×X**, is an ADT that represents the type of lists of values of **A**.
 
 Another example, *magma*. A magma theory consists of one binary operation, call it **m**. Accordingly an algebra for magma theory is a set **X** with an operation **A + X×X → X**, for a given set **A**. A minimal fixpoint for such an operation (that is, an initial algebra) is a binary tree with values of **A** at leaves.
 
