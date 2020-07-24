@@ -30,15 +30,20 @@ Suppose we are in a CCC **C**, as may functional programmers imagine themselves 
 
 First, a couple of definitions.
 
+### Algebras over a Functor
+Given a functor **F** in a category, an algebra over **F** is an object **X** with an arrow **F[X]→X** - or just such an arrow, since **X** is its codomain. The category of **F**-algebras is denoted as **C<sup>F</sup>**. Arrows in **C<sup>F</sup>** are known as "structured morphisms" in Haskell.
+
 ### Polynomial Functor
 Any functor **P[X]** that takes an object **X** and maps it to a polynomial object, **P[X] = Σ c<sub>i</sub>× X<sup>i</sup>**.
 
 As you see, an algebraic theory (with no axioms) **T**, when modeled in a category **C**, gives us a polynomial functor **P<sub>T</sub>**,  built out of **T**'s signatures, and also a natural transformation from **P<sub>T</sub>[X]** to **X**. That is, a model of **T** is an algebra over the functor **P<sub>T</sub>**. We can also go into whether **P<sub>T</sub>** is a monad, but that's a different story.
 
 ### Fixed point of a functor **F**
-Fixed point of **F** is an object **X** such that **F[X] ≅ X**. There may be more than one fixed point. The smallest one is an initial object in the category of **F**-algebras **C<sup>F</sup>** (arrows of the form **F[X]→X**); the biggest one is a terminal object in the category of **F**-coalgebras (arrows of the form **X→F[X]**).
+Fixed point of **F** is an object **X** such that **F[X] ≅ X**. There may be more than one fixed point. The smallest one is an initial object in **C<sup>F</sup>**; the biggest one is a terminal object in the category of **F**-coalgebras, **C<sub>F</sub>** (the category of arrows of the form **X→F[X]**).
 
 It's pretty obvious how an initial object **I** in the category of algebras over **F** is a fixed point of **F** (hint: look how algebras **F[I]→I** and **F[F[I]]→F[I]** can be mapped to each other).
+
+*Catamorphism* for a given algebra **F[X]→X** is the unique arrow of algebras ("structured morphism" in Haskell) from **I** to **X**.
 
 Now, for a given theory **T**, in the category of algebras over **P<sub>T</sub>** there *can* exist an initial object **P<sub>T</sub>[I] → I**, that is, the one that has a unique algebra morphism **f: I → X** to any algebra **P<sub>T</sub>[X] → X**. How can it be produced? Since **P<sub>T</sub>** is a polynomial, we can view such a solution as a root of a polynomial equation **P<sub>T</sub>[X] ≅ X**. If we are talking about models in the category of sets, we are looking for a minimal solution of **P<sub>T</sub>[X] ≅ X**. It can be build constructively; and it's called an "algebraic data type". Such an algebra, if we ignore axioms, is a *tree*.
 
@@ -84,3 +89,4 @@ sources:
 - [Andrej Bauer, "Parallelism and Concurrency" (youtube)](https://www.youtube.com/watch?v=atYp386EGo8)
 - [effects bibliography (github)](https://github.com/yallop/effects-bibliography)
 - [reference compendium by xacid.dreamwidth.org](https://xacid.dreamwidth.org)
+- [Bartosz's explanations of all this, in Haskell](https://bartoszmilewski.com/2018/08/20/recursion-schemes-for-higher-algebras)
