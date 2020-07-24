@@ -51,11 +51,9 @@ These types are the following:
 
 This definition gives us an initial algebra in Sets for the theory **T**, or, in other words, a minimal fixed point **X** = P<sub>T</sub>[X]**.
 
-E.g., given a theory with a nullary operation **a<sub>0</sub>** and set of unary operations **A**, the functor **a<sub>0</sub>+A×X** is polynomial (it corresponds to a theory with unary operations indexed by set **A**; its fixpoint, **X=<sub>0</sub>+A×X**, is an ADT that represents the type of lists of values of **A**.
+E.g., given a theory with a nullary operation **a<sub>0</sub>** and <i>set</i> of unary operations **A**, the functor **X → 1+A×X** is polynomial (it corresponds to a theory with one nullary operation and a set **A** of unary operations; its fixpoint, **X = 1+A×X**, is an ADT that represents the type of strings of alphabet **A**, or, if you like, the type of lists of values from set **A**.
 
-Another example, *magma*. A magma theory consists of one binary operation, call it **m**. Accordingly an algebra for magma theory is a set **X** with an operation **A + X×X → X**, for a given set **A**. A minimal fixpoint for such an operation (that is, an initial algebra) is a binary tree with values of **A** at leaves.
-
-What we have in these cases is just a free model of a single-sorted algebraic theory; it is an initial algebra.
+Another example, *magma* with a unit. A [magma](https://en.wikipedia.org/wiki/Magma_(algebra)) theory consists of one binary operation, call it **m**. Accordingly an algebra for magma theory is a set **X** with an operation **X×X → X**. If we don't require a unit element, that is, a point **1 → X**, an initial algebra for magma theory is an empty set. If we add a point, we have a different story. Even better if we add a set **A** of points. Then an algebra for such theory will be a set **X** with an operation **A + X×X → X**. In such theory, a minimal fixpoint for such an operation (that is, an initial algebra) is a binary tree with values of **A** at leaves.
 
 ## Generalized Algebraic Data Type (GADT)
 
