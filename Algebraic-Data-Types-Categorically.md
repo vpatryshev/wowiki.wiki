@@ -54,6 +54,8 @@ These types are the following:
 - a "simple value" for each nullary operation of **T**
 - an operation tag followed by a tuple of ADT values, for each operation of the theory.
 
+By this definition, any "constant" (given by a nullary operation) belong to the type, and any expression built from expressions of our type using operations symbols, also belongs to the type. "Recursive" means that we can go ahead and build more complex expressions out of simpler ones.
+
 This definition gives us an initial algebra in Sets for the theory **T**, or, in other words, a minimal fixed point **X** = P<sub>T</sub>[X]**. Intuitively, it is clear that we are talking about AST for expressions in theory **T**. These trees are exactly instances of an ADT for this theory.
 
 E.g., given a theory with a nullary operation **a<sub>0</sub>** and a <i>set</i> of unary operations **A**, the functor **X → 1+A×X** is polynomial (it corresponds to a theory with one nullary operation and a set **A** of unary operations; its fixpoint, **X = 1+A×X**, is an ADT that represents the type of strings of alphabet **A**, or, if you like, the type of lists of values from set **A**.
@@ -61,22 +63,26 @@ E.g., given a theory with a nullary operation **a<sub>0</sub>** and a <i>set</i>
 Another example, *magma* with a unit. A [magma](https://en.wikipedia.org/wiki/Magma_(algebra)) theory consists of one binary operation, call it **m**. Accordingly an algebra for magma theory is a set **X** with an operation **X×X → X**. If we don't require a unit element, that is, a point **1 → X**, an initial algebra for magma theory is an empty set. If we add a point, we have a different story. Even better if we add a set **A** of points. Then an algebra for such theory will be a set **X** with an operation **A + X×X → X**. In such theory, a minimal fixpoint for such an operation (that is, an initial algebra) is a binary tree with values of **A** at leaves. You can view such trees as just expressions of the form **m(m(a),m(m(b,m(c)),m(a))**, where **a**,**b**,**c** etc are elements of **A**, that is, constants of the theory **Magma + A**.
 
 ## Generalized Algebraic Data Type (GADT)
-
 For a "generalized" type, we extends our theory with more than one type. If you read a wiki page on GADT (in Haskell), they'll tell you, basically, that if you have just one "initial" type, it's not a GADT, it's an ADT. I think, if it's generalized, it should include, right? Let's think logically, if possible. On the other hand, in Haskell's GADT, there are prescriptions specifying types of arguments of expressions that belong to a given GADT - meaning that, in a sense, a GADT is less generalized than an ADT.
 
 We can actually generalize ADT properly, introducing the same notion, but for a multisorted algebraic theory.
 
+A multisorted algebra makes the task of representing expressions more difficult. We may have constants of a variety of types, e.g. _Boolean_ and _Integer_. For a regular algebraic theory we don't involve any extra types. So, in ADT, if there are types, they can be viewed as parameters. But for multisorted algebras we need to provide some information about the types involved. E.g. _Integer_ can be defined via Peano, as **s<sup>n</sup>(0)**, and _Boolean_ can be defined as two constants and three operations (called *connectives* in logic): ¬, ∧, ∨. Then, having some types predefined, we can build a type of mixed expressions, according to our multisorted algebraic theory.
+
 So, keeping in mind a multisorted algebraic theory, we define a GADT like this:
 
 These types are the following:
-- a collection of predefined ("base") types (this could be `Bool`, `Int`, `Char`... whatever types are defined as "base" in your category);
+- a collection of predefined ("base") types (this could be `Bool`, `Int`, `Char`... whatever types are defined as "base" in your type theory);
 - a value of a polynomial functor on GADT;
 - a fixed point of a GADT.
 
-Similarly to the case of ADT, we have a tree, but this time we need to attribute a type to the base value at each node.
+Similarly to the case of ADT, we have trees, but this time we need to attribute a type to the base value at each node.
 
 For instance, for a vector space **𝕍** over **ℝ**, we have a theory that has **0** and **1** in **ℝ**; multiplication and addition for **ℝ**, that is, ** 
 
+Another example (see [GADT in wiki](https://en.wikipedia.org/wiki/Generalized_algebraic_data_type) is build out of _Integer_ and _Boolean_ types via comparator predicate `==`. This operation takes two integers and produces a boolean value. Since we can also use logical connectives (which is a part of "logical theory") and some integer operations (defined by "the theory of integers"), we can build complex expressions that ensure we have correct type checking. But the basis of all this is just a multisorted algebraic theory.
+
+From a categorical point of view,...
 
 sources:
   - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
