@@ -54,7 +54,7 @@ These types are the following:
 - a "simple value" for each nullary operation of **T**
 - an operation tag followed by a tuple of ADT values, for each operation of the theory.
 
-This definition gives us an initial algebra in Sets for the theory **T**, or, in other words, a minimal fixed point **X** = P<sub>T</sub>[X]**.
+This definition gives us an initial algebra in Sets for the theory **T**, or, in other words, a minimal fixed point **X** = P<sub>T</sub>[X]**. Intuitively, it is clear that we are talking about AST for expressions in theory **T**. These trees are exactly instances of an ADT for this theory.
 
 E.g., given a theory with a nullary operation **a<sub>0</sub>** and a <i>set</i> of unary operations **A**, the functor **X → 1+A×X** is polynomial (it corresponds to a theory with one nullary operation and a set **A** of unary operations; its fixpoint, **X = 1+A×X**, is an ADT that represents the type of strings of alphabet **A**, or, if you like, the type of lists of values from set **A**.
 
@@ -62,7 +62,9 @@ Another example, *magma* with a unit. A [magma](https://en.wikipedia.org/wiki/Ma
 
 ## Generalized Algebraic Data Type (GADT)
 
-For a "generalized" type, we extends our theory with more than one type. If you read a wiki page on GADT (in Haskell), they'll tell you, basically, that if you have just one "initial" type, it's not a GADT, it's an ADT. I think, if it's generalized, it should include, right? Let's think logically, if possible.
+For a "generalized" type, we extends our theory with more than one type. If you read a wiki page on GADT (in Haskell), they'll tell you, basically, that if you have just one "initial" type, it's not a GADT, it's an ADT. I think, if it's generalized, it should include, right? Let's think logically, if possible. On the other hand, in Haskell's GADT, there are prescriptions specifying types of arguments of expressions that belong to a given GADT - meaning that, in a sense, a GADT is less generalized than an ADT.
+
+We can actually generalize ADT properly, introducing the same notion, but for a multisorted algebraic theory.
 
 So, keeping in mind a multisorted algebraic theory, we define a GADT like this:
 
