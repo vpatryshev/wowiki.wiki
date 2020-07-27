@@ -82,7 +82,8 @@ For instance, for a vector space **𝕍** over **ℝ**, we have a theory that ha
 
 Another example (see [GADT in wiki](https://en.wikipedia.org/wiki/Generalized_algebraic_data_type) is build out of _Integer_ and _Boolean_ types via comparator predicate `==`. This operation takes two integers and produces a boolean value. Since we can also use logical connectives (which is a part of "logical theory") and some integer operations (defined by "the theory of integers"), we can build complex expressions that ensure we have correct type checking. But the basis of all this is just a multisorted algebraic theory.
 
-From a categorical point of view,...
+From a categorical point of view, we need to find a solution for representing a model of a multisorted algebra as an algebra.
+The trick is the following. Suppose we have n sorts in our theory, **S<sub>1</sub>,...,S<sub>n</sub>**. A model of such a theory would involve n types (or, in a category, n objects) **X<sub>1</sub>,...,X<sub>n</sub>**, randomly participating in operations, e.g. the first operation is defined on **X<sub>1</sub> × X<sub>2</sub>**, another on **X<sub>3</sub> × X<sub>5</sub> × X<sub>8</sub>**, etc. We can think of all these operations as being defined on **X<sub>1</sub> × X<sub>1</sub> × ... × X<sub>n</sub>**, and taking values in...???
 
 sources:
   - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
@@ -98,3 +99,4 @@ sources:
 - [effects bibliography (github)](https://github.com/yallop/effects-bibliography)
 - [reference compendium by xacid.dreamwidth.org](https://xacid.dreamwidth.org)
 - [Bartosz's explanations of all this, in Haskell](https://bartoszmilewski.com/2018/08/20/recursion-schemes-for-higher-algebras)
+- [S.MacLane, I.Moerdijk, "Sheaves in Geometry and Logic: A First Introduction to Topos Theory"](https://www.amazon.com/Sheaves-Geometry-Logic-Introduction-Universitext/dp/0387977104/ref=sr_1_1?dchild=1&qid=1595807966&s=books&sr=1-1)
