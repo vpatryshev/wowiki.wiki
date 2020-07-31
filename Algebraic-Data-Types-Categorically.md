@@ -1,4 +1,4 @@
-# WORK IN PROGRESS #
+# DRAFT #
 
 # Algebraic Data Types, Categorically
 
@@ -85,9 +85,18 @@ Another example (see [GADT in wiki](https://en.wikipedia.org/wiki/Generalized_al
 From a categorical point of view, we need to find a solution for representing a model of a multisorted algebra as an algebra.
 The trick is the following. Suppose we have n sorts in our theory, **S<sub>1</sub>,...,S<sub>n</sub>**. A model of such a theory would involve n types (or, in a category, n objects) **X<sub>1</sub>,...,X<sub>n</sub>**, randomly participating in operations, e.g. the first operation is defined on **X<sub>1</sub> × X<sub>2</sub>**, another on **X<sub>3</sub> × X<sub>5</sub> × X<sub>8</sub>**, etc. We can think of all these operations as being defined on one or more copies of **X<sub>1</sub> × X<sub>1</sub> × ... × X<sub>n</sub>**, and taking values in **X<sub>1</sub> × X<sub>1</sub> × ... × X<sub>n</sub>**. Let's denote this product as **X**; it's a compound type consisting of all "primitive" types.
 
-How can we transform our multisorted algebra operations to operations over **X**? First, a nullary operation, **() → X<sub>i</sub>** can be always represented as a constant unary operation **X<sub>i</sub> → X<sub>i</sub>**. Then, given a unary operation **X<sub>i</sub> → X<sub>j</sub>**, we can represent it as **X → X** by mapping i-th component of the product to **X<sub>j</sub>**, and all others mapping to themselves. Similarly, a binary operation **op: X<sub>i</sub>×X<sub>j</sub> → X<sub>j</sub>** can be represented as **X×X → X** by mapping the components participating in **op** using this operation, and more or less arbitrarily defining the operation on other components, by ...
+How can we transform our multisorted algebra operations to operations over **X**? First, a nullary operation, **() → X<sub>i</sub>** can be always represented as a constant unary operation **X<sub>i</sub> → X<sub>i</sub>**. Then, given a unary operation **X<sub>i</sub> → X<sub>j</sub>**, we can represent it as **X → X** by mapping i-th component of the product to **X<sub>j</sub>**, and all others mapping to themselves. Similarly, a binary operation **op: X<sub>i</sub>×X<sub>j</sub> → X<sub>k</sub>** can be represented as **X×X → X** by mapping the components participating in **op** using this operation, and more or less arbitrarily defining the operation on other components, by projecting the components. That is, we need to define **X×X → X<sub>m</sub>**, and we define it like this: for **m=k** it is defined by the operation **op: X<sub>i</sub>×X<sub>j</sub> → X<sub>k</sub>**, and for **m≠k** it is the projection of **m**-th component of **X = X<sub>1</sub> × X<sub>1</sub> × ... × X<sub>n</sub>**.
 
-sources:
+This way we can represent multisorted algebras as regular algebras. E.g. for a vector space **𝕍** over **ℝ** we will have operations on **ℝ** and **𝕍** and multiplication **ℝ×𝕍 → 𝕍**. The corresponding single-sorted algebra is an object (a set)
+**ℝ×𝕍** with operations **ℝ×𝕍 × ℝ×𝕍 → ℝ×𝕍** that, for number addition and multiplication, ignore the vector arguments:
+**plus(r1,v1,r2,v2) = (r1+r2, v1)**, **mult(r1,v1,r2,v2) = (r1*r2, v1)**, and for vector addition we ignore the number arguments:
+**vplus(r1,v1,r2,v2) = (r1, v1+v2)**. Multiplication of a vector by a number is defined as **vmult(r1,v1,r2,v2) = (r1, r1*v1)**.
+
+Having all this, we can easily build a functor for a given multisorted algebraic theory, and a category of algebras for such a functor. These algebras are (up to the unused components) will be a model of our theory.
+
+Returning to the type-theoretical view, we have, as a representation, a global type **T<sub>0</sub>**, which is a product of all possible types, for starters. Then our functor gives us a way to build the type of expressions, which is a union of all possible expressions. Recursively we build a type of syntax trees, which is a fixed point (the smallest one) of our functor.
+
+Sources:
   - [Type System (wiki)](https://en.wikipedia.org/wiki/Type_system)
   - [ADT (wiki)](https://en.wikipedia.org/wiki/Algebraic_data_type)
   - [ADT explained on SO](https://stackoverflow.com/questions/16770/haskells-algebraic-data-types/5917133#5917133)
