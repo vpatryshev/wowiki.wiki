@@ -1,4 +1,4 @@
-[algebraic theories, categorically](https://github.com/vpatryshev/wowiki/blob/master/Algebraic%20Data%20Types%20Categorically.md)
+[algebraic data types, categorically](https://github.com/vpatryshev/wowiki/blob/master/Algebraic%20Data%20Types%20Categorically.md)
 
 #### external links
 - [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
