@@ -42,12 +42,13 @@ Everything I want to keep is here.
 #### [[FP]]
 #### [[Math, Logic]]
 
-#### Литература
+#### Литература, искусство
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
 - [Ремарк, Триумфальная Арка](http://www.eunet.lv/library/win/INPROZ/REMARK/triumf.txt)
 - [Чуковский, "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
 - [Andrey Gavrilov, "Chainik, Fira and Andrey"](https://www.litmir.me/br/?b=200265)
 - [З.Зиник, "Русская Служба"](https://imwerden.de/pdf/zinik_russkaya_sluzhba_1993__ocr.pdf)
+- [Кира Найтли, "Анна Каренина"](https://fenglish.ru/movie/anna-karenina/)
 
 #### Social Networks
 - [mocum](https://mokum.place/)
