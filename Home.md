@@ -65,6 +65,7 @@ Everything I want to keep is here.
 - [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
 - [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be)
 - [impl of Angluin's DFA via learning](https://github.com/mattearnshaw/angluin)
+- [The world as a neural network](https://arxiv.org/pdf/2008.01540.pdf)
 
 #VSCode
 - [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
