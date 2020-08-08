@@ -69,9 +69,10 @@ Everything I want to keep is here.
 
 #VSCode
 - [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
+- [VSCode tricks](https://dzone.com/articles/10-tricks-every-developer-should-know-in-visual-st)
 
 #Misc
 - [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
 - [Prius hacks](https://www.google.com/search?safe=off&q=prius+software+hacks&oq=prius+software+hacks&gs_l=psy-ab.3..0.14132.22738.0.24083.24.23.1.0.0.0.104.1733.22j1.23.0....0...1.1.64.psy-ab..0.24.1733.6..35i39k1j0i131k1j0i67k1j0i20k1j0i22i30k1.tL9eaZf-1r8)
 - [A.E., "On the Electrodynamics of Moving Bodies"](https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies)
-[VSCode tricks](https://dzone.com/articles/10-tricks-every-developer-should-know-in-visual-st)
+- [Radio 3 en RTVE](https://www.rtve.es/radio/radio3/?fbclid=IwAR1oZ0HG5MSoWGSRmwP5WsCYEWS8zjMwqq-X0DS_zE1L1iiTO3Z6Fr4JYUY)
