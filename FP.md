@@ -19,3 +19,5 @@
 - [A simple type-theoretic language: Mini-TT](http://www.cse.chalmers.se/~bengt/papers/GKminiTT.pdf)
 - [On Understanding Data Abstraction, Revisited](http://www.cs.utexas.edu/~wcook/Drafts/2009/essay.pdf)
 - [An Intuition for Optics BY TONY MORRIS](https://about.chatroulette.com/posts/optics/)
+- [A.Konovalov](https://alexknvl.com/posts/)
+- [[A.Konovalov tweets](https://twitter.com/alexknvl)
