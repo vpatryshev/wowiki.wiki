@@ -17,3 +17,4 @@
 
 - [Scala Love 2020](https://www.youtube.com/playlist?list=PLBqWQH1MiwBSThMSFV4k4dGTZkS0mfbxo)
 - [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
+- [J. de Goes, typeclasses, 2020, youtube](https://www.youtube.com/watch?v=OwmHgL9F_9Q)
