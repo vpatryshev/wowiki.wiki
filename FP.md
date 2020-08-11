@@ -20,4 +20,5 @@
 - [On Understanding Data Abstraction, Revisited](http://www.cs.utexas.edu/~wcook/Drafts/2009/essay.pdf)
 - [An Intuition for Optics BY TONY MORRIS](https://about.chatroulette.com/posts/optics/)
 - [A.Konovalov](https://alexknvl.com/posts/)
-- [[A.Konovalov tweets](https://twitter.com/alexknvl)
+- [A.Konovalov tweets](https://twitter.com/alexknvl)
+- [Winitzki's book](https://winitzki.gitbooks.io/concurrency-in-reactions-declarative-multicore-in/content/)
