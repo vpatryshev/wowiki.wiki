@@ -49,6 +49,10 @@ Everything I want to keep is here.
 - [Andrey Gavrilov, "Chainik, Fira and Andrey"](https://www.litmir.me/br/?b=200265)
 - [З.Зиник, "Русская Служба"](https://imwerden.de/pdf/zinik_russkaya_sluzhba_1993__ocr.pdf)
 - [Кира Найтли, "Анна Каренина"](https://fenglish.ru/movie/anna-karenina/)
+- [The River of Love (Egyptian Anna Kareinina)](https://www.youtube.com/watch?v=aeobF02KPeI&feature=youtu.be)
+- <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
+- <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
+
 
 #### Social Networks
 - [mocum](https://mokum.place/)
