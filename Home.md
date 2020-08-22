@@ -17,7 +17,7 @@ Everything I want to keep is here.
 |  *sets and functions* | ∅⊆⊂∉∈∘×∩∪ | 
 |  *relations* | ≡≠≺↔≅ | 
 |  *Z-notation* | ▷ ◁ ⩤ ⩥ ≥ ≤  ≘   ⟨⟩ ◠ •  · ⨁ | 
-| *Emoticons* |  😀😠😡😢🙏🆗👍 [see also](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Facebook_like_thumb.png/897px-Facebook_like_thumb.png)|
+| *Emoticons* |  <font color="red">❤️</font>😀😠😡😢🙏🆗👍 [see also](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Facebook_like_thumb.png/897px-Facebook_like_thumb.png)|
 
 ### Links
 
