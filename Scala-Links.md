@@ -1,3 +1,4 @@
+- [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 - [Generalized Type Constraints in Scala](https://blog.bruchez.name/2015/11/generalized-type-constraints-in-scala.html)
 - [Scala Generalized Type constraints](https://herringtondarkholme.github.io/2014/09/30/scala-operator/)
 - [Implicit Design Patterns in Scala](https://www.lihaoyi.com/post/ImplicitDesignPatternsinScala.html)
