@@ -66,6 +66,7 @@ Everything I want to keep is here.
 - <code>S = λcLc</code> // e.g.
 
 # AI, ML
+- [Erik Meijer, Gradient Descent](https://www.youtube.com/watch?v=13eYMhuvmXE)
 - [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
 - [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be)
 - [impl of Angluin's DFA via learning](https://github.com/mattearnshaw/angluin)
