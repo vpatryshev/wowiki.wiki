@@ -39,6 +39,10 @@ Everything I want to keep is here.
 #### Javascript
 - [JavaScript Promises: An introduction](https://web.dev/promises/)
 
+#### Salesforce Apex
+- [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
+- [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
+
 #### [[FP]]
 #### [[Math, Logic]]
 
