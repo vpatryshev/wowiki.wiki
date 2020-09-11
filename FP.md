@@ -1,3 +1,4 @@
+- [The Algebra of Algebraic Data Types BY TONY MORRIS](https://about.chatroulette.com/posts/algebraic-data-types/)
 - [Optics by Example, book](https://leanpub.com/optics-by-example)
 - [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html)
 - [Макеев, Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
