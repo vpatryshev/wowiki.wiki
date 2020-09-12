@@ -1,9 +1,40 @@
+[FP Jargon Reference](https://github.com/hemanth/functional-programming-jargon)
+
+## Lambda
+- [Xiaojuan Cai, Yuxi Fu, The λ-calculus in the π-calculus](http://basics.sjtu.edu.cn/~yuxi/papers/Lambda_in_Pi.pdf)
+- [Barendregt, Lambda Calculus (pdf)](https://ttic.uchicago.edu/~dreyer/course/papers/barendregt.pdf)
+- [Барендрегт, Ламбда-исчисление (пдф)](http://inis.jinr.ru/sl/vol2/Mathematics/%D0%9C%D0%B0%D1%82.%D0%BB%D0%BE%D0%B3%D0%B8%D0%BA%D0%B0/%D0%91%D0%B0%D1%80%D0%B5%D0%BD%D0%B4%D1%80%D0%B5%D0%B3%D1%82,_%D0%9B%D0%B0%D0%BC%D0%B1%D0%B4%D0%B0-%D0%B8%D1%81%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5,1985.pdf)
+- [History of Lambda-calculus and Combinatory Logic](http://www.users.waitrose.com/~hindley/SomePapers_PDFs/2006CarHin,HistlamRp.pdf)
+- [Lambda for dummies](http://palmstroem.blogspot.com/2012/05/lambda-calculus-for-absolute-dummies.html?m=1&goback=.gde_41001_member_5796825318920589312#%21)
+- [Y-combinator](https://medium.com/@ayanonagon/the-y-combinator-no-not-that-one-7268d8d9c46)
+- [Augustss, "Lambda, polymorphic lambda, etc"](http://augustss.blogspot.com/2007/10/simpler-easier-in-recent-paper-simply.html)
+- [Linear Lambda Calculus](http://oleg.fi/gists/posts/2019-06-26-linear-church-encodings.html)
+- [Mogensen-Scott encoding](https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding)
+
+### Some Combinators
+- <code>ι = λf.((fS)K)</code>
+- <code>C = λfλgλx f(gx)</code> // just composition
+- <code>L = λxλf = f x x</code> // lifting (?)
+- <code>S = λcLc</code> // e.g.
+
+## Haskell
+- [Where did bind come from](https://stackoverflow.com/questions/21556158/where-did-bind-come-from/21556356#21556356)
+- [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
+- [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
+- [Д.Шевченко, Хаскель](https://www.ohaskell.guide/)
+- [djinn: Generate Haskell code from a type](https://hackage.haskell.org/package/djinn)
+- [nponeccop/haskell-exercises](https://github.com/nponeccop/haskell-exercises)
+- [Write you a Haskell](http://dev.stephendiehl.com/fun/)
+- [A Haskell monad for infinite search in finite time](http://math.andrej.com/2008/11/21/a-haskell-monad-for-infinite-search-in-finite-time/)
+
+## Other links
+- [Okmij, Continuations and Delimited Control](http://okmij.org/ftp/continuations/)
 - (Inheritance is not Subtyping](http://www.cs.utexas.edu/~wcook/papers/InheritanceSubtyping90/CookPOPL90.pdf)
 - [Reynolds, Types, Abstraction, and Parametric Polymorphism](http://www.cse.chalmers.se/edu/year/2010/course/DAT140_Types/Reynolds_typesabpara.pdf)
 - [Partiality is an effect](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/22/slides/tarmo.pdf) (they discovered Kleisli?)
 - [Railway-oriented programming](https://fsharpforfunandprofit.com/posts/recipe-part2/)
-- [Augustss, "Lambda, polymorphic lambda, etc"](http://augustss.blogspot.com/2007/10/simpler-easier-in-recent-paper-simply.html)
-- [Adam Chlipala, Certified Programming with Dependent Types](http://adam.chlipala.net/cpdt/)
+- [Adam Chlipala, Certified Programming with Dependent Types, 369 pages](Certified Programming with Dependent Types
+Adam Chlipala) [older version](http://adam.chlipala.net/cpdt/)
 - [Programming in Martin-Löf ’s Type Theory](http://www.cse.chalmers.se/research/group/logic/book/book.pdf)
 - [CATEGORICAL PROGRAMMING WITH INDUCTIVE AND COINDUCTIVE TYPES, VARMO VENE](https://kodu.ut.ee/~varmo/papers/thesis.pdf)
 - [Typestate-Oriented Programming](http://www.cs.cmu.edu/~aldrich/papers/onward2009-state.pdf)
@@ -21,7 +52,6 @@
 - [Impredicative Encodings of Inductive Types in HoTT](https://homotopytypetheory.org/2017/10/11/impredicative-encodings-of-inductive-types-in-hott/)
 - [de Goes, Tagless Horror](https://degoes.net/articles/tagless-horror)
 - [Shapeless Party Tricks in the Enterprise](https://github.com/ceedubs/shapeless-party-tricks-in-the-enterprise)
-- [Linear Lambda Calculus](http://oleg.fi/gists/posts/2019-06-26-linear-church-encodings.html)
 - [Substructural type systems](https://en.wikipedia.org/wiki/Substructural_type_system)
 - [Oregon 2014, "Types, Logic, Semantics, and Verification"](https://www.cs.uoregon.edu/research/summerschool/summer14/curriculum.html)
 - [The Little Typer](https://ru.b-ok2.org/book/3653198/b93f95)
@@ -42,5 +72,21 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [Gherkin, a dialect of Lisp](https://github.com/alandipert/gherkin)
 - [Simon PEYTON JONES, Tackling the Awkward Squad: monadic input/output, concurrency, exceptions, and foreign-language calls in Haskell](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/mark.pdf?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fsimonpj%2Fpapers%2Fmarktoberdorf%2Fmark.pdf)
 - [Greg Meredith, CtrlShift](https://drive.google.com/file/d/0B5I9qM5f_1cfeGlMRUllMnRsZGc/view)
+- [F* language](https://www.fstar-lang.org/#introduction)
+- [Existential Type Blog](https://existentialtype.wordpress.com/), [Parallelism is not Concurrerncy](https://existentialtype.wordpress.com/2011/03/17/parallelism-is-not-concurrency/)
+- [Luca Cardelli, Peter Wegner, On Understanding Types, Data Abstraction, and Polymorphism](http://lucacardelli.name/Papers/OnUnderstanding.A4.pdf)
+- [Milewski, Tambara Modules](https://bartoszmilewski.com/2016/01/21/tambara-modules/)
+- [Tardis. Программируем на машине времени](https://lambdasoft.ru/posts/2016-03-05--tardis.html)
+- [Theory of concatenative combinators](http://tunes.org/~iepos/joy.html)
+- [A tour of some useful recursive types](https://medium.com/@jaredtobin/a-tour-of-some-useful-recursive-types-8fa8e423b5b9#.y35qaw5sv)
+- [Partial Evaluation and Automatic Program Generation](http://www.itu.dk/people/sestoft/pebook/jonesgomardsestoft-a4.pdf)
+- [adaptive lock-free maps](https://legacy.cs.indiana.edu/~rrnewton/papers/icfp15_adaptive_data.pdf)
+- [From monoids to near-semirings: the essence of MonadPlus and Alternative](https://legacy.cs.indiana.edu/~rrnewton/papers/icfp15_adaptive_data.pdf)
+- [Fun with semirings: a functional pearl on the abuse of linear algebra](https://www.semanticscholar.org/paper/Fun-with-semirings%3A-a-functional-pearl-on-the-abuse-Dolan/2e43477e26a54b2d1a046c214055faee7ebc3544?p2df)
+- [Ralf Hinze, Lifting Operators and Laws](http://www.cs.ox.ac.uk/ralf.hinze/Lifting.pdf)
+
+
+
+
 
 
