@@ -86,6 +86,9 @@ Everything I want to keep is here.
 - [code beautifier](http://hilite.me/)
 - [wireless passwords from airports and lounges around the world](https://www.google.com/maps/d/u/0/viewer?mid=1Z1dI8hoBZSJNWFx2xr_MMxSxSxY&hl=en_US&ll=-3.81666561775622e-14%2C48.86813719999998&z=1)
 - [fontello: custom icons](http://fontello.com/)
+- [dialang - language placement tests](https://dialangweb.lancaster.ac.uk/getals)
+- [languages: listening practice](http://www.listeningpractice.org/)
+- [your files in dw](https://www.dreamwidth.org/file)
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
@@ -179,6 +182,7 @@ includes lambda and haskell
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
 - [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
 - [Secure Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
+- [JSLinux: linux in your browser](https://bellard.org/jslinux/)
 
 ## Latex
 - [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
