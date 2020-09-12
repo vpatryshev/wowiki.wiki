@@ -28,6 +28,11 @@ Everything I want to keep is here.
 - [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
 - [Rapidoid, fastest java http server](https://tinyurl.com/lambda20topologies)
 - [httpbin](http://httpbin.org/)
+- [Falsehoods Programmers Believe About Names](https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/)
+- [Fuck off as a service](https://foaas.com/)
+- [100 ideas for computing](https://github.com/samsquire/ideas)
+- [Beating the CAP Theorem Checklist](https://ferd.ca/beating-the-cap-theorem-checklist.html)
+- [Excuses for Lazy](http://programmingexcuses.com/)
 
 
 #### Rust
@@ -92,6 +97,7 @@ Everything I want to keep is here.
 - apropos
 
 #Misc
+- [Topo Map of California](https://caltopo.com/map.html#ll=37.19201,-121.68206&z=15&b=t)
 - [Shapecatcher](http://shapecatcher.com/)
 - [Detexify](http://detexify.kirelabs.org/classify.html)
 - [List of List of Lists](https://en.wikipedia.org/wiki/List_of_lists_of_lists)
