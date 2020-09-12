@@ -1,3 +1,4 @@
+
 - [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 - [Generalized Type Constraints in Scala](https://blog.bruchez.name/2015/11/generalized-type-constraints-in-scala.html)
 - [Scala Generalized Type constraints](https://herringtondarkholme.github.io/2014/09/30/scala-operator/)
@@ -25,3 +26,9 @@
 - [Michid, Json Jerk: a flexible JSON parser](https://michid.wordpress.com/)
 - [https://typelevel.org/](https://typelevel.org/)
 - [return on first some in list](https://stackoverflow.com/questions/3644154/scala-return-on-first-some-in-list)
+- [Chris Sachs, Designing with Abstract Types](https://drive.google.com/file/d/0BwRrcixvqFQgeTJZdVRaZ0hMU3ZMOFVKNlo2RENwN3c5ekZR/edit)
+- [Lihaoyi, fastparse](https://www.lihaoyi.com/fastparse/)
+- [me, combining variance in scala collections](https://docs.google.com/document/d/1sC42GKY7WvztXzgWPGDqFukZ0smZFmNnQksD_lJzm20/edit?usp=sharing)
+- [Existential types in Scala](https://www.scala-lang.org/files/archive/spec/2.11/03-types.html#existential-types)
+- [Scala Types are objects of Cartesian Closed Category](https://gist.github.com/zraffer/dee6aad36dc54f60fca005b2410239fb)
+- [Functions passing](https://infoscience.epfl.ch/record/205822/files/f-p.pdf)
