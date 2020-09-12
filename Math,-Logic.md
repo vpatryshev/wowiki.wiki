@@ -29,8 +29,16 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [S<sup>m</sup><sub>n</sub> theorem](https://en.wikipedia.org/wiki/Smn_theorem) (also called the translation lemma, parameter theorem, and the parameterization theorem) for a given programming language and positive integers m and n, there exists a particular algorithm that accepts as input the source code of a program with m + n free variables, together with m values. This algorithm generates source code that effectively substitutes the values for the first m free variables, leaving the rest of the variables free.
 - [Partial Commutative Monoids](https://hal.archives-ouvertes.fr/hal-01945446/file/jung2018iris.pdf)
 - [Lambda for dummies](http://palmstroem.blogspot.com/2012/05/lambda-calculus-for-absolute-dummies.html?m=1&goback=.gde_41001_member_5796825318920589312#%21)
-[Pierce’s Basic Category Theory for Computer Scientists – The Good Parts](https://eranmeir.wordpress.com/2013/08/28/pierces-basic-category-theory-for-computer-scientists-the-good-parts/)
-[New Foundations (wiki)](https://en.wikipedia.org/wiki/New_Foundations)
+- [Pierce’s Basic Category Theory for Computer Scientists – The Good Parts](https://eranmeir.wordpress.com/2013/08/28/pierces-basic-category-theory-for-computer-scientists-the-good-parts/)
+- [New Foundations (wiki)](https://en.wikipedia.org/wiki/New_Foundations)
+- [Course of HOTT](http://www.cs.cmu.edu/~rwh/courses/hott/)
+- [Just Kidding: Understanding Identity Elimination in Homotopy Type Theory](https://homotopytypetheory.org/2011/04/10/just-kidding-understanding-identity-elimination-in-homotopy-type-theory/)
+- [John Alan Robinson, Computational Logic: Memories of the Past and Challenges for the Future](http://www.computational-logic.org/iccl/downloads/Robinson-CL2000.pdf#!)
+- [Jean-Yves Girard](http://girard.perso.math.cnrs.fr/Accueil.html)
+- [Mike Shulman, From Set Theory to Type Theory](https://golem.ph.utexas.edu/category/2013/01/from_set_theory_to_type_theory.html)
+- [Mathematics for Computer Science](http://www.dave-reed.com/csc321.F13/LehmanLeightonMeyer.pdf)
+- [Principal Type Schemes for Functional Programs with Overloading and Subtyping](http://users.cis.fiu.edu/~smithg/papers/scp94.pdf)
+- [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
 
 ## Formal Methods
 - [Formal Methods -- Course Notes](https://www.academia.edu/1733551/CE304_Formal_Methods_Course_Notes#2)
