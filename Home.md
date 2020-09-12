@@ -27,6 +27,7 @@ Everything I want to keep is here.
 - [set up https on aws](https://hackernoon.com/how-to-set-up-https-for-your-domain-on-aws-8f771686603d)
 - [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
 - [Rapidoid, fastest java http server](https://tinyurl.com/lambda20topologies)
+- [httpbin](http://httpbin.org/)
 
 
 #### Rust
