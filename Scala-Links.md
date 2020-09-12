@@ -20,4 +20,5 @@
 - [Hidden features of Scala](https://stackoverflow.com/questions/1025181/hidden-features-of-scala)
 - [Scala Workflow](Scala workflow)
 - [Time to encourage meaningful type parameter names](https://www.scala-lang.org/old/node/11615%3fpage=2.html#comment-51718)
-- [Gherkin, a dialect of Lisp](https://github.com/alandipert/gherkin)
+- [Scala Love 2020](https://www.youtube.com/playlist?list=PLBqWQH1MiwBSThMSFV4k4dGTZkS0mfbxo)
+- [Scala style guide](https://docs.scala-lang.org/style/)
