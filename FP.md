@@ -1,3 +1,5 @@
+- (Inheritance is not Subtyping](http://www.cs.utexas.edu/~wcook/papers/InheritanceSubtyping90/CookPOPL90.pdf)
+- [Reynolds, Types, Abstraction, and Parametric Polymorphism](http://www.cse.chalmers.se/edu/year/2010/course/DAT140_Types/Reynolds_typesabpara.pdf)
 - [Partiality is an effect](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/22/slides/tarmo.pdf) (they discovered Kleisli?)
 - [Railway-oriented programming](https://fsharpforfunandprofit.com/posts/recipe-part2/)
 - [Augustss, "Lambda, polymorphic lambda, etc"](http://augustss.blogspot.com/2007/10/simpler-easier-in-recent-paper-simply.html)
@@ -38,3 +40,7 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [Styles of config propagation: Manual, Implicits, DynamicVariable, Reader](https://gist.github.com/retronym/1395578)
 - [Tim Perrett, Understanding the State Monad](https://timperrett.com/2013/11/25/understanding-state-monad/)
 - [Gherkin, a dialect of Lisp](https://github.com/alandipert/gherkin)
+- [Simon PEYTON JONES, Tackling the Awkward Squad: monadic input/output, concurrency, exceptions, and foreign-language calls in Haskell](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/mark.pdf?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fsimonpj%2Fpapers%2Fmarktoberdorf%2Fmark.pdf)
+- [Greg Meredith, CtrlShift](https://drive.google.com/file/d/0B5I9qM5f_1cfeGlMRUllMnRsZGc/view)
+
+
