@@ -21,7 +21,7 @@ Everything I want to keep is here.
 
 ### Links
 
-#### [[Scala Links]] Page
+#### (Scala)[[Scala Links]]
 
 #### Internets
 - [set up https on aws](https://hackernoon.com/how-to-set-up-https-for-your-domain-on-aws-8f771686603d)
@@ -38,6 +38,8 @@ Everything I want to keep is here.
 - [Generator of random entities](https://www.fakenamegenerator.com/order.php)
 - [Regex debugger](https://www.debuggex.com/)
 - [Noise generator](https://simplynoise.com/#mobile)
+- [Show My Street](http://showmystreet.com/)
+- [diagrams](https://app.diagrams.net/)
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
@@ -70,6 +72,8 @@ Everything I want to keep is here.
 - <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
 - [Шухаревские Хроники](https://issuu.com/romanbogolepov/docs/__________________/3)
+- [Ежи Ставински, Час Пик](https://www.e-reading.life/bookreader.php/126021/Stavinskiii_-_Chas_pik.html)
+- [Собачье сердце, итальянский, youtube](https://www.youtube.com/watch?v=BKmK6eVCA_E)
 
 
 #### Social Networks
@@ -113,7 +117,13 @@ Everything I want to keep is here.
 - [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
 - [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
 
+#Latex
+- [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
+- [Math](http://en.wikibooks.org/wiki/LaTeX/Mathematics)
+
 #Misc
+- [Jason Schwartz blog](https://www.bks2.com/)
+- [Bryan Ford, Packrat Parsing: a Practical Linear-Time Algorithm with Backtracking](https://pdos.csail.mit.edu/~baford/packrat/thesis/thesis.pdf)
 - [Whiteboad cleaner](https://gist.github.com/lelandbatey/8677901)
 - [Your location history](https://maps.google.com/locationhistory/b/0)
 - [Hidden Features](http://beerpla.net/2009/06/21/hidden-features-of-perl-php-javascript-c-c-c-java-ruby-python-and-others-collection-of-incredibly-useful-lists/)
