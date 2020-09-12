@@ -37,3 +37,4 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [Zippers and Comonads](http://mth.io/talks/zippers-and-comonads/#/52)
 - [Styles of config propagation: Manual, Implicits, DynamicVariable, Reader](https://gist.github.com/retronym/1395578)
 - [Tim Perrett, Understanding the State Monad](https://timperrett.com/2013/11/25/understanding-state-monad/)
+- [Gherkin, a dialect of Lisp](https://github.com/alandipert/gherkin)
