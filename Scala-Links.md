@@ -22,3 +22,6 @@
 - [Time to encourage meaningful type parameter names](https://www.scala-lang.org/old/node/11615%3fpage=2.html#comment-51718)
 - [Scala Love 2020](https://www.youtube.com/playlist?list=PLBqWQH1MiwBSThMSFV4k4dGTZkS0mfbxo)
 - [Scala style guide](https://docs.scala-lang.org/style/)
+- [Michid, Json Jerk: a flexible JSON parser](https://michid.wordpress.com/)
+- [https://typelevel.org/](https://typelevel.org/)
+- [return on first some in list](https://stackoverflow.com/questions/3644154/scala-return-on-first-some-in-list)
