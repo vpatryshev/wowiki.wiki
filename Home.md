@@ -37,7 +37,7 @@ Everything I want to keep is here.
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
 - [Generator of random entities](https://www.fakenamegenerator.com/order.php)
 - [Regex debugger](https://www.debuggex.com/)
-- []()
+- [Noise generator](https://simplynoise.com/#mobile)
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
@@ -58,6 +58,7 @@ Everything I want to keep is here.
 #### [[Math, Logic]]
 
 #### Литература, искусство
+- [Free Books Sifter](https://www.freebooksifter.com/)
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
 - [Ремарк, Триумфальная Арка](http://www.eunet.lv/library/win/INPROZ/REMARK/triumf.txt)
 - [Чуковский, "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
@@ -68,6 +69,7 @@ Everything I want to keep is here.
 - <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
 - <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
+- [Шухаревские Хроники](https://issuu.com/romanbogolepov/docs/__________________/3)
 
 
 #### Social Networks
@@ -92,7 +94,7 @@ Everything I want to keep is here.
 - [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
 - [VSCode tricks](https://dzone.com/articles/10-tricks-every-developer-should-know-in-visual-st)
 
-#Unix
+#shell
 - ncdu
 - man ascii
 - cd -
@@ -100,8 +102,21 @@ Everything I want to keep is here.
 - du | sort -n
 - nc
 - apropos
+- [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
+- [FP in Sh](https://quasimal.com/posts/2012-05-21-funsh.html)
+- [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
+- [habr, приемчики](https://habr.com/ru/post/221273/)
+- [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
+
+#Haskell
+- [Where did bind come from](https://stackoverflow.com/questions/21556158/where-did-bind-come-from/21556356#21556356)
+- [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
+- [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
 
 #Misc
+- [Whiteboad cleaner](https://gist.github.com/lelandbatey/8677901)
+- [Your location history](https://maps.google.com/locationhistory/b/0)
+- [Hidden Features](http://beerpla.net/2009/06/21/hidden-features-of-perl-php-javascript-c-c-c-java-ruby-python-and-others-collection-of-incredibly-useful-lists/)
 - [Hidden features of Postgres](https://stackoverflow.com/questions/761327/hidden-features-of-postgresql)
 - [kilthub: CMU research slides](https://kilthub.cmu.edu/)
 - [git from bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
