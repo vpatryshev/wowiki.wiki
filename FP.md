@@ -1,3 +1,6 @@
+- [Partiality is an effect](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/22/slides/tarmo.pdf) (they discovered Kleisli?)
+- [Railway-oriented programming](https://fsharpforfunandprofit.com/posts/recipe-part2/)
+- [Augustss, "Lambda, polymorphic lambda, etc"](http://augustss.blogspot.com/2007/10/simpler-easier-in-recent-paper-simply.html)
 - [Adam Chlipala, Certified Programming with Dependent Types](http://adam.chlipala.net/cpdt/)
 - [Programming in Martin-Löf ’s Type Theory](http://www.cse.chalmers.se/research/group/logic/book/book.pdf)
 - [CATEGORICAL PROGRAMMING WITH INDUCTIVE AND COINDUCTIVE TYPES, VARMO VENE](https://kodu.ut.ee/~varmo/papers/thesis.pdf)
@@ -29,3 +32,8 @@
 - [A.Konovalov](https://alexknvl.com/posts/)
 - [A.Konovalov tweets](https://twitter.com/alexknvl)
 - [Winitzki's book](https://winitzki.gitbooks.io/concurrency-in-reactions-declarative-multicore-in/content/)
+- [The Scalable Commutativity Rule:
+Designing Scalable Software for Multicore Processors](http://www.read.seas.harvard.edu/~kohler/pubs/clements13scalable.pdf)
+- [Zippers and Comonads](http://mth.io/talks/zippers-and-comonads/#/52)
+- [Styles of config propagation: Manual, Implicits, DynamicVariable, Reader](https://gist.github.com/retronym/1395578)
+- [Tim Perrett, Understanding the State Monad](https://timperrett.com/2013/11/25/understanding-state-monad/)
