@@ -26,6 +26,7 @@ Everything I want to keep is here.
 #### Internets
 - [set up https on aws](https://hackernoon.com/how-to-set-up-https-for-your-domain-on-aws-8f771686603d)
 - [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
+- [Rapidoid, fastest java http server](https://tinyurl.com/lambda20topologies)
 
 
 #### Rust
@@ -90,6 +91,8 @@ Everything I want to keep is here.
 - apropos
 
 #Misc
+- [Shapecatcher](http://shapecatcher.com/)
+- [Detexify](http://detexify.kirelabs.org/classify.html)
 - [List of List of Lists](https://en.wikipedia.org/wiki/List_of_lists_of_lists)
 - [GITHUB personal access to](https://medium.com/@ginnyfahs/github-error-authentication-failed-from-command-line-3a545bfd0ca8)
 - [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
