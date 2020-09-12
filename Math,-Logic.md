@@ -39,6 +39,8 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Mathematics for Computer Science](http://www.dave-reed.com/csc321.F13/LehmanLeightonMeyer.pdf)
 - [Principal Type Schemes for Functional Programs with Overloading and Subtyping](http://users.cis.fiu.edu/~smithg/papers/scp94.pdf)
 - [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
+- [Dan Marsden, Category Theory Using String Diagrams](http://arxiv.org/pdf/1401.7220v1.pdf)
+
 
 ## Formal Methods
 - [Formal Methods -- Course Notes](https://www.academia.edu/1733551/CE304_Formal_Methods_Course_Notes#2)
