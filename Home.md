@@ -44,6 +44,7 @@ Everything I want to keep is here.
 - [Font Awesome](https://fontawesome.com/start)
 - [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
 - [Free Online OCR](https://www.sodapdf.com/ocr-pdf/)
+- [Рисуем анимированную сцену с помощью css](https://m.habr.com/ru/post/247731/)
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
@@ -63,6 +64,14 @@ Everything I want to keep is here.
 #### [[FP]]
 #### [[Math, Logic]]
 
+#### Weather
+- [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
+- [Windy](https://www.windy.com/-Pressure-pressure?pressure,37.405,-121.179,5)
+
+#### Tikz
+- [diagrams](https://texample.net/tikz/examples/tag/diagrams/)
+- [graphs](https://texample.net/tikz/examples/graph/)
+
 #### Литература, искусство
 - <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
 - <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
@@ -74,6 +83,7 @@ Everything I want to keep is here.
 - [З.Зиник, "Русская Служба"](https://imwerden.de/pdf/zinik_russkaya_sluzhba_1993__ocr.pdf)
 - [Шухаревские Хроники](https://issuu.com/romanbogolepov/docs/__________________/3)
 - [Ежи Ставински, Час Пик](https://www.e-reading.life/bookreader.php/126021/Stavinskiii_-_Chas_pik.html)
+- [Торжество абырвалга](https://snob.ru/profile/26524/blog/62101)
 
 #### Кино
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
@@ -81,6 +91,7 @@ Everything I want to keep is here.
 - [The River of Love (Egyptian Anna Karenina)](https://www.youtube.com/watch?v=aeobF02KPeI&feature=youtu.be)
 - [Собачье сердце, итальянский, youtube](https://www.youtube.com/watch?v=BKmK6eVCA_E)
 - [Мосфильм, сотни фильмов](https://infosila.ee/main/1062-mosfilm-vylozhil-dlya-besplatnogo-prosmotra-bolee-500-filmov.html#ixzz3I2KtkrI2)
+- [Vyöhyke, Zone - Full Movie, English Subtitles](https://www.youtube.com/watch?v=EwkIaJX3hmg)
 
 
 #### Social Networks
@@ -94,18 +105,18 @@ Everything I want to keep is here.
 - <code>L = λxλf = f x x</code> // lifting (?)
 - <code>S = λcLc</code> // e.g.
 
-# AI, ML
+## AI, ML
 - [Erik Meijer, Gradient Descent](https://www.youtube.com/watch?v=13eYMhuvmXE)
 - [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
 - [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be)
 - [impl of Angluin's DFA via learning](https://github.com/mattearnshaw/angluin)
 - [The world as a neural network](https://arxiv.org/pdf/2008.01540.pdf)
 
-#VSCode
+## VSCode
 - [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
 - [VSCode tricks](https://dzone.com/articles/10-tricks-every-developer-should-know-in-visual-st)
 
-#shell
+## shell
 - ncdu
 - man ascii
 - cd -
@@ -119,18 +130,22 @@ Everything I want to keep is here.
 - [habr, приемчики](https://habr.com/ru/post/221273/)
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
 - [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
+- [Secure Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
 
-#Haskell
+## Haskell
 - [Where did bind come from](https://stackoverflow.com/questions/21556158/where-did-bind-come-from/21556356#21556356)
 - [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
 - [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
 - [Д.Шевченко, Хаскель](https://www.ohaskell.guide/)
+- [djinn: Generate Haskell code from a type](https://hackage.haskell.org/package/djinn)
+- [nponeccop/haskell-exercises](https://github.com/nponeccop/haskell-exercises)
 
-#Latex
+## Latex
 - [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
 - [Math](http://en.wikibooks.org/wiki/LaTeX/Mathematics)
 
-#Misc
+##Misc
+- [Elements of Style Cheatsheet](http://www.nieboer.org/wp-content/uploads/2011/12/Elements-of-style-cheatsheet.pdf)
 - [Jason Schwartz blog](https://www.bks2.com/)
 - [Bryan Ford, Packrat Parsing: a Practical Linear-Time Algorithm with Backtracking](https://pdos.csail.mit.edu/~baford/packrat/thesis/thesis.pdf)
 - [Whiteboad cleaner](https://gist.github.com/lelandbatey/8677901)
@@ -152,3 +167,5 @@ Everything I want to keep is here.
 - [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
 - [Radio 3 en RTVE](https://www.rtve.es/radio/radio3/?fbclid=IwAR1oZ0HG5MSoWGSRmwP5WsCYEWS8zjMwqq-X0DS_zE1L1iiTO3Z6Fr4JYUY)
 - [Изучаем корейский](https://bytebuster463.livejournal.com/1132979.html?style=mine#cutid1)
+- [https://nponeccop.livejournal.com/](https://nponeccop.livejournal.com/)
+- [Modern SQL](https://www.slideshare.net/MarkusWinand/modern-sql)
