@@ -1,6 +1,7 @@
 [algebraic data types, categorically](https://github.com/vpatryshev/wowiki/blob/master/Algebraic%20Data%20Types%20Categorically.md)
 
 #### links
+- [HoTT, A Formalized Interpreter](https://homotopytypetheory.org/2014/08/19/a-formalized-interpreter/)
 - [Linear Dependent Types for Differential Privacy](https://www.cis.upenn.edu/~ahae/papers/dfuzz-popl2013.pdf)
 - [Wadler, The Girard-Reynolds Isomorphism (second edition)](http://homepages.inf.ed.ac.uk/wadler/papers/gr2/gr2.pdf)
 - [Bernardy, Proofs for Free](http://publications.lib.chalmers.se/records/fulltext/local_135303.pdf)
@@ -40,7 +41,16 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Principal Type Schemes for Functional Programs with Overloading and Subtyping](http://users.cis.fiu.edu/~smithg/papers/scp94.pdf)
 - [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
 - [Dan Marsden, Category Theory Using String Diagrams](http://arxiv.org/pdf/1401.7220v1.pdf)
-
+- [Variation on Cubical sets](http://www.cse.chalmers.se/~coquand/comp.pdf)
+- [Awesome #categorytheory, κζ-calculus vault](https://twitter.com/irrequietus/status/534395951398801408)
+- [Math as hidden reality (video)[https://www.youtube.com/watch?v=YnqQ-BWMHrE]
+- [В. А. Рохлин, Преподавание математики нематематикам](http://www.mathsoc.spb.ru/pantheon/rokhlin/Rokhlin.pdf)
+- [Cat Theory for Scientists](http://math.mit.edu/~dspivak/CT4S.pdf)
+- [Mona: decidable arithmetic in practice](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.42.7394&rep=rep1&type=pdf)
+- [Mike ShulmanScones, Logical Relations, and Parametricity](https://golem.ph.utexas.edu/category/2013/04/scones_logical_relations_and_p.html)
+- [principle of equivalence (nlab)](https://ncatlab.org/nlab/show/principle+of+equivalence)
+- Zeit Raffer: [agda cats](https://github.com/zeitraffer/agda-cats), [idris cats](https://github.com/zeitraffer/idris-cats)
+- [P.N. Benton G.M. Biermany V.C.V. de Paiva, Computational Types from a Logical Perspective I](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.36.5778&rep=rep1&type=pdf)
 
 ## Formal Methods
 - [Formal Methods -- Course Notes](https://www.academia.edu/1733551/CE304_Formal_Methods_Course_Notes#2)
