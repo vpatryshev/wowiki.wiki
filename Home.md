@@ -21,7 +21,7 @@ Everything I want to keep is here.
 
 ### Links
 
-#### (Scala)[[Scala Links]]
+#### [[Scala Links]]
 
 #### Internets
 - [set up https on aws](https://hackernoon.com/how-to-set-up-https-for-your-domain-on-aws-8f771686603d)
@@ -40,6 +40,10 @@ Everything I want to keep is here.
 - [Noise generator](https://simplynoise.com/#mobile)
 - [Show My Street](http://showmystreet.com/)
 - [diagrams](https://app.diagrams.net/)
+- [MD syntax](https://confluence.atlassian.com/bitbucketserver/markdown-syntax-guide-776639995.html)
+- [Font Awesome](https://fontawesome.com/start)
+- [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
+- [Free Online OCR](https://www.sodapdf.com/ocr-pdf/)
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
@@ -60,20 +64,23 @@ Everything I want to keep is here.
 #### [[Math, Logic]]
 
 #### Литература, искусство
+- <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
+- <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
 - [Free Books Sifter](https://www.freebooksifter.com/)
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
 - [Ремарк, Триумфальная Арка](http://www.eunet.lv/library/win/INPROZ/REMARK/triumf.txt)
 - [Чуковский, "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
 - [Andrey Gavrilov, "Chainik, Fira and Andrey"](https://www.litmir.me/br/?b=200265)
 - [З.Зиник, "Русская Служба"](https://imwerden.de/pdf/zinik_russkaya_sluzhba_1993__ocr.pdf)
-- [Кира Найтли, "Анна Каренина"](https://fenglish.ru/movie/anna-karenina/)
-- [The River of Love (Egyptian Anna Karenina)](https://www.youtube.com/watch?v=aeobF02KPeI&feature=youtu.be)
-- <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
-- <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
-- [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
 - [Шухаревские Хроники](https://issuu.com/romanbogolepov/docs/__________________/3)
 - [Ежи Ставински, Час Пик](https://www.e-reading.life/bookreader.php/126021/Stavinskiii_-_Chas_pik.html)
+
+#### Кино
+- [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
+- [Кира Найтли, "Анна Каренина"](https://fenglish.ru/movie/anna-karenina/)
+- [The River of Love (Egyptian Anna Karenina)](https://www.youtube.com/watch?v=aeobF02KPeI&feature=youtu.be)
 - [Собачье сердце, итальянский, youtube](https://www.youtube.com/watch?v=BKmK6eVCA_E)
+- [Мосфильм, сотни фильмов](https://infosila.ee/main/1062-mosfilm-vylozhil-dlya-besplatnogo-prosmotra-bolee-500-filmov.html#ixzz3I2KtkrI2)
 
 
 #### Social Networks
@@ -111,11 +118,13 @@ Everything I want to keep is here.
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
 - [habr, приемчики](https://habr.com/ru/post/221273/)
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
+- [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
 
 #Haskell
 - [Where did bind come from](https://stackoverflow.com/questions/21556158/where-did-bind-come-from/21556356#21556356)
 - [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
 - [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
+- [Д.Шевченко, Хаскель](https://www.ohaskell.guide/)
 
 #Latex
 - [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
