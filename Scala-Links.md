@@ -2,7 +2,6 @@
 - [Generalized Type Constraints in Scala](https://blog.bruchez.name/2015/11/generalized-type-constraints-in-scala.html)
 - [Scala Generalized Type constraints](https://herringtondarkholme.github.io/2014/09/30/scala-operator/)
 - [Implicit Design Patterns in Scala](https://www.lihaoyi.com/post/ImplicitDesignPatternsinScala.html)
-- [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
 - [What do <:<, <%<, and =:= mean in Scala 2.8, and where are they documented?](https://stackoverflow.com/questions/3427345/what-do-and-mean-in-scala-2-8-and-where-are-they-documented)
 - ##### Scala Mad, Tagless Final
   - Talk1 [youtube](https://www.youtube.com/watch?v=IjrR5isbGo0), [slides](https://docs.google.com/presentation/d/13aIIeicm4r-9iorLmVBuezPnzkyh1E-bDDxuNtp8e4w/edit#slide=id.g8873dc9f6e_0_649),[code](https://github.com/hablapps/tagless-final-tutorial)
@@ -16,6 +15,9 @@
   - [when are two methods less alike](https://typelevel.org/blog/2015/07/16/method-equiv.html#when-are-two-methods-less-alike)
   - [If I forget a refinement](https://typelevel.org/blog/2015/07/19/forget-refinement-aux.html)
 
-- [Scala Love 2020](https://www.youtube.com/playlist?list=PLBqWQH1MiwBSThMSFV4k4dGTZkS0mfbxo)
 - [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
 - [J. de Goes, typeclasses, 2020, youtube](https://www.youtube.com/watch?v=OwmHgL9F_9Q)
+- [Hidden features of Scala](https://stackoverflow.com/questions/1025181/hidden-features-of-scala)
+- [Scala Workflow](Scala workflow)
+- [Time to encourage meaningful type parameter names](https://www.scala-lang.org/old/node/11615%3fpage=2.html#comment-51718)
+- [Gherkin, a dialect of Lisp](https://github.com/alandipert/gherkin)
