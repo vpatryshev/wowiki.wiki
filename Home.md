@@ -33,7 +33,11 @@ Everything I want to keep is here.
 - [100 ideas for computing](https://github.com/samsquire/ideas)
 - [Beating the CAP Theorem Checklist](https://ferd.ca/beating-the-cap-theorem-checklist.html)
 - [Excuses for Lazy](http://programmingexcuses.com/)
-
+- [How to choose colour](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
+- [HTTP posters](https://github.com/bigcompany/know-your-http)
+- [Generator of random entities](https://www.fakenamegenerator.com/order.php)
+- [Regex debugger](https://www.debuggex.com/)
+- []()
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
@@ -63,6 +67,7 @@ Everything I want to keep is here.
 - [The River of Love (Egyptian Anna Karenina)](https://www.youtube.com/watch?v=aeobF02KPeI&feature=youtu.be)
 - <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
 - <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
+- [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
 
 
 #### Social Networks
@@ -97,6 +102,11 @@ Everything I want to keep is here.
 - apropos
 
 #Misc
+- [Hidden features of Postgres](https://stackoverflow.com/questions/761327/hidden-features-of-postgresql)
+- [kilthub: CMU research slides](https://kilthub.cmu.edu/)
+- [git from bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
+- [sequitur](http://www.sequitur.info/)
+- [Bill Gates' Windows Rant](https://blog.seattlepi.com/microsoft/2008/06/24/full-text-an-epic-bill-gates-e-mail-rant/)
 - [Topo Map of California](https://caltopo.com/map.html#ll=37.19201,-121.68206&z=15&b=t)
 - [Shapecatcher](http://shapecatcher.com/)
 - [Detexify](http://detexify.kirelabs.org/classify.html)
@@ -107,3 +117,4 @@ Everything I want to keep is here.
 - [A.E., "On the Electrodynamics of Moving Bodies"](https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies)
 - [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
 - [Radio 3 en RTVE](https://www.rtve.es/radio/radio3/?fbclid=IwAR1oZ0HG5MSoWGSRmwP5WsCYEWS8zjMwqq-X0DS_zE1L1iiTO3Z6Fr4JYUY)
+- [Изучаем корейский](https://bytebuster463.livejournal.com/1132979.html?style=mine#cutid1)
