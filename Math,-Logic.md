@@ -1,6 +1,9 @@
 [algebraic data types, categorically](https://github.com/vpatryshev/wowiki/blob/master/Algebraic%20Data%20Types%20Categorically.md)
 
-#### external links
+#### links
+- [Linear Dependent Types for Differential Privacy](https://www.cis.upenn.edu/~ahae/papers/dfuzz-popl2013.pdf)
+- [Wadler, The Girard-Reynolds Isomorphism (second edition)](http://homepages.inf.ed.ac.uk/wadler/papers/gr2/gr2.pdf)
+- [Bernardy, Proofs for Free](http://publications.lib.chalmers.se/records/fulltext/local_135303.pdf)
 - [Uli Furbach, Logic for Computer Scientists](https://en.wikibooks.org/wiki/Logic_for_Computer_Scientists)
 - [François Métayer, Fixed points of functors](https://www.irif.fr/~metayer/PDF/fix.pdf)
 - [Valeria de Paiva, Encyclopedia](https://github.com/vcvpaiva/Encyclopedia)
@@ -25,3 +28,14 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Kleene's T predicate](https://en.wikipedia.org/wiki/Kleene%27s_T_predicate) Informally, the T predicate tells whether a particular computer program will halt when run with a particular input, and the corresponding U function is used to obtain the results of the computation if the program does halt.
 - [S<sup>m</sup><sub>n</sub> theorem](https://en.wikipedia.org/wiki/Smn_theorem) (also called the translation lemma, parameter theorem, and the parameterization theorem) for a given programming language and positive integers m and n, there exists a particular algorithm that accepts as input the source code of a program with m + n free variables, together with m values. This algorithm generates source code that effectively substitutes the values for the first m free variables, leaving the rest of the variables free.
 - [Partial Commutative Monoids](https://hal.archives-ouvertes.fr/hal-01945446/file/jung2018iris.pdf)
+- [Lambda for dummies](http://palmstroem.blogspot.com/2012/05/lambda-calculus-for-absolute-dummies.html?m=1&goback=.gde_41001_member_5796825318920589312#%21)
+[Pierce’s Basic Category Theory for Computer Scientists – The Good Parts](https://eranmeir.wordpress.com/2013/08/28/pierces-basic-category-theory-for-computer-scientists-the-good-parts/)
+[New Foundations (wiki)](https://en.wikipedia.org/wiki/New_Foundations)
+
+## Formal Methods
+- [Formal Methods -- Course Notes](https://www.academia.edu/1733551/CE304_Formal_Methods_Course_Notes#2)
+- [Another formal methods course](http://www.cs.bu.edu/faculty/kfoury/UNI-Teaching/CS512-Spring13/index.html)
+- [Readings in formal methods](http://www.cs.colorado.edu/~srirams/classes/doku.php/readings_in_formal-methods_fall_2012)
+- [Intro to Formal Methods, Cornell](http://www.cs.cornell.edu/courses/cs5860/2011fa/schedule.php)
+- [Software Engineering, Formal methods (Chalmers)
+- [Z book](http://www.zuser.org/zbook)
