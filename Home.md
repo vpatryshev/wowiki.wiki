@@ -45,6 +45,47 @@ Everything I want to keep is here.
 - [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
 - [Free Online OCR](https://www.sodapdf.com/ocr-pdf/)
 - [Рисуем анимированную сцену с помощью css](https://m.habr.com/ru/post/247731/)
+- *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
+- [The architecture of open-source applications](http://aosabook.org/en/index.html)
+- [sharpc. Теорминимум для программиста](https://sharpc.livejournal.com/67583.html)
+- [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
+- [Use of Formal Methods at Amazon Web Services](http://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf)
+- [SQL antipatterns strike back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back)
+- [Software architecture book](https://www.softwarearchitecturebook.com/) [slides](http://www.softwarearchitecturebook.com/svn/main/slides/ppt/)
+- [reveal.js is an open source HTML presentation framework](https://github.com/hakimel/reveal.js/)
+- [orleanz, Livejournal IPS](https://github.com/orleanz/livejournal-ips)
+- [The DCI Architecture: A New Vision of Object-Oriented Programming by Trygve Reenskaug and James O. Coplien](https://www.artima.com/articles/dci_vision.html)
+- [красота без прикрытия, жж](https://gadinagod.livejournal.com/)
+- [On Monolithic Repositories](https://gregoryszorc.com/blog/2014/09/09/on-monolithic-repositories/)
+- [Practical UML](http://edn.embarcadero.com/article/31863)
+- [Me on keybase](https://keybase.io/vpatryshev?refresh=3f1dc#panel-actions-profile)
+- [Crime Data Map](https://cityprotect.com/map/list/agencies?toDate=2020-09-12T23:59:59.999Z&fromDate=2020-09-09T00:00:00.000Z&pageSize=2000&parentIncidentTypeIds=149,150,148,8,97,104,165,98,100,179,178,180,101,99,103,163,168,166,12,161,14,16,15&zoomLevel=5&latitude=36.18646141845831&longitude=-114.50924894784504&days=1,2,3,4,5,6,7&startHour=0&endHour=24&timezone=%2B00:00&relativeDate=custom)
+- [Software Design Principles](https://www.oodesign.com/design-principles.html)
+- [online JSON beautifier](http://javascriptcompress.herokuapp.com/jsbeautify)
+- [Fowler, Microservices](https://martinfowler.com/articles/microservices.html)
+- [keyboard bookmarklets](http://vpatryshev.blogspot.com/2008/11/find-your-language-below-and-drag-grey.html)
+- [inside check numbers](https://supersat-tech.livejournal.com/3727.html)
+- [papers we love, data structures](https://github.com/e3krisztian/papers-we-love/blob/6b72177f3df7bfa71da5bf921318ae2df722f76f/data_structures/README.md)
+- [On Breaking SAML: Be Whoever You Want to Be](https://www.usenix.org/system/files/conference/usenixsecurity12/sec12-final91-8-23-12.pdf)
+- [правильные ударения](http://ia100.mycdn.me/image?t=0&bid=804118005028&id=804118005028&plc=WEB&tkn=%2A3YzXZJlrnwb6yNYTJ4a4oK5PQ34)
+- [Cap'n'proto data exchange protocol](https://capnproto.org/)
+- [Michael O. Church, Why “Agile” and especially Scrum are terrible](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/)
+- [Awesome falsehoods](https://github.com/jameslk/awesome-falsehoods)
+- [европейская система уровней владения языком](https://mipt.ru/education/chair/foreign_languages/articles/european_levels.php)
+- [my keyboard test page](http://myjavatools.com/k/kas/index.html)
+- [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
+- [deep learning machine setup](https://github.com/floydhub/dl-setup)
+- [Natural selection and veridical perceptions](http://cogsci.uci.edu/~ddhoff/PerceptualEvolution.pdf)
+- [Learn Braille](https://imgur.com/gallery/2caEl)
+- [deep art photo converter](https://deepart.io/)
+- [web economy bs generator](https://www.dack.com/web/bullshit.html)
+- [Intro to R](https://cran.r-project.org/doc/manuals/R-intro.pdf), [R dev tools](https://github.com/mattdowle/devtools)
+- [Text2ASCIIart](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
+- [Big O cheat sheet](https://www.bigocheatsheet.com/)
+- [ljsm - livejournal backup](https://github.com/ati/ljsm)
+- [code beautifier](http://hilite.me/)
+- [wireless passwords from airports and lounges around the world](https://www.google.com/maps/d/u/0/viewer?mid=1Z1dI8hoBZSJNWFx2xr_MMxSxSxY&hl=en_US&ll=-3.81666561775622e-14%2C48.86813719999998&z=1)
+- [fontello: custom icons](http://fontello.com/)
 
 #### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
@@ -56,12 +97,17 @@ Everything I want to keep is here.
 
 #### Javascript
 - [JavaScript Promises: An introduction](https://web.dev/promises/)
+- [Using XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)
+- [jslab](http://www.gbbservices.com/prog/jslab.html)
+- [js testbed](http://myjavatools.com/js.html)
 
 #### Salesforce Apex
 - [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
 - [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
 
 #### [[FP]]
+includes lambda and haskell
+
 #### [[Math, Logic]]
 
 #### Weather
@@ -84,12 +130,20 @@ Everything I want to keep is here.
 - [Шухаревские Хроники](https://issuu.com/romanbogolepov/docs/__________________/3)
 - [Ежи Ставински, Час Пик](https://www.e-reading.life/bookreader.php/126021/Stavinskiii_-_Chas_pik.html)
 - [Торжество абырвалга](https://snob.ru/profile/26524/blog/62101)
+- [Клещенко, Наследники Фауста](http://samlib.ru/k/kleshenko_e_w/faust.shtml)
+- [Факторы Риска на Автомобильной Дороге](http://www.netvalley.com/road_stat/Highway_Stats.htm)
+- [С.Солоух. Естественные Науки](https://bookmate.com/books/Fee19aB5)
+- [Лев Смирнов, "мрак на землю падет..."](https://stihi.ru/2013/03/12/8080) и [др.](https://stihi.ru/avtor/levsmirnoff)
+- [aucubagold's опись библиотек](https://aucubagold.livejournal.com/2227742.html)
+- [free e-books](https://www.planetebook.com/ebooks/)
+- [Culture vs. Copyright by Anatoly Volynets](http://cvc.culturedialogue.org/wordpress/the-book/)
+
 
 #### Кино
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
 - [Кира Найтли, "Анна Каренина"](https://fenglish.ru/movie/anna-karenina/)
 - [The River of Love (Egyptian Anna Karenina)](https://www.youtube.com/watch?v=aeobF02KPeI&feature=youtu.be)
-- [Собачье сердце, итальянский, youtube](https://www.youtube.com/watch?v=BKmK6eVCA_E)
+- [Собачье сердце, итальянский, 1976, youtube](https://www.youtube.com/watch?v=BKmK6eVCA_E)
 - [Мосфильм, сотни фильмов](https://infosila.ee/main/1062-mosfilm-vylozhil-dlya-besplatnogo-prosmotra-bolee-500-filmov.html#ixzz3I2KtkrI2)
 - [Vyöhyke, Zone - Full Movie, English Subtitles](https://www.youtube.com/watch?v=EwkIaJX3hmg)
 
@@ -98,12 +152,6 @@ Everything I want to keep is here.
 - [mocum](https://mokum.place/)
 - [zulip (categories group)](https://categorytheory.zulipchat.com/login/#reload:267733478396) 
 - [scuttlebutt (decentralized platform)](https://scuttlebutt.nz/)
-
-## Some Combinators
-- <code>ι = λf.((fS)K)</code>
-- <code>C = λfλgλx f(gx)</code> // just composition
-- <code>L = λxλf = f x x</code> // lifting (?)
-- <code>S = λcLc</code> // e.g.
 
 ## AI, ML
 - [Erik Meijer, Gradient Descent](https://www.youtube.com/watch?v=13eYMhuvmXE)
@@ -131,14 +179,6 @@ Everything I want to keep is here.
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
 - [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
 - [Secure Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
-
-## Haskell
-- [Where did bind come from](https://stackoverflow.com/questions/21556158/where-did-bind-come-from/21556356#21556356)
-- [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
-- [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
-- [Д.Шевченко, Хаскель](https://www.ohaskell.guide/)
-- [djinn: Generate Haskell code from a type](https://hackage.haskell.org/package/djinn)
-- [nponeccop/haskell-exercises](https://github.com/nponeccop/haskell-exercises)
 
 ## Latex
 - [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
