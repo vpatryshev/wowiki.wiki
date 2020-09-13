@@ -87,6 +87,14 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [F Thomson Leighton, Albert R Meyer, Mathematics for Computer Science](https://courses.csail.mit.edu/6.042/spring17/mcs.pdf)
 - [M.Stay, Category Theory in JavaScript](https://jscategory.wordpress.com/)
 - [Chasing diagrams in cryptography](https://arxiv.org/pdf/1401.6488.pdf)
+- [Olivia Caramello, Topos-theoretic background](http://www.oliviacaramello.com/Unification/ToposTheoreticPreliminariesOliviaCaramello.pdf)
+- [Shut up and let me think! Or why you should work on the foundations of quantum mechanics as much as you please](https://arxiv.org/pdf/1308.5619.pdf)
+- [G.L.Litvinov, Tropical Mathematics, Idempotent Analysis, Classical Mechanics and Geometry](https://arxiv.org/pdf/1005.1247.pdf)
+- [A THEORY OF TRANSFORMATION MONOIDS: COMBINATORICS AND REPRESENTATION THEORY](https://arxiv.org/pdf/1004.2982.pdf)
+- [J. McCarthy, On the Model Theory of Knowledge](http://jmc.stanford.edu/articles/model/model.html)
+- [Kripke–Platek set theory](https://en.wikipedia.org/wiki/Kripke%E2%80%93Platek_set_theory)
+- [Algebraic Set Theory](http://www.phil.cmu.edu/projects/ast/)
+- [Baez, Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
 
 
 
@@ -96,5 +104,5 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Readings in formal methods](http://www.cs.colorado.edu/~srirams/classes/doku.php/readings_in_formal-methods_fall_2012)
 - [Intro to Formal Methods, Cornell](http://www.cs.cornell.edu/courses/cs5860/2011fa/schedule.php)
 - [Software Engineering, Formal methods (Chalmers)
-- [Z book](http://www.zuser.org/zbook)
+- [Z book](http://www.zuser.org/zbook), [alt](http://images4.wikia.nocookie.net/formalmethods/images/4/4e/Zbook.pdf)
 - [Use of Formal Methods at Amazon Web Services](http://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf)
