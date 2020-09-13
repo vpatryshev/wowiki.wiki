@@ -68,8 +68,14 @@ Everything I want to keep is here.
 - [history timeline](https://ybogdanov.github.io/history-timeline/)
 - [California hot springs](https://www.outdoorproject.com/travel/14-soak-worthy-california-hot-springs)
 - [Crime Data Map](https://cityprotect.com/map/list/agencies?toDate=2020-09-12T23:59:59.999Z&fromDate=2020-09-09T00:00:00.000Z&pageSize=2000&parentIncidentTypeIds=149,150,148,8,97,104,165,98,100,179,178,180,101,99,103,163,168,166,12,161,14,16,15&zoomLevel=5&latitude=36.18646141845831&longitude=-114.50924894784504&days=1,2,3,4,5,6,7&startHour=0&endHour=24&timezone=%2B00:00&relativeDate=custom)
+- [Your location history](https://maps.google.com/locationhistory/b/0)
+- [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
 
-
+#### Weather
+- [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
+- [Windy](https://www.windy.com/-Pressure-pressure?pressure,37.405,-121.179,5)
+- [Ventusky](https://www.ventusky.com/?p=35.2;-111.9;3&l=pm25)
+- [weather.gov](https://www.weather.gov/)
 
 ### Linguistics
 - [правильные ударения](http://ia100.mycdn.me/image?t=0&bid=804118005028&id=804118005028&plc=WEB&tkn=%2A3YzXZJlrnwb6yNYTJ4a4oK5PQ34)
@@ -81,23 +87,19 @@ Everything I want to keep is here.
 - [mango](https://mangolanguages.com/)
 - [Mastering Style: The Learning and Teaching of Writing](https://www.youtube.com/watch?v=cYhjo5O-nfg)
 - [Русские проблемы в английской речи](https://www.e-reading.club/book.php?book=99688)
+- [Изучаем корейский](https://bytebuster463.livejournal.com/1132979.html?style=mine#cutid1)
 
-#### [[Comp Sci]]
+### [[Comp Sci]]
 Computing: algorithms, data structures, languages, tools, git
+
+### [[FP]]
+includes lambda and haskell
+
+### [[Math, Logic]]
 
 ### [[Scala Links]]
 
-#### [[FP]]
-includes lambda and haskell
-
-#### [[Math, Logic]]
-
-#### Weather
-- [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
-- [Windy](https://www.windy.com/-Pressure-pressure?pressure,37.405,-121.179,5)
-- [Ventusky](https://www.ventusky.com/?p=35.2;-111.9;3&l=pm25)
-
-#### Литература, искусство
+### Литература, искусство
 - <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
 - <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
 - [Free Books Sifter](https://www.freebooksifter.com/)
@@ -145,17 +147,14 @@ includes lambda and haskell
 - [zulip (categories group)](https://categorytheory.zulipchat.com/login/#reload:267733478396) 
 - [scuttlebutt (decentralized platform)](https://scuttlebutt.nz/)
 - [Asphodel-Lee](https://asphodel-lee.blogspot.com/?fbclid=IwAR1bJzuIlubcC9aAUQjqG45TdE47XDJPzymd448OQtTs_eUQB4JqgESvSsI)
+- [Jason Schwartz blog](https://www.bks2.com/)
 - #### dreamwidth
   - [your files in dw](https://www.dreamwidth.org/file)
   - [dw access filters](https://www.dreamwidth.org/manage/circle/editfilters)
 
-## Misc
-- [Jason Schwartz blog](https://www.bks2.com/)
+### Misc
 - [Bryan Ford, Packrat Parsing: a Practical Linear-Time Algorithm with Backtracking](https://pdos.csail.mit.edu/~baford/packrat/thesis/thesis.pdf)
 - [Whiteboad cleaner](https://gist.github.com/lelandbatey/8677901)
-- [Your location history](https://maps.google.com/locationhistory/b/0)
-- [Hidden Features](http://beerpla.net/2009/06/21/hidden-features-of-perl-php-javascript-c-c-c-java-ruby-python-and-others-collection-of-incredibly-useful-lists/)
-- [Hidden features of Postgres](https://stackoverflow.com/questions/761327/hidden-features-of-postgresql)
 - [kilthub: CMU research slides](https://kilthub.cmu.edu/)
 - [sequitur](http://www.sequitur.info/)
 - [Bill Gates' Windows Rant](https://blog.seattlepi.com/microsoft/2008/06/24/full-text-an-epic-bill-gates-e-mail-rant/)
@@ -163,12 +162,6 @@ includes lambda and haskell
 - [Shapecatcher](http://shapecatcher.com/)
 - [Detexify](http://detexify.kirelabs.org/classify.html)
 - [List of List of Lists](https://en.wikipedia.org/wiki/List_of_lists_of_lists)
-- [GITHUB personal access to](https://medium.com/@ginnyfahs/github-error-authentication-failed-from-command-line-3a545bfd0ca8)
-- [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
-- [Prius hacks](https://www.google.com/search?safe=off&q=prius+software+hacks&oq=prius+software+hacks&gs_l=psy-ab.3..0.14132.22738.0.24083.24.23.1.0.0.0.104.1733.22j1.23.0....0...1.1.64.psy-ab..0.24.1733.6..35i39k1j0i131k1j0i67k1j0i20k1j0i22i30k1.tL9eaZf-1r8)
+safe=off&q=prius+software+hacks&oq=prius+software+hacks&gs_l=psy-ab.3..0.14132.22738.0.24083.24.23.1.0.0.0.104.1733.22j1.23.0....0...1.1.64.psy-ab..0.24.1733.6..35i39k1j0i131k1j0i67k1j0i20k1j0i22i30k1.tL9eaZf-1r8)
 - [A.E., "On the Electrodynamics of Moving Bodies"](https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies)
-- [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
 - [Radio 3 en RTVE](https://www.rtve.es/radio/radio3/)
-- [Изучаем корейский](https://bytebuster463.livejournal.com/1132979.html?style=mine#cutid1)
-- [https://nponeccop.livejournal.com/](https://nponeccop.livejournal.com/)
-- [Modern SQL](https://www.slideshare.net/MarkusWinand/modern-sql)
