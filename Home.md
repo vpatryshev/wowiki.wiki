@@ -22,13 +22,11 @@ Everything I want to keep is here.
 ## Links
 
 ### Internets
-- [set up https on aws](https://hackernoon.com/how-to-set-up-https-for-your-domain-on-aws-8f771686603d)
 - [Fuck off as a service](https://foaas.com/)
 - [Excuses for Lazy](http://programmingexcuses.com/)
 - [How to choose colour](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
 - [Noise generator](https://simplynoise.com/#mobile)
-- [Show My Street](http://showmystreet.com/)
 - [diagrams](https://app.diagrams.net/)
 - [MD syntax](https://confluence.atlassian.com/bitbucketserver/markdown-syntax-guide-776639995.html)
 - [Font Awesome](https://fontawesome.com/start)
@@ -38,7 +36,6 @@ Everything I want to keep is here.
 - *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
 - [красота без прикрытия, жж](https://gadinagod.livejournal.com/)
 - [Me on keybase](https://keybase.io/vpatryshev?refresh=3f1dc#panel-actions-profile)
-- [Crime Data Map](https://cityprotect.com/map/list/agencies?toDate=2020-09-12T23:59:59.999Z&fromDate=2020-09-09T00:00:00.000Z&pageSize=2000&parentIncidentTypeIds=149,150,148,8,97,104,165,98,100,179,178,180,101,99,103,163,168,166,12,161,14,16,15&zoomLevel=5&latitude=36.18646141845831&longitude=-114.50924894784504&days=1,2,3,4,5,6,7&startHour=0&endHour=24&timezone=%2B00:00&relativeDate=custom)
 - [Natural selection and veridical perceptions](http://cogsci.uci.edu/~ddhoff/PerceptualEvolution.pdf)
 - [deep art photo converter](https://deepart.io/)
 - [web economy bs generator](https://www.dack.com/web/bullshit.html)
@@ -50,11 +47,29 @@ Everything I want to keep is here.
 - [keyboard bookmarklets](http://vpatryshev.blogspot.com/2008/11/find-your-language-below-and-drag-grey.html)
 - [Rational Wiki](https://rationalwiki.org/wiki/Main_Page)
 - [Useful Charts](https://usefulcharts.com/)
-- [California hot springs](https://www.outdoorproject.com/travel/14-soak-worthy-california-hot-springs)
 - [report abusive IP address](https://www.abuseipdb.com/)
 - [unicode arrow symbols](https://unicode-table.com/en/sets/arrow-symbols/)
-- [history timeline](https://ybogdanov.github.io/history-timeline/)
 - [imgdb](https://imgdb.net/)
+- [watabou, image generator](https://watabou.itch.io/)
+- [Watson – Glaser Critical Thinking Appraisal](http://www.pearsonvue.com/phnro/wg_practice.pdf)
+- [audio joiner](https://audio-joiner.com/)
+- [Susskind, Black Hole War, youtube](https://www.youtube.com/watch?v=KR3Msi1YeXQ)
+- [The Offense List](http://whatis.nfshost.com/)
+- [teamblind](https://www.teamblind.com/)
+- [airtable](https://airtable.com/shrpj2r4Kjc4YoMu4/tbl8m95GiuWehnIiT)
+- [search in books](https://b-ok.cc/fulltext/)
+- [solar-powered garden sprinkler](https://www.hollynation.com/products/spraycrow-solar-powered-garden-sprinkler)
+- [свидетель](http://www.svidetel.su/)
+
+### Maps and stats
+- [Show My Street](http://showmystreet.com/)
+- [Tracking Coronavirus](https://bnonews.com/index.php/2020/04/the-latest-coronavirus-cases/)
+- [wordometer](https://www.worldometers.info/coronavirus/)
+- [history timeline](https://ybogdanov.github.io/history-timeline/)
+- [California hot springs](https://www.outdoorproject.com/travel/14-soak-worthy-california-hot-springs)
+- [Crime Data Map](https://cityprotect.com/map/list/agencies?toDate=2020-09-12T23:59:59.999Z&fromDate=2020-09-09T00:00:00.000Z&pageSize=2000&parentIncidentTypeIds=149,150,148,8,97,104,165,98,100,179,178,180,101,99,103,163,168,166,12,161,14,16,15&zoomLevel=5&latitude=36.18646141845831&longitude=-114.50924894784504&days=1,2,3,4,5,6,7&startHour=0&endHour=24&timezone=%2B00:00&relativeDate=custom)
+
+
 
 ### Linguistics
 - [правильные ударения](http://ia100.mycdn.me/image?t=0&bid=804118005028&id=804118005028&plc=WEB&tkn=%2A3YzXZJlrnwb6yNYTJ4a4oK5PQ34)
@@ -65,6 +80,7 @@ Everything I want to keep is here.
 - [Elements of Style Cheatsheet](http://www.nieboer.org/wp-content/uploads/2011/12/Elements-of-style-cheatsheet.pdf)
 - [mango](https://mangolanguages.com/)
 - [Mastering Style: The Learning and Teaching of Writing](https://www.youtube.com/watch?v=cYhjo5O-nfg)
+- [Русские проблемы в английской речи](https://www.e-reading.club/book.php?book=99688)
 
 #### [[Comp Sci]]
 Computing: algorithms, data structures, languages, tools, git
@@ -106,10 +122,12 @@ includes lambda and haskell
 - [Ольга Ларионова, Леопард с вершины Килиманджаро](https://www.e-reading.club/bookreader.php/32949/Larionova_-_Leopard_s_vershiny_Kilimandzharo.html)
 - [Цікаві Досліди. Лесь Подерв'янський (unofficial home page)](http://doslidy.org.ua/)
 - [прожито (личные дневники)](https://prozhito.org/)
-- [Сѣверныя Сказки](https://upload.wikimedia.org/wikipedia/commons/b/bf/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B8_%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0_%D0%BF%D0%BE_%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E_%D1%8D%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B8_%D0%A2%D0%BE%D0%BC_33_1908.pdf?fbclid=IwAR2Surp1hZlbpqRAfmJ0xZafSgsDb7t7PDNCJC2qDIu-iRVtyR-VYwKlT3k)
+- [Сѣверныя Сказки](https://upload.wikimedia.org/wikipedia/commons/b/bf/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B8_%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0_%D0%BF%D0%BE_%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E_%D1%8D%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B8_%D0%A2%D0%BE%D0%BC_33_1908.pdf)
 - [Прогулки по улицам Санкт-Петербурга](https://alfa-delta.livejournal.com/18478.html)
 - [1000 free audiobooks](http://www.openculture.com/freeaudiobooks)
-- [радиоспектакли](https://yadi.sk/d/9ZZVI48R3Si5Ah?fbclid=IwAR0fWY2KbXqIF1M-XFrTr-7beiYc6dN6v2e_6MLLXyVsSfNpo4d7ACj3IlE)
+- [радиоспектакли](https://yadi.sk/d/9ZZVI48R3Si5Ah)
+- [An Introduction to Indian Philosophy]()https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc
+- [list of the greatest books](https://thegreatestbooks.org/)
 
 ### Movies
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
@@ -119,10 +137,14 @@ includes lambda and haskell
 - [Мосфильм, сотни фильмов](https://infosila.ee/main/1062-mosfilm-vylozhil-dlya-besplatnogo-prosmotra-bolee-500-filmov.html#ixzz3I2KtkrI2)
 - [Vyöhyke, Zone - Full Movie, English Subtitles](https://www.youtube.com/watch?v=EwkIaJX3hmg)
 
-### Social Networks
+### Social Networks and blogs
+- [Facebook latest](https://www.facebook.com/?sk=h_chr)
+- [Parler](https://parler.com/auth/logout)
+- [discord](https://discord.com/)
 - [mocum](https://mokum.place/)
 - [zulip (categories group)](https://categorytheory.zulipchat.com/login/#reload:267733478396) 
 - [scuttlebutt (decentralized platform)](https://scuttlebutt.nz/)
+- [Asphodel-Lee](https://asphodel-lee.blogspot.com/?fbclid=IwAR1bJzuIlubcC9aAUQjqG45TdE47XDJPzymd448OQtTs_eUQB4JqgESvSsI)
 - #### dreamwidth
   - [your files in dw](https://www.dreamwidth.org/file)
   - [dw access filters](https://www.dreamwidth.org/manage/circle/editfilters)
@@ -146,7 +168,7 @@ includes lambda and haskell
 - [Prius hacks](https://www.google.com/search?safe=off&q=prius+software+hacks&oq=prius+software+hacks&gs_l=psy-ab.3..0.14132.22738.0.24083.24.23.1.0.0.0.104.1733.22j1.23.0....0...1.1.64.psy-ab..0.24.1733.6..35i39k1j0i131k1j0i67k1j0i20k1j0i22i30k1.tL9eaZf-1r8)
 - [A.E., "On the Electrodynamics of Moving Bodies"](https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies)
 - [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
-- [Radio 3 en RTVE](https://www.rtve.es/radio/radio3/?fbclid=IwAR1oZ0HG5MSoWGSRmwP5WsCYEWS8zjMwqq-X0DS_zE1L1iiTO3Z6Fr4JYUY)
+- [Radio 3 en RTVE](https://www.rtve.es/radio/radio3/)
 - [Изучаем корейский](https://bytebuster463.livejournal.com/1132979.html?style=mine#cutid1)
 - [https://nponeccop.livejournal.com/](https://nponeccop.livejournal.com/)
 - [Modern SQL](https://www.slideshare.net/MarkusWinand/modern-sql)
