@@ -1,7 +1,30 @@
-
+## akka
 - [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
+- [Ping pong in Akka](http://alvinalexander.com/scala/scala-akka-actors-ping-pong-simple-example/)
+- [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
+
+## zio
+- [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
+
+## types
 - [Generalized Type Constraints in Scala](https://blog.bruchez.name/2015/11/generalized-type-constraints-in-scala.html)
 - [Scala Generalized Type constraints](https://herringtondarkholme.github.io/2014/09/30/scala-operator/)
+- #### Stephen Compall
+  - [Type Parameters and Type Members](https://typelevel.org/blog/2015/07/13/type-members-parameters.html)
+  - [when are two methods less alike](https://typelevel.org/blog/2015/07/16/method-equiv.html#when-are-two-methods-less-alike)
+  - [If I forget a refinement](https://typelevel.org/blog/2015/07/19/forget-refinement-aux.html)
+- [J. de Goes, typeclasses, 2020, youtube](https://www.youtube.com/watch?v=OwmHgL9F_9Q)
+- [Time to encourage meaningful type parameter names](https://www.scala-lang.org/old/node/11615%3fpage=2.html#comment-51718)
+- [Chris Sachs, Designing with Abstract Types](https://drive.google.com/file/d/0BwRrcixvqFQgeTJZdVRaZ0hMU3ZMOFVKNlo2RENwN3c5ekZR/edit)
+- [Patryshev, combining variance in scala collections](https://docs.google.com/document/d/1sC42GKY7WvztXzgWPGDqFukZ0smZFmNnQksD_lJzm20/edit?usp=sharing)
+- [Existential types in Scala](https://www.scala-lang.org/files/archive/spec/2.11/03-types.html#existential-types)
+- [Scala Types are objects of Cartesian Closed Category](https://gist.github.com/zraffer/dee6aad36dc54f60fca005b2410239fb)
+- [Martin Odersky, Guillaume Martres, Dmitry Petrashko, Implementing Higher-Kinded Types in Dotty](http://guillaume.martres.me/publications/dotty-hk.pdf)
+
+## cats
+- [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
+
+## misc
 - [Implicit Design Patterns in Scala](https://www.lihaoyi.com/post/ImplicitDesignPatternsinScala.html)
 - [What do <:<, <%<, and =:= mean in Scala 2.8, and where are they documented?](https://stackoverflow.com/questions/3427345/what-do-and-mean-in-scala-2-8-and-where-are-they-documented)
 - ##### Scala Mad, Tagless Final
@@ -11,30 +34,16 @@
   - [Talk3](https://www.meetup.com/Scala-Programming-Madrid/events/271222433/)
 - [Scala Zen](https://scalalaz.ru/)
 - [whilst](https://stackoverflow.com/questions/18298866/loop-synchronous-multiple-async-whilst)
-- #### Stephen Compall
-  - [Type Parameters and Type Members](https://typelevel.org/blog/2015/07/13/type-members-parameters.html)
-  - [when are two methods less alike](https://typelevel.org/blog/2015/07/16/method-equiv.html#when-are-two-methods-less-alike)
-  - [If I forget a refinement](https://typelevel.org/blog/2015/07/19/forget-refinement-aux.html)
-
-- [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
-- [J. de Goes, typeclasses, 2020, youtube](https://www.youtube.com/watch?v=OwmHgL9F_9Q)
 - [Hidden features of Scala](https://stackoverflow.com/questions/1025181/hidden-features-of-scala)
 - [Scala Workflow](Scala workflow)
-- [Time to encourage meaningful type parameter names](https://www.scala-lang.org/old/node/11615%3fpage=2.html#comment-51718)
 - [Scala Love 2020](https://www.youtube.com/playlist?list=PLBqWQH1MiwBSThMSFV4k4dGTZkS0mfbxo)
 - [Scala style guide](https://docs.scala-lang.org/style/)
 - [Michid, Json Jerk: a flexible JSON parser](https://michid.wordpress.com/)
 - [https://typelevel.org/](https://typelevel.org/)
 - [return on first some in list](https://stackoverflow.com/questions/3644154/scala-return-on-first-some-in-list)
-- [Chris Sachs, Designing with Abstract Types](https://drive.google.com/file/d/0BwRrcixvqFQgeTJZdVRaZ0hMU3ZMOFVKNlo2RENwN3c5ekZR/edit)
 - [Lihaoyi, fastparse](https://www.lihaoyi.com/fastparse/)
-- [me, combining variance in scala collections](https://docs.google.com/document/d/1sC42GKY7WvztXzgWPGDqFukZ0smZFmNnQksD_lJzm20/edit?usp=sharing)
-- [Existential types in Scala](https://www.scala-lang.org/files/archive/spec/2.11/03-types.html#existential-types)
-- [Scala Types are objects of Cartesian Closed Category](https://gist.github.com/zraffer/dee6aad36dc54f60fca005b2410239fb)
 - [Functions passing](https://infoscience.epfl.ch/record/205822/files/f-p.pdf)
 - [Modular Domain-Specific Language Components in Scala](http://www.informatik.uni-marburg.de/~kos/papers/gpce62-hofer.pdf)
-- [Ping pong in Akka](http://alvinalexander.com/scala/scala-akka-actors-ping-pong-simple-example/)
-- [Martin Odersky, Guillaume Martres, Dmitry Petrashko, Implementing Higher-Kinded Types in Dotty](http://guillaume.martres.me/publications/dotty-hk.pdf)
 - [list of scala magic functions](https://stackoverflow.com/questions/1483212/list-of-scalas-magic-functions)
 - [typelevel/frameless, for spark](https://github.com/typelevel/frameless)
 - [zraffer, LinVect](https://gist.github.com/zraffer/c9819f3777586131f9c281565848e36b)
