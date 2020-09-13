@@ -21,13 +21,19 @@
 - [Where did bind come from](https://stackoverflow.com/questions/21556158/where-did-bind-come-from/21556356#21556356)
 - [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
 - [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
-- [Д.Шевченко, Хаскель](https://www.ohaskell.guide/)
+- [Д.Шевченко, Хаскель](https://www.ohaskell.guide/) [pdf](https://www.ohaskell.guide/pdf/ohaskell.pdf)
 - [djinn: Generate Haskell code from a type](https://hackage.haskell.org/package/djinn)
 - [nponeccop/haskell-exercises](https://github.com/nponeccop/haskell-exercises)
 - [Write you a Haskell](http://dev.stephendiehl.com/fun/)
 - [A Haskell monad for infinite search in finite time](http://math.andrej.com/2008/11/21/a-haskell-monad-for-infinite-search-in-finite-time/)
+- [Set in Haskell](http://hackage.haskell.org/package/containers-0.6.0.1/docs/src/Data.Set.Internal.html#Set)
+- [Higher-order Type-level Programming in Haskell](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/ho-haskell.pdf)
 
-[Eta - modern Haskell for JVM](https://github.com/typelead/eta)
+## Coq
+- [Logical Verification Course Notes](http://cs.ru.nl/~freek/courses/tt-2016/public/notes.pdf)
+
+
+- [Eta - modern Haskell for JVM](https://github.com/typelead/eta)
 
 ## Other links
 - [Okmij, Continuations and Delimited Control](http://okmij.org/ftp/continuations/)
@@ -92,6 +98,7 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [Combining algebraic effects with continuations](http://www.sciencedirect.com/science/article/pii/S0304397506009157)
 - [Y.Lafont, The linear abstract machine](http://www.sciencedirect.com/science/article/pii/0304397588901004)
 - [Marcin Rzeźnicki, Path dependent types: Modeling algebraic structures has never been easier](http://virtuslab.com/blog/path-dependent-types-modeling-algebraic-structures-has-never-been-easier-2/)
+- [Pierre-Evariste Dagand, Conor McBride, Elaborating Inductive Definitions](https://arxiv.org/pdf/1210.6390.pdf?t=1&cn=ZmxleGlibGVfcmVjcw%3D%3D&refsrc=email&iid=db4ef77c29754736b8d998ba48c93eb2&uid=32086352&nid=244+289476616)
 
 
 
