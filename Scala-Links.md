@@ -35,7 +35,7 @@
 - [Scala Zen](https://scalalaz.ru/)
 - [whilst](https://stackoverflow.com/questions/18298866/loop-synchronous-multiple-async-whilst)
 - [Hidden features of Scala](https://stackoverflow.com/questions/1025181/hidden-features-of-scala)
-- [Scala Workflow](Scala workflow)
+- [Scala Workflow](https://awesomeopensource.com/project/aztek/scala-workflow)
 - [Scala Love 2020](https://www.youtube.com/playlist?list=PLBqWQH1MiwBSThMSFV4k4dGTZkS0mfbxo)
 - [Scala style guide](https://docs.scala-lang.org/style/)
 - [Michid, Json Jerk: a flexible JSON parser](https://michid.wordpress.com/)
