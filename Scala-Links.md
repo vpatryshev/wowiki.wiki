@@ -40,3 +40,4 @@
 - [zraffer, LinVect](https://gist.github.com/zraffer/c9819f3777586131f9c281565848e36b)
 - [mpilquist, typelevel/simulacrum](https://github.com/mpilquist/simulacrum)
 - [Builder Pattern in Scala with Phantom Types](https://medium.com/@maximilianofelice/builder-pattern-in-scala-with-phantom-types-3e29a167e863)
+- [Chymyst: declarative concurrency in Scala](https://winitzki.gitbooks.io/concurrency-in-reactions-declarative-multicore-in/content/)
