@@ -95,6 +95,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Kripke–Platek set theory](https://en.wikipedia.org/wiki/Kripke%E2%80%93Platek_set_theory)
 - [Algebraic Set Theory](http://www.phil.cmu.edu/projects/ast/)
 - [Baez, Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
+-
 
 
 
@@ -106,3 +107,11 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Software Engineering, Formal methods (Chalmers)
 - [Z book](http://www.zuser.org/zbook), [alt](http://images4.wikia.nocookie.net/formalmethods/images/4/4e/Zbook.pdf)
 - [Use of Formal Methods at Amazon Web Services](http://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf)
+- [Milewski, Free Monoidal Functors, Categorically!](https://bartoszmilewski.com/2018/05/16/free-monoidal-functors-categorically/)
+- [nLab, Subobject Classifier](https://ncatlab.org/nlab/show/subobject+classifier)
+- [Reprints in Theory and Applications of Categories (list of works)](http://tac.mta.ca/tac/reprints/index.html)
+- [A.Joyal, Crash Course in Topos Theory, 1-4, youtube](https://www.youtube.com/watch?v=Ro8KoFFdtS4)
+- [F.W.Lawvere page at Buffalo](http://www.acsu.buffalo.edu/~wlawvere/)
+- [F. WILLIAM LAWVERE, FUNCTORIAL SEMANTICS OF ALGEBRAIC THEORIES AND SOME ALGEBRAIC PROBLEMS IN THE CONTEXT OF FUNCTORIAL SEMANTICS OF ALGEBRAIC THEORIES](http://www.tac.mta.ca/tac/reprints/articles/5/tr5.pdf)
+- [Martin Hyland, John Power, The Category Theoretic Understanding of Universal Algebra: Lawvere Theories and Monads](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/hyland-power-lawvere-theories-and-monads.pdf)
+
