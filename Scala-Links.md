@@ -20,33 +20,34 @@
 - [Existential types in Scala](https://www.scala-lang.org/files/archive/spec/2.11/03-types.html#existential-types)
 - [Scala Types are objects of Cartesian Closed Category](https://gist.github.com/zraffer/dee6aad36dc54f60fca005b2410239fb)
 - [Martin Odersky, Guillaume Martres, Dmitry Petrashko, Implementing Higher-Kinded Types in Dotty](http://guillaume.martres.me/publications/dotty-hk.pdf)
+- [Builder Pattern in Scala with Phantom Types](https://medium.com/@maximilianofelice/builder-pattern-in-scala-with-phantom-types-3e29a167e863)
 
 ## cats
 - [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
 
-## misc
+## language
+- [Scala style guide](https://docs.scala-lang.org/style/)
 - [Implicit Design Patterns in Scala](https://www.lihaoyi.com/post/ImplicitDesignPatternsinScala.html)
 - [What do <:<, <%<, and =:= mean in Scala 2.8, and where are they documented?](https://stackoverflow.com/questions/3427345/what-do-and-mean-in-scala-2-8-and-where-are-they-documented)
+- [Scala Zen](https://scalalaz.ru/)
+- [whilst](https://stackoverflow.com/questions/18298866/loop-synchronous-multiple-async-whilst)
+- [Functions passing](https://infoscience.epfl.ch/record/205822/files/f-p.pdf)
+- [Hidden features of Scala](https://stackoverflow.com/questions/1025181/hidden-features-of-scala)
+- [list of scala magic functions](https://stackoverflow.com/questions/1483212/list-of-scalas-magic-functions)
+
+## misc
 - ##### Scala Mad, Tagless Final
   - Talk1 [youtube](https://www.youtube.com/watch?v=IjrR5isbGo0), [slides](https://docs.google.com/presentation/d/13aIIeicm4r-9iorLmVBuezPnzkyh1E-bDDxuNtp8e4w/edit#slide=id.g8873dc9f6e_0_649),[code](https://github.com/hablapps/tagless-final-tutorial)
   - Talk2, J.J.Vázquez [youtube](https://www.youtube.com/watch?v=F5hXgAcK0xk),
 [slides](https://docs.google.com/presentation/d/13aIIeicm4r-9iorLmVBuezPnzkyh1E-bDDxuNtp8e4w/edit#slide=id.g8873dc9f6e_0_649), [code](https://github.com/juanjovazquez/tagless-dotty)
   - [Talk3](https://www.meetup.com/Scala-Programming-Madrid/events/271222433/)
-- [Scala Zen](https://scalalaz.ru/)
-- [whilst](https://stackoverflow.com/questions/18298866/loop-synchronous-multiple-async-whilst)
-- [Hidden features of Scala](https://stackoverflow.com/questions/1025181/hidden-features-of-scala)
 - [Scala Workflow](https://awesomeopensource.com/project/aztek/scala-workflow)
 - [Scala Love 2020](https://www.youtube.com/playlist?list=PLBqWQH1MiwBSThMSFV4k4dGTZkS0mfbxo)
-- [Scala style guide](https://docs.scala-lang.org/style/)
 - [Michid, Json Jerk: a flexible JSON parser](https://michid.wordpress.com/)
-- [https://typelevel.org/](https://typelevel.org/)
+- [typelevel.org](https://typelevel.org/)
+- [typelevel/frameless, for spark](https://github.com/typelevel/frameless)
 - [return on first some in list](https://stackoverflow.com/questions/3644154/scala-return-on-first-some-in-list)
 - [Lihaoyi, fastparse](https://www.lihaoyi.com/fastparse/)
-- [Functions passing](https://infoscience.epfl.ch/record/205822/files/f-p.pdf)
 - [Modular Domain-Specific Language Components in Scala](http://www.informatik.uni-marburg.de/~kos/papers/gpce62-hofer.pdf)
-- [list of scala magic functions](https://stackoverflow.com/questions/1483212/list-of-scalas-magic-functions)
-- [typelevel/frameless, for spark](https://github.com/typelevel/frameless)
 - [zraffer, LinVect](https://gist.github.com/zraffer/c9819f3777586131f9c281565848e36b)
-- [mpilquist, typelevel/simulacrum](https://github.com/mpilquist/simulacrum)
-- [Builder Pattern in Scala with Phantom Types](https://medium.com/@maximilianofelice/builder-pattern-in-scala-with-phantom-types-3e29a167e863)
 - [Chymyst: declarative concurrency in Scala](https://winitzki.gitbooks.io/concurrency-in-reactions-declarative-multicore-in/content/)
