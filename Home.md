@@ -49,6 +49,8 @@ Everything I want to keep is here.
 - [wireless passwords from airports and lounges around the world](https://www.google.com/maps/d/u/0/viewer?mid=1Z1dI8hoBZSJNWFx2xr_MMxSxSxY&hl=en_US&ll=-3.81666561775622e-14%2C48.86813719999998&z=1)
 - [fontello: custom icons](http://fontello.com/)
 - [your files in dw](https://www.dreamwidth.org/file)
+- [my keyboard test page](http://myjavatools.com/k/kas/index.html)
+- [keyboard bookmarklets](http://vpatryshev.blogspot.com/2008/11/find-your-language-below-and-drag-grey.html)
 
 ### Linguistics
 - [правильные ударения](http://ia100.mycdn.me/image?t=0&bid=804118005028&id=804118005028&plc=WEB&tkn=%2A3YzXZJlrnwb6yNYTJ4a4oK5PQ34)
@@ -62,6 +64,9 @@ Everything I want to keep is here.
 includes lambda and haskell
 
 #### [[Math, Logic]]
+
+#### [[Comp Sci]]
+Computing: algorithms, data structures, languages, tools, git
 
 #### Weather
 - [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
@@ -100,103 +105,6 @@ includes lambda and haskell
 - [mocum](https://mokum.place/)
 - [zulip (categories group)](https://categorytheory.zulipchat.com/login/#reload:267733478396) 
 - [scuttlebutt (decentralized platform)](https://scuttlebutt.nz/)
-
-### Computing
-- [Cap'n'proto data exchange protocol](https://capnproto.org/)
-- [Michael O. Church, Why “Agile” and especially Scrum are terrible](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/)
-- [code beautifier](http://hilite.me/)
-- [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
-- [ljsm - livejournal backup](https://github.com/ati/ljsm)
-- [Software Design Principles](https://www.oodesign.com/design-principles.html)
-- [online JSON beautifier](http://javascriptcompress.herokuapp.com/jsbeautify)
-- [Fowler, Microservices](https://martinfowler.com/articles/microservices.html)
-- [my keyboard test page](http://myjavatools.com/k/kas/index.html)
-- [keyboard bookmarklets](http://vpatryshev.blogspot.com/2008/11/find-your-language-below-and-drag-grey.html)
-- [inside check numbers](https://supersat-tech.livejournal.com/3727.html)
-- [On Breaking SAML: Be Whoever You Want to Be](https://www.usenix.org/system/files/conference/usenixsecurity12/sec12-final91-8-23-12.pdf)
-- [Awesome falsehoods](https://github.com/jameslk/awesome-falsehoods)
-- [git from bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
-- [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
-- [Rapidoid, fastest java http server](https://tinyurl.com/lambda20topologies)
-- [httpbin](http://httpbin.org/)
-- [Falsehoods Programmers Believe About Names](https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/)
-- [100 ideas for computing](https://github.com/samsquire/ideas)
-- [Beating the CAP Theorem Checklist](https://ferd.ca/beating-the-cap-theorem-checklist.html)
-- [Generator of random entities](https://www.fakenamegenerator.com/order.php)
-- [Regex debugger](https://www.debuggex.com/)
-- [The architecture of open-source applications](http://aosabook.org/en/index.html)
-- [sharpc. Теорминимум для программиста](https://sharpc.livejournal.com/67583.html)
-- [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
-- [SQL antipatterns strike back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back)
-- [Software architecture book](https://www.softwarearchitecturebook.com/) [slides](http://www.softwarearchitecturebook.com/svn/main/slides/ppt/)
-- [reveal.js is an open source HTML presentation framework](https://github.com/hakimel/reveal.js/)
-- [orleanz, Livejournal IPS](https://github.com/orleanz/livejournal-ips)
-- [The DCI Architecture: A New Vision of Object-Oriented Programming by Trygve Reenskaug and James O. Coplien](https://www.artima.com/articles/dci_vision.html)
-- [On Monolithic Repositories](https://gregoryszorc.com/blog/2014/09/09/on-monolithic-repositories/)
-- [Practical UML](http://edn.embarcadero.com/article/31863)
-
-#### Algorithms
-- [Ukkonen](https://www.cs.helsinki.fi/u/ukkonen/SuffixT1withFigs.pdf)
-- [Big O cheat sheet](https://www.bigocheatsheet.com/)
-
-#### Data Structures
-- [papers we love, data structures](https://github.com/e3krisztian/papers-we-love/blob/6b72177f3df7bfa71da5bf921318ae2df722f76f/data_structures/README.md)
-
-#### Rust
-- [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
-- [How Rust optimizes async/await I](https://tmandry.gitlab.io/blog/posts/optimizing-await-1/)
-- [How Rust optimizes async/await II](https://tmandry.gitlab.io/blog/posts/optimizing-await-2/)
-- [Closures](https://doc.rust-lang.org/stable/book/ch13-01-closures.html)
-- [The little book of rust macros](https://danielkeep.github.io/tlborm/book/index.html)
-- [Macros, Internal Rules](https://danielkeep.github.io/tlborm/book/pat-internal-rules.html)
-
-#### Javascript
-- [JavaScript Promises: An introduction](https://web.dev/promises/)
-- [Using XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)
-- [jslab](http://www.gbbservices.com/prog/jslab.html)
-- [js testbed](http://myjavatools.com/js.html)
-
-#### Salesforce Apex
-- [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
-- [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
-
-#### AI, ML
-- [Erik Meijer, Gradient Descent](https://www.youtube.com/watch?v=13eYMhuvmXE)
-- [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
-- [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be)
-- [impl of Angluin's DFA via learning](https://github.com/mattearnshaw/angluin)
-- [The world as a neural network](https://arxiv.org/pdf/2008.01540.pdf)
-- [deep learning machine setup](https://github.com/floydhub/dl-setup)
-
-#### VSCode
-- [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
-- [VSCode tricks](https://dzone.com/articles/10-tricks-every-developer-should-know-in-visual-st)
-
-#### shell
-- ncdu
-- man ascii
-- cd -
-- python -m SimpleHTTPServer 8080 # servers current dir on http
-- du | sort -n
-- nc
-- apropos
-- [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
-- [FP in Sh](https://quasimal.com/posts/2012-05-21-funsh.html)
-- [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
-- [habr, приемчики](https://habr.com/ru/post/221273/)
-- [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
-- [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
-- [Secure Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
-- [JSLinux: linux in your browser](https://bellard.org/jslinux/)
-
-####  Latex
-- [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
-- [Math](http://en.wikibooks.org/wiki/LaTeX/Mathematics)
-
-#### Tikz
-- [diagrams](https://texample.net/tikz/examples/tag/diagrams/)
-- [graphs](https://texample.net/tikz/examples/graph/)
-
 
 ## Misc
 - [Jason Schwartz blog](https://www.bks2.com/)
