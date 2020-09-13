@@ -22,44 +22,38 @@ Everything I want to keep is here.
 ## Links
 
 ### Internets
+#### Services
 - [Fuck off as a service](https://foaas.com/)
 - [Excuses for Lazy](http://programmingexcuses.com/)
+- [Noise generator](https://simplynoise.com/#mobile)
+- [report abusive IP address](https://www.abuseipdb.com/)
+- [web economy bs generator](https://www.dack.com/web/bullshit.html)
+- [watabou, image generator](https://watabou.itch.io/)
+- [search in books](https://b-ok.cc/fulltext/)
+
+#### misc
 - [How to choose colour](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
-- [Noise generator](https://simplynoise.com/#mobile)
 - [diagrams](https://app.diagrams.net/)
-- [MD syntax](https://confluence.atlassian.com/bitbucketserver/markdown-syntax-guide-776639995.html)
-- [Font Awesome](https://fontawesome.com/start)
-- [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
 - [Free Online OCR](https://www.sodapdf.com/ocr-pdf/)
 - [Рисуем анимированную сцену с помощью css](https://m.habr.com/ru/post/247731/)
-- *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
 - [красота без прикрытия, жж](https://gadinagod.livejournal.com/)
 - [Me on keybase](https://keybase.io/vpatryshev?refresh=3f1dc#panel-actions-profile)
 - [Natural selection and veridical perceptions](http://cogsci.uci.edu/~ddhoff/PerceptualEvolution.pdf)
 - [deep art photo converter](https://deepart.io/)
-- [web economy bs generator](https://www.dack.com/web/bullshit.html)
-- [Intro to R](https://cran.r-project.org/doc/manuals/R-intro.pdf), [R dev tools](https://github.com/mattdowle/devtools)
-- [Text2ASCIIart](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
-- [wireless passwords from airports and lounges around the world](https://www.google.com/maps/d/u/0/viewer?mid=1Z1dI8hoBZSJNWFx2xr_MMxSxSxY&hl=en_US&ll=-3.81666561775622e-14%2C48.86813719999998&z=1)
-- [fontello: custom icons](http://fontello.com/)
-- [my keyboard test page](http://myjavatools.com/k/kas/index.html)
-- [keyboard bookmarklets](http://vpatryshev.blogspot.com/2008/11/find-your-language-below-and-drag-grey.html)
+- [MD syntax](https://confluence.atlassian.com/bitbucketserver/markdown-syntax-guide-776639995.html)
 - [Rational Wiki](https://rationalwiki.org/wiki/Main_Page)
 - [Useful Charts](https://usefulcharts.com/)
-- [report abusive IP address](https://www.abuseipdb.com/)
-- [unicode arrow symbols](https://unicode-table.com/en/sets/arrow-symbols/)
 - [imgdb](https://imgdb.net/)
-- [watabou, image generator](https://watabou.itch.io/)
 - [Watson – Glaser Critical Thinking Appraisal](http://www.pearsonvue.com/phnro/wg_practice.pdf)
 - [audio joiner](https://audio-joiner.com/)
 - [Susskind, Black Hole War, youtube](https://www.youtube.com/watch?v=KR3Msi1YeXQ)
 - [The Offense List](http://whatis.nfshost.com/)
 - [teamblind](https://www.teamblind.com/)
 - [airtable](https://airtable.com/shrpj2r4Kjc4YoMu4/tbl8m95GiuWehnIiT)
-- [search in books](https://b-ok.cc/fulltext/)
 - [solar-powered garden sprinkler](https://www.hollynation.com/products/spraycrow-solar-powered-garden-sprinkler)
 - [свидетель](http://www.svidetel.su/)
+- *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
 
 ### Maps and stats
 - [Show My Street](http://showmystreet.com/)
@@ -70,6 +64,7 @@ Everything I want to keep is here.
 - [Crime Data Map](https://cityprotect.com/map/list/agencies?toDate=2020-09-12T23:59:59.999Z&fromDate=2020-09-09T00:00:00.000Z&pageSize=2000&parentIncidentTypeIds=149,150,148,8,97,104,165,98,100,179,178,180,101,99,103,163,168,166,12,161,14,16,15&zoomLevel=5&latitude=36.18646141845831&longitude=-114.50924894784504&days=1,2,3,4,5,6,7&startHour=0&endHour=24&timezone=%2B00:00&relativeDate=custom)
 - [Your location history](https://maps.google.com/locationhistory/b/0)
 - [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
+- [wireless passwords from airports and lounges around the world](https://www.google.com/maps/d/u/0/viewer?mid=1Z1dI8hoBZSJNWFx2xr_MMxSxSxY&hl=en_US&ll=-3.81666561775622e-14%2C48.86813719999998&z=1)
 
 #### Weather
 - [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
@@ -88,6 +83,7 @@ Everything I want to keep is here.
 - [Mastering Style: The Learning and Teaching of Writing](https://www.youtube.com/watch?v=cYhjo5O-nfg)
 - [Русские проблемы в английской речи](https://www.e-reading.club/book.php?book=99688)
 - [Изучаем корейский](https://bytebuster463.livejournal.com/1132979.html?style=mine#cutid1)
+- [English Articles Test](http://englishpage.com/articles/articles-final-test.htm)
 
 ### [[Comp Sci]]
 Computing: algorithms, data structures, languages, tools, git
@@ -151,6 +147,16 @@ includes lambda and haskell
 - #### dreamwidth
   - [your files in dw](https://www.dreamwidth.org/file)
   - [dw access filters](https://www.dreamwidth.org/manage/circle/editfilters)
+
+### Fonts and Characters
+- [Text2ASCIIart](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
+- [fontello: custom icons](http://fontello.com/)
+- [my keyboard test page](http://myjavatools.com/k/kas/index.html)
+- [keyboard bookmarklets](http://vpatryshev.blogspot.com/2008/11/find-your-language-below-and-drag-grey.html)
+- [unicode arrow symbols](https://unicode-table.com/en/sets/arrow-symbols/)
+- [Font Awesome](https://fontawesome.com/start)
+- [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
+
 
 ### Misc
 - [Bryan Ford, Packrat Parsing: a Practical Linear-Time Algorithm with Backtracking](https://pdos.csail.mit.edu/~baford/packrat/thesis/thesis.pdf)
