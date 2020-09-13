@@ -46,9 +46,15 @@ Everything I want to keep is here.
 - [Text2ASCIIart](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
 - [wireless passwords from airports and lounges around the world](https://www.google.com/maps/d/u/0/viewer?mid=1Z1dI8hoBZSJNWFx2xr_MMxSxSxY&hl=en_US&ll=-3.81666561775622e-14%2C48.86813719999998&z=1)
 - [fontello: custom icons](http://fontello.com/)
-- [your files in dw](https://www.dreamwidth.org/file)
 - [my keyboard test page](http://myjavatools.com/k/kas/index.html)
 - [keyboard bookmarklets](http://vpatryshev.blogspot.com/2008/11/find-your-language-below-and-drag-grey.html)
+- [Rational Wiki](https://rationalwiki.org/wiki/Main_Page)
+- [Useful Charts](https://usefulcharts.com/)
+- [California hot springs](https://www.outdoorproject.com/travel/14-soak-worthy-california-hot-springs)
+- [report abusive IP address](https://www.abuseipdb.com/)
+- [unicode arrow symbols](https://unicode-table.com/en/sets/arrow-symbols/)
+- [history timeline](https://ybogdanov.github.io/history-timeline/)
+- [imgdb](https://imgdb.net/)
 
 ### Linguistics
 - [правильные ударения](http://ia100.mycdn.me/image?t=0&bid=804118005028&id=804118005028&plc=WEB&tkn=%2A3YzXZJlrnwb6yNYTJ4a4oK5PQ34)
@@ -57,6 +63,8 @@ Everything I want to keep is here.
 - [languages: listening practice](http://www.listeningpractice.org/)
 - [Learn Braille](https://imgur.com/gallery/2caEl)
 - [Elements of Style Cheatsheet](http://www.nieboer.org/wp-content/uploads/2011/12/Elements-of-style-cheatsheet.pdf)
+- [mango](https://mangolanguages.com/)
+- [Mastering Style: The Learning and Teaching of Writing](https://www.youtube.com/watch?v=cYhjo5O-nfg)
 
 #### [[Comp Sci]]
 Computing: algorithms, data structures, languages, tools, git
@@ -93,6 +101,15 @@ includes lambda and haskell
 - [free e-books](https://www.planetebook.com/ebooks/)
 - [Culture vs. Copyright by Anatoly Volynets](http://cvc.culturedialogue.org/wordpress/the-book/)
 - [Н. И. Свешников. Воспоминания пропащего человека](http://az.lib.ru/s/sweshnikow_n_i/text_1896_vospominania_propashego_cheloveka.shtml)
+- [Moon Sonata for Dummies](https://www.youtube.com/watch?v=57saT048oBY)
+- [Rushton, "Race, Evolution and Behavior"](https://lesacreduprintemps19.files.wordpress.com/2012/11/jp-rushton-race-evolution-behavior-unabridged-1997-edition.pdf)
+- [Ольга Ларионова, Леопард с вершины Килиманджаро](https://www.e-reading.club/bookreader.php/32949/Larionova_-_Leopard_s_vershiny_Kilimandzharo.html)
+- [Цікаві Досліди. Лесь Подерв'янський (unofficial home page)](http://doslidy.org.ua/)
+- [прожито (личные дневники)](https://prozhito.org/)
+- [Сѣверныя Сказки](https://upload.wikimedia.org/wikipedia/commons/b/bf/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B8_%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0_%D0%BF%D0%BE_%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E_%D1%8D%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B8_%D0%A2%D0%BE%D0%BC_33_1908.pdf?fbclid=IwAR2Surp1hZlbpqRAfmJ0xZafSgsDb7t7PDNCJC2qDIu-iRVtyR-VYwKlT3k)
+- [Прогулки по улицам Санкт-Петербурга](https://alfa-delta.livejournal.com/18478.html)
+- [1000 free audiobooks](http://www.openculture.com/freeaudiobooks)
+- [радиоспектакли](https://yadi.sk/d/9ZZVI48R3Si5Ah?fbclid=IwAR0fWY2KbXqIF1M-XFrTr-7beiYc6dN6v2e_6MLLXyVsSfNpo4d7ACj3IlE)
 
 ### Movies
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
@@ -106,6 +123,9 @@ includes lambda and haskell
 - [mocum](https://mokum.place/)
 - [zulip (categories group)](https://categorytheory.zulipchat.com/login/#reload:267733478396) 
 - [scuttlebutt (decentralized platform)](https://scuttlebutt.nz/)
+- #### dreamwidth
+  - [your files in dw](https://www.dreamwidth.org/file)
+  - [dw access filters](https://www.dreamwidth.org/manage/circle/editfilters)
 
 ## Misc
 - [Jason Schwartz blog](https://www.bks2.com/)
