@@ -10,6 +10,7 @@
 - [Augustss, "Lambda, polymorphic lambda, etc"](http://augustss.blogspot.com/2007/10/simpler-easier-in-recent-paper-simply.html)
 - [Linear Lambda Calculus](http://oleg.fi/gists/posts/2019-06-26-linear-church-encodings.html)
 - [Mogensen-Scott encoding](https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding)
+- [A Theory of Changes for Higher-Order Languages - Incrementalizing λ-Calculi by Static Differentiation](https://arxiv.org/abs/1312.0658)
 
 ### Some Combinators
 - <code>ι = λf.((fS)K)</code>
@@ -41,6 +42,7 @@
 - [Eta - modern Haskell for JVM](https://github.com/typelead/eta)
 
 ## Other links
+- [Linear Dependent Types for Differential Privacy](https://www.cis.upenn.edu/~ahae/papers/dfuzz-popl2013.pdf)
 - [Okmij, Continuations and Delimited Control](http://okmij.org/ftp/continuations/)
 - (Inheritance is not Subtyping](http://www.cs.utexas.edu/~wcook/papers/InheritanceSubtyping90/CookPOPL90.pdf)
 - [Reynolds, Types, Abstraction, and Parametric Polymorphism](http://www.cse.chalmers.se/edu/year/2010/course/DAT140_Types/Reynolds_typesabpara.pdf)
@@ -108,6 +110,11 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [Conor McBride, Turing-Completeness Totally Free](https://personal.cis.strath.ac.uk/conor.mcbride/TotallyFree.pdf)
 - [Final data types and their specification](https://dl.acm.org/doi/pdf/10.1145/357195.357202)
 - [functional TV](https://www.youtube.com/user/FunctionalTV)
+- [S<sup>m</sup><sub>n</sub> theorem](https://en.wikipedia.org/wiki/Smn_theorem) (also called the translation lemma, parameter theorem, and the parameterization theorem) for a given programming language and positive integers m and n, there exists a particular algorithm that accepts as input the source code of a program with m + n free variables, together with m values. This algorithm generates source code that effectively substitutes the values for the first m free variables, leaving the rest of the variables free.
+- [Principal Type Schemes for Functional Programs with Overloading and Subtyping](http://users.cis.fiu.edu/~smithg/papers/scp94.pdf)
+- [Abstract Syntax and Variable Binding](http://homepages.inf.ed.ac.uk/gdp/publications/Abstract_Syn.pdf)
+- [Tarmo Uustalo, Types for Proofs and Programs](http://www.cse.chalmers.se/research/group/logic/Types/Uustalo-lectures.pdf)
+
 
 
 
