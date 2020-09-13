@@ -30,10 +30,19 @@
 - [Practical UML](http://edn.embarcadero.com/article/31863)
 - [decompilers online](http://www.javadecompilers.com/)
 - [How to create a maven repository for your github project step by step](https://gist.github.com/fernandezpablo85/03cf8b0cd2e7d8527063)
+- [TFS - file system](https://github.com/redox-os/tfs/blob/master/README.rst)
+- [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
+- [Building account systems](https://blog.plan99.net/building-account-systems-f790bf5fdbe0)
+- [Automatic Ethics: The Effects of Implicit Assumptions and Contextual Cues on Moral Behavior](https://www-2.rotman.utoronto.ca/facbios/file/Reynolds%20Leavitt%20DeCelles%20JAP%202010.pdf)
+- [download videos from youtube](https://github.com/ytdl-org/youtube-dl)
+- [How to make your HTML responsive by adding a single line of CSS](https://medium.freecodecamp.org/how-to-make-your-html-responsive-by-adding-a-single-line-of-css-2a62de81e431)
+- [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
 
 ## Algorithms
 - [Ukkonen](https://www.cs.helsinki.fi/u/ukkonen/SuffixT1withFigs.pdf)
 - [Big O cheat sheet](https://www.bigocheatsheet.com/)
+- [A Relatively Small Turing Machine Whose Behavior Is Independent of Set Theory](https://www.scottaaronson.com/busybeaver.pdf); [blog](https://www.scottaaronson.com/blog/?p=2725)
+- [How Not To Sort By Average Rating](http://www.evanmiller.org/how-not-to-sort-by-average-rating.html)
 
 ## Data Structures
 - [papers we love, data structures](https://github.com/e3krisztian/papers-we-love/blob/6b72177f3df7bfa71da5bf921318ae2df722f76f/data_structures/README.md)
@@ -51,6 +60,7 @@
 - [Using XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)
 - [jslab](http://www.gbbservices.com/prog/jslab.html)
 - [js testbed](http://myjavatools.com/js.html)
+- [RaphaelJS](http://shop.oreilly.com/product/0636920029601.do)
 
 ## Salesforce Apex
 - [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
@@ -73,6 +83,7 @@
 - [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
 - [VSCode tricks](https://dzone.com/articles/10-tricks-every-developer-should-know-in-visual-st)
 
+
 ## shell
 - ncdu
 - man ascii
@@ -89,10 +100,15 @@
 - [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
 - [Secure Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
 - [JSLinux: linux in your browser](https://bellard.org/jslinux/)
+- [shell-functools](https://github.com/sharkdp/shell-functools)
 
 ##  Latex
 - [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
 - [Math](http://en.wikibooks.org/wiki/LaTeX/Mathematics)
+- [User’s Guide for the amsmath Package](http://www.tug.org/teTeX/tetex-texmfdist/doc/latex/amsmath/amsldoc.pdf)
+- [Pandoc github repo](https://github.com/jgm/pandoc/wiki/User-contributed-templates)
+- [math fonts, bbold](http://www.math.union.edu/~dpvc/jsmath/download/extra-fonts/bbold10/bbold10.html)
+- [Wandmalfarbe/pandoc-latex-template](https://github.com/Wandmalfarbe/pandoc-latex-template/blob/master/examples/custom-titlepage/custom-titlepage.md)
 
 ## Graphics
 - [SVG](https://www.w3.org/TR/SVG/)
