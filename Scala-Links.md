@@ -32,3 +32,4 @@
 - [Existential types in Scala](https://www.scala-lang.org/files/archive/spec/2.11/03-types.html#existential-types)
 - [Scala Types are objects of Cartesian Closed Category](https://gist.github.com/zraffer/dee6aad36dc54f60fca005b2410239fb)
 - [Functions passing](https://infoscience.epfl.ch/record/205822/files/f-p.pdf)
+- [Modular Domain-Specific Language Components in Scala](http://www.informatik.uni-marburg.de/~kos/papers/gpce62-hofer.pdf)
