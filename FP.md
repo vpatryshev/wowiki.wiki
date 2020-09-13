@@ -27,6 +27,8 @@
 - [Write you a Haskell](http://dev.stephendiehl.com/fun/)
 - [A Haskell monad for infinite search in finite time](http://math.andrej.com/2008/11/21/a-haskell-monad-for-infinite-search-in-finite-time/)
 
+[Eta - modern Haskell for JVM](https://github.com/typelead/eta)
+
 ## Other links
 - [Okmij, Continuations and Delimited Control](http://okmij.org/ftp/continuations/)
 - (Inheritance is not Subtyping](http://www.cs.utexas.edu/~wcook/papers/InheritanceSubtyping90/CookPOPL90.pdf)
@@ -84,6 +86,12 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [From monoids to near-semirings: the essence of MonadPlus and Alternative](https://legacy.cs.indiana.edu/~rrnewton/papers/icfp15_adaptive_data.pdf)
 - [Fun with semirings: a functional pearl on the abuse of linear algebra](https://www.semanticscholar.org/paper/Fun-with-semirings%3A-a-functional-pearl-on-the-abuse-Dolan/2e43477e26a54b2d1a046c214055faee7ebc3544?p2df)
 - [Ralf Hinze, Lifting Operators and Laws](http://www.cs.ox.ac.uk/ralf.hinze/Lifting.pdf)
+- [Extensibility for the Masses. Practical Extensibility with Object Algebras](https://www.cs.utexas.edu/~wcook/Drafts/2012/ecoop2012.pdf)
+- [thedeemon. колдунство реификации](http://thedeemon.livejournal.com/67223.html)
+- [The exp-log normal form of types](https://arxiv.org/pdf/1502.04634v4.pdf)
+- [Combining algebraic effects with continuations](http://www.sciencedirect.com/science/article/pii/S0304397506009157)
+- [Y.Lafont, The linear abstract machine](http://www.sciencedirect.com/science/article/pii/0304397588901004)
+- [Marcin Rzeźnicki, Path dependent types: Modeling algebraic structures has never been easier](http://virtuslab.com/blog/path-dependent-types-modeling-algebraic-structures-has-never-been-easier-2/)
 
 
 
