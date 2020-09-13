@@ -1,42 +1,56 @@
 - [Cap'n'proto data exchange protocol](https://capnproto.org/)
 - [Michael O. Church, Why “Agile” and especially Scrum are terrible](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/)
 - [code beautifier](http://hilite.me/)
-- [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
+- [online JSON beautifier](http://javascriptcompress.herokuapp.com/jsbeautify)
 - [ljsm - livejournal backup](https://github.com/ati/ljsm)
 - [Software Design Principles](https://www.oodesign.com/design-principles.html)
-- [online JSON beautifier](http://javascriptcompress.herokuapp.com/jsbeautify)
-- [Fowler, Microservices](https://martinfowler.com/articles/microservices.html)
 - [inside check numbers](https://supersat-tech.livejournal.com/3727.html)
 - [On Breaking SAML: Be Whoever You Want to Be](https://www.usenix.org/system/files/conference/usenixsecurity12/sec12-final91-8-23-12.pdf)
 - [Awesome falsehoods](https://github.com/jameslk/awesome-falsehoods), [alt](https://github.com/kdeldycke/awesome-falsehood)
-- [git from bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
-- [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
 - [Rapidoid, fastest java http server](https://tinyurl.com/lambda20topologies)
 - [httpbin](http://httpbin.org/)
 - [Falsehoods Programmers Believe About Names](https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/)
 - [100 ideas for computing](https://github.com/samsquire/ideas)
-- [Beating the CAP Theorem Checklist](https://ferd.ca/beating-the-cap-theorem-checklist.html)
 - [Generator of random entities](https://www.fakenamegenerator.com/order.php)
 - [Regex debugger](https://www.debuggex.com/)
-- [The architecture of open-source applications](http://aosabook.org/en/index.html)
-- [sharpc. Теорминимум для программиста](https://sharpc.livejournal.com/67583.html)
-- [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
-- [SQL antipatterns strike back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back)
-- [Software architecture book](https://www.softwarearchitecturebook.com/) [slides](http://www.softwarearchitecturebook.com/svn/main/slides/ppt/)
-- [reveal.js is an open source HTML presentation framework](https://github.com/hakimel/reveal.js/)
 - [orleanz, Livejournal IPS](https://github.com/orleanz/livejournal-ips)
-- [The DCI Architecture: A New Vision of Object-Oriented Programming by Trygve Reenskaug and James O. Coplien](https://www.artima.com/articles/dci_vision.html)
-- [On Monolithic Repositories](https://gregoryszorc.com/blog/2014/09/09/on-monolithic-repositories/)
-- [Practical UML](http://edn.embarcadero.com/article/31863)
 - [decompilers online](http://www.javadecompilers.com/)
-- [How to create a maven repository for your github project step by step](https://gist.github.com/fernandezpablo85/03cf8b0cd2e7d8527063)
 - [TFS - file system](https://github.com/redox-os/tfs/blob/master/README.rst)
-- [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
 - [Building account systems](https://blog.plan99.net/building-account-systems-f790bf5fdbe0)
 - [Automatic Ethics: The Effects of Implicit Assumptions and Contextual Cues on Moral Behavior](https://www-2.rotman.utoronto.ca/facbios/file/Reynolds%20Leavitt%20DeCelles%20JAP%202010.pdf)
 - [download videos from youtube](https://github.com/ytdl-org/youtube-dl)
 - [How to make your HTML responsive by adding a single line of CSS](https://medium.freecodecamp.org/how-to-make-your-html-responsive-by-adding-a-single-line-of-css-2a62de81e431)
+- [https://nponeccop.livejournal.com/](https://nponeccop.livejournal.com/)
+- [Hidden Features](http://beerpla.net/2009/06/21/hidden-features-of-perl-php-javascript-c-c-c-java-ruby-python-and-others-collection-of-incredibly-useful-lists/)
+
+## General
+- [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
+- [sharpc. Теорминимум для программиста](https://sharpc.livejournal.com/67583.html)
+- [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
+- [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
+
+## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
+- [Beating the CAP Theorem Checklist](https://ferd.ca/beating-the-cap-theorem-checklist.html)
+
+## Architecture
+- [The architecture of open-source applications](http://aosabook.org/en/index.html)
+- [Software architecture book](https://www.softwarearchitecturebook.com/) [slides](http://www.softwarearchitecturebook.com/svn/main/slides/ppt/)
+- [Fowler, Microservices](https://martinfowler.com/articles/microservices.html)
+- [Practical UML](http://edn.embarcadero.com/article/31863)
+- [The DCI Architecture: A New Vision of Object-Oriented Programming by Trygve Reenskaug and James O. Coplien](https://www.artima.com/articles/dci_vision.html)
+
+## Repos
+- [GITHUB personal access to](https://medium.com/@ginnyfahs/github-error-authentication-failed-from-command-line-3a545bfd0ca8)
+- [How to create a maven repository for your github project step by step](https://gist.github.com/fernandezpablo85/03cf8b0cd2e7d8527063)
+- [On Monolithic Repositories](https://gregoryszorc.com/blog/2014/09/09/on-monolithic-repositories/)
+- [git from bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
+
+## DB
+- [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
+- [Hidden features of Postgres](https://stackoverflow.com/questions/761327/hidden-features-of-postgresql)
+- [Modern SQL](https://www.slideshare.net/MarkusWinand/modern-sql)- [Prius hacks](https://www.google.com/search?
+- [SQL antipatterns strike back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back)
 
 ## Algorithms
 - [Ukkonen](https://www.cs.helsinki.fi/u/ukkonen/SuffixT1withFigs.pdf)
@@ -65,6 +79,7 @@
 - [jslab](http://www.gbbservices.com/prog/jslab.html)
 - [js testbed](http://myjavatools.com/js.html)
 - [RaphaelJS](http://shop.oreilly.com/product/0636920029601.do)
+- [reveal.js is an open source HTML presentation framework](https://github.com/hakimel/reveal.js/)
 
 ## shell
 - ncdu
