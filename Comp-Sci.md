@@ -62,7 +62,21 @@
 ## Data Structures
 - [papers we love, data structures](https://github.com/e3krisztian/papers-we-love/blob/6b72177f3df7bfa71da5bf921318ae2df722f76f/data_structures/README.md)
 
-## Rust
+## Languages
+
+### Javascript
+- [SICP JS](https://source-academy.github.io/sicp/)
+- [JavaScript Promises: An introduction](https://web.dev/promises/)
+- [Using XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)
+- [jslab](http://www.gbbservices.com/prog/jslab.html)
+- [js testbed](http://myjavatools.com/js.html)
+- [RaphaelJS](http://shop.oreilly.com/product/0636920029601.do)
+- [reveal.js is an open source HTML presentation framework](https://github.com/hakimel/reveal.js/)
+
+### R
+- [Intro to R](https://cran.r-project.org/doc/manuals/R-intro.pdf), [R dev tools](https://github.com/mattdowle/devtools)
+
+### Rust
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
 - [How Rust optimizes async/await I](https://tmandry.gitlab.io/blog/posts/optimizing-await-1/)
 - [How Rust optimizes async/await II](https://tmandry.gitlab.io/blog/posts/optimizing-await-2/)
@@ -72,16 +86,7 @@
 - [The Rust Programming Language](https://doc.rust-lang.org/book/)
 - [async/.await Primer](https://rust-lang.github.io/async-book/01_getting_started/04_async_await_primer.html)
 
-## Javascript
-- [SICP JS](https://source-academy.github.io/sicp/)
-- [JavaScript Promises: An introduction](https://web.dev/promises/)
-- [Using XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)
-- [jslab](http://www.gbbservices.com/prog/jslab.html)
-- [js testbed](http://myjavatools.com/js.html)
-- [RaphaelJS](http://shop.oreilly.com/product/0636920029601.do)
-- [reveal.js is an open source HTML presentation framework](https://github.com/hakimel/reveal.js/)
-
-## shell
+### shell
 - ncdu
 - man ascii
 - cd -
@@ -101,7 +106,7 @@
 - [bash cheat sheet](https://devhints.io/bash?fbclid=IwAR23oo5AnGFk11DU3cO5H-xETsTPG8HPlO035HMxCMuW05eX1YZe76aOweM)
 - [Command Line Fu](https://www.commandlinefu.com/commands/browse)
 
-## Salesforce Apex
+### Salesforce Apex
 - [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
 - [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
 
@@ -122,7 +127,6 @@
 - [Big Picture Machine Learning: Classifying Text with Neural Networks and TensorFlow](https://medium.freecodecamp.com/big-picture-machine-learning-classifying-text-with-neural-networks-and-tensorflow-d94036ac2274)
 - [t-Distributed Stochastic Neighbor Embedding (t-SNE) is a technique for dimensionality reduction](https://lvdmaaten.github.io/tsne/)
 - [Distill](https://distill.pub/about/)
-
 
 ##  Latex
 - [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
