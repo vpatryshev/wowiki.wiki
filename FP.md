@@ -28,6 +28,11 @@
 - [A Haskell monad for infinite search in finite time](http://math.andrej.com/2008/11/21/a-haskell-monad-for-infinite-search-in-finite-time/)
 - [Set in Haskell](http://hackage.haskell.org/package/containers-0.6.0.1/docs/src/Data.Set.Internal.html#Set)
 - [Higher-order Type-level Programming in Haskell](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/ho-haskell.pdf)
+- [Kowalnik](https://github.com/kowainik)
+- [Ben Rudiak-Gould, Alan Mycroft, and Simon Peyton Jones, Haskell Is Not Not ML](https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/not-not-ml.pdf)
+- [clintonmead/haskell_bits](https://github.com/clintonmead/haskell_bits)
+- [Milewski, Recursion Schemes for Higher Algebras](https://bartoszmilewski.com/2018/08/20/recursion-schemes-for-higher-algebras)
+
 
 ## Coq
 - [Logical Verification Course Notes](http://cs.ru.nl/~freek/courses/tt-2016/public/notes.pdf)
@@ -99,6 +104,11 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [Y.Lafont, The linear abstract machine](http://www.sciencedirect.com/science/article/pii/0304397588901004)
 - [Marcin Rzeźnicki, Path dependent types: Modeling algebraic structures has never been easier](http://virtuslab.com/blog/path-dependent-types-modeling-algebraic-structures-has-never-been-easier-2/)
 - [Pierre-Evariste Dagand, Conor McBride, Elaborating Inductive Definitions](https://arxiv.org/pdf/1210.6390.pdf?t=1&cn=ZmxleGlibGVfcmVjcw%3D%3D&refsrc=email&iid=db4ef77c29754736b8d998ba48c93eb2&uid=32086352&nid=244+289476616)
+- [union types in C++](https://habr.com/ru/post/415737/)
+- [Conor McBride, Turing-Completeness Totally Free](https://personal.cis.strath.ac.uk/conor.mcbride/TotallyFree.pdf)
+- [Final data types and their specification](https://dl.acm.org/doi/pdf/10.1145/357195.357202)
+- [functional TV](https://www.youtube.com/user/FunctionalTV)
+
 
 
 
