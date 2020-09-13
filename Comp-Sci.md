@@ -1,4 +1,3 @@
-# Computing
 - [Cap'n'proto data exchange protocol](https://capnproto.org/)
 - [Michael O. Church, Why “Agile” and especially Scrum are terrible](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/)
 - [code beautifier](http://hilite.me/)
@@ -9,7 +8,7 @@
 - [Fowler, Microservices](https://martinfowler.com/articles/microservices.html)
 - [inside check numbers](https://supersat-tech.livejournal.com/3727.html)
 - [On Breaking SAML: Be Whoever You Want to Be](https://www.usenix.org/system/files/conference/usenixsecurity12/sec12-final91-8-23-12.pdf)
-- [Awesome falsehoods](https://github.com/jameslk/awesome-falsehoods)
+- [Awesome falsehoods](https://github.com/jameslk/awesome-falsehoods), [alt](https://github.com/kdeldycke/awesome-falsehood)
 - [git from bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
 - [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
 - [Rapidoid, fastest java http server](https://tinyurl.com/lambda20topologies)
@@ -29,6 +28,8 @@
 - [The DCI Architecture: A New Vision of Object-Oriented Programming by Trygve Reenskaug and James O. Coplien](https://www.artima.com/articles/dci_vision.html)
 - [On Monolithic Repositories](https://gregoryszorc.com/blog/2014/09/09/on-monolithic-repositories/)
 - [Practical UML](http://edn.embarcadero.com/article/31863)
+- [decompilers online](http://www.javadecompilers.com/)
+- [How to create a maven repository for your github project step by step](https://gist.github.com/fernandezpablo85/03cf8b0cd2e7d8527063)
 
 ## Algorithms
 - [Ukkonen](https://www.cs.helsinki.fi/u/ukkonen/SuffixT1withFigs.pdf)
@@ -62,6 +63,11 @@
 - [impl of Angluin's DFA via learning](https://github.com/mattearnshaw/angluin)
 - [The world as a neural network](https://arxiv.org/pdf/2008.01540.pdf)
 - [deep learning machine setup](https://github.com/floydhub/dl-setup)
+- [Artificial Personality for AI](https://www.micronauticsresearch.com/empathyWorks.html#relationships)
+- [Stanford NLP software](https://nlp.stanford.edu/software/), [nlp course](http://web.stanford.edu/class/cs224n/)
+- [Activation function](https://en.wikipedia.org/wiki/Activation_function)
+- [Big Picture Machine Learning: Classifying Text with Neural Networks and TensorFlow](https://medium.freecodecamp.com/big-picture-machine-learning-classifying-text-with-neural-networks-and-tensorflow-d94036ac2274)
+- [t-Distributed Stochastic Neighbor Embedding (t-SNE) is a technique for dimensionality reduction](https://lvdmaaten.github.io/tsne/)
 
 ## VSCode
 - [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
@@ -88,6 +94,8 @@
 - [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
 - [Math](http://en.wikibooks.org/wiki/LaTeX/Mathematics)
 
-## Tikz
+## Graphics
+- [SVG](https://www.w3.org/TR/SVG/)
+### Tikz
 - [diagrams](https://texample.net/tikz/examples/tag/diagrams/)
 - [graphs](https://texample.net/tikz/examples/graph/)
