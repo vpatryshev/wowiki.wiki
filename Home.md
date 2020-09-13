@@ -21,8 +21,6 @@ Everything I want to keep is here.
 
 ## Links
 
-### [[Scala Links]]
-
 ### Internets
 - [set up https on aws](https://hackernoon.com/how-to-set-up-https-for-your-domain-on-aws-8f771686603d)
 - [Fuck off as a service](https://foaas.com/)
@@ -60,13 +58,15 @@ Everything I want to keep is here.
 - [Learn Braille](https://imgur.com/gallery/2caEl)
 - [Elements of Style Cheatsheet](http://www.nieboer.org/wp-content/uploads/2011/12/Elements-of-style-cheatsheet.pdf)
 
+#### [[Comp Sci]]
+Computing: algorithms, data structures, languages, tools, git
+
+### [[Scala Links]]
+
 #### [[FP]]
 includes lambda and haskell
 
 #### [[Math, Logic]]
-
-#### [[Comp Sci]]
-Computing: algorithms, data structures, languages, tools, git
 
 #### Weather
 - [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
@@ -92,6 +92,7 @@ Computing: algorithms, data structures, languages, tools, git
 - [aucubagold's опись библиотек](https://aucubagold.livejournal.com/2227742.html)
 - [free e-books](https://www.planetebook.com/ebooks/)
 - [Culture vs. Copyright by Anatoly Volynets](http://cvc.culturedialogue.org/wordpress/the-book/)
+- [Н. И. Свешников. Воспоминания пропащего человека](http://az.lib.ru/s/sweshnikow_n_i/text_1896_vospominania_propashego_cheloveka.shtml)
 
 ### Movies
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
