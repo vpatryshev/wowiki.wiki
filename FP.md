@@ -18,11 +18,13 @@
 - <code>L = λxλf = f x x</code> // lifting (?)
 - <code>S = λcLc</code> // e.g.
 
-## Haskell
+## Languages
+### Haskell
 - [Where did bind come from](https://stackoverflow.com/questions/21556158/where-did-bind-come-from/21556356#21556356)
 - [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
 - [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
 - [Д.Шевченко, Хаскель](https://www.ohaskell.guide/) [pdf](https://www.ohaskell.guide/pdf/ohaskell.pdf)
+- [Макеев, Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
 - [djinn: Generate Haskell code from a type](https://hackage.haskell.org/package/djinn)
 - [nponeccop/haskell-exercises](https://github.com/nponeccop/haskell-exercises)
 - [Write you a Haskell](http://dev.stephendiehl.com/fun/)
@@ -35,65 +37,77 @@
 - [Milewski, Recursion Schemes for Higher Algebras](https://bartoszmilewski.com/2018/08/20/recursion-schemes-for-higher-algebras)
 
 
-## Coq
+### Coq
 - [Logical Verification Course Notes](http://cs.ru.nl/~freek/courses/tt-2016/public/notes.pdf)
 
-
+### Other
 - [Eta - modern Haskell for JVM](https://github.com/typelead/eta)
+- [Gherkin, a dialect of Lisp](https://github.com/alandipert/gherkin)
+- [F* language](https://www.fstar-lang.org/#introduction)
 
-## Other links
-- [Linear Dependent Types for Differential Privacy](https://www.cis.upenn.edu/~ahae/papers/dfuzz-popl2013.pdf)
-- [Okmij, Continuations and Delimited Control](http://okmij.org/ftp/continuations/)
-- (Inheritance is not Subtyping](http://www.cs.utexas.edu/~wcook/papers/InheritanceSubtyping90/CookPOPL90.pdf)
+## Types
+- [Inheritance is not Subtyping](http://www.cs.utexas.edu/~wcook/papers/InheritanceSubtyping90/CookPOPL90.pdf)
 - [Reynolds, Types, Abstraction, and Parametric Polymorphism](http://www.cse.chalmers.se/edu/year/2010/course/DAT140_Types/Reynolds_typesabpara.pdf)
-- [Partiality is an effect](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/22/slides/tarmo.pdf) (they discovered Kleisli?)
-- [Railway-oriented programming](https://fsharpforfunandprofit.com/posts/recipe-part2/)
-- [Adam Chlipala, Certified Programming with Dependent Types, 369 pages](Certified Programming with Dependent Types
-Adam Chlipala) [older version](http://adam.chlipala.net/cpdt/)
 - [Programming in Martin-Löf ’s Type Theory](http://www.cse.chalmers.se/research/group/logic/book/book.pdf)
 - [CATEGORICAL PROGRAMMING WITH INDUCTIVE AND COINDUCTIVE TYPES, VARMO VENE](https://kodu.ut.ee/~varmo/papers/thesis.pdf)
 - [Typestate-Oriented Programming](http://www.cs.cmu.edu/~aldrich/papers/onward2009-state.pdf)
-- [Algebraic Data Types in JS (package)](https://www.npmjs.com/package/adt)
-- [Non-blocking transaction atomicity](http://www.bailis.org/blog/non-blocking-transactional-atomicity/)
-- [The Algebra of Algebraic Data Types BY TONY MORRIS](https://about.chatroulette.com/posts/algebraic-data-types/)
-- [Optics by Example, book](https://leanpub.com/optics-by-example)
-- [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html)
-- [Макеев, Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
-- [Шевченко, О Haskell по-человечески](https://www.ohaskell.guide/pdf/ohaskell.pdf)
-- [Oleg Kiselyov, Hiromi Ishii, "Freer Monads, More Extensible Effects"](http://okmij.org/ftp/Haskell/extensible/more.pdf)
-- [Zraffer, linvect](https://gist.github.com/zraffer/b79bca5627a103ed5b255233065076aa)
-- [Exceeder, Presheaf.js](https://github.com/exceeder/presheaf/tree/master/public/js)
-- [Scott encoding of Algebraic Data Types](https://kseo.github.io/posts/2016-12-13-scott-encoding.html)
 - [Impredicative Encodings of Inductive Types in HoTT](https://homotopytypetheory.org/2017/10/11/impredicative-encodings-of-inductive-types-in-hott/)
-- [de Goes, Tagless Horror](https://degoes.net/articles/tagless-horror)
-- [Shapeless Party Tricks in the Enterprise](https://github.com/ceedubs/shapeless-party-tricks-in-the-enterprise)
 - [Substructural type systems](https://en.wikipedia.org/wiki/Substructural_type_system)
 - [Oregon 2014, "Types, Logic, Semantics, and Verification"](https://www.cs.uoregon.edu/research/summerschool/summer14/curriculum.html)
 - [The Little Typer](https://ru.b-ok2.org/book/3653198/b93f95)
 - [The Little Typer: Pie, github](https://github.com/the-little-typer/pie)
-- [Checking Dependent Types with Normalization by Evaluation: A Tutorial](http://davidchristiansen.dk/tutorials/nbe/)
-- [Checking Dependent Types with Normalization by Evaluation: A Tutorial (Haskell Version)](https://davidchristiansen.dk/tutorials/implementing-types-hs.pdf)
 - [A simple type-theoretic language: Mini-TT](http://www.cse.chalmers.se/~bengt/papers/GKminiTT.pdf)
 - [On Understanding Data Abstraction, Revisited](http://www.cs.utexas.edu/~wcook/Drafts/2009/essay.pdf)
+- [Final data types and their specification](https://dl.acm.org/doi/pdf/10.1145/357195.357202)
+- [Tarmo Uustalo, Types for Proofs and Programs](http://www.cse.chalmers.se/research/group/logic/Types/Uustalo-lectures.pdf)
+- [Luca Cardelli, Peter Wegner, On Understanding Types, Data Abstraction, and Polymorphism](http://lucacardelli.name/Papers/OnUnderstanding.A4.pdf)
+- [A tour of some useful recursive types](https://medium.com/@jaredtobin/a-tour-of-some-useful-recursive-types-8fa8e423b5b9#.y35qaw5sv)
+- [Principal Type Schemes for Functional Programs with Overloading and Subtyping](http://users.cis.fiu.edu/~smithg/papers/scp94.pdf)
+
+### ADT
+- [Algebraic Data Types in JS (package)](https://www.npmjs.com/package/adt)
+- [The Algebra of Algebraic Data Types BY TONY MORRIS](https://about.chatroulette.com/posts/algebraic-data-types/)
+- [Scott encoding of Algebraic Data Types](https://kseo.github.io/posts/2016-12-13-scott-encoding.html)
+
+### Dependent Types
+- [Linear Dependent Types for Differential Privacy](https://www.cis.upenn.edu/~ahae/papers/dfuzz-popl2013.pdf)
+- [Checking Dependent Types with Normalization by Evaluation: A Tutorial](http://davidchristiansen.dk/tutorials/nbe/)
+- [Checking Dependent Types with Normalization by Evaluation: A Tutorial (Haskell Version)](https://davidchristiansen.dk/tutorials/implementing-types-hs.pdf)
+- [Adam Chlipala, Certified Programming with Dependent Types](http://adam.chlipala.net/cpdt/)
+- [Marcin Rzeźnicki, Path dependent types: Modeling algebraic structures has never been easier](http://virtuslab.com/blog/path-dependent-types-modeling-algebraic-structures-has-never-been-easier-2/)
+
+### Optics
+- [Optics by Example, book](https://leanpub.com/optics-by-example)
 - [An Intuition for Optics BY TONY MORRIS](https://about.chatroulette.com/posts/optics/)
-- [A.Konovalov](https://alexknvl.com/posts/)
-- [A.Konovalov tweets](https://twitter.com/alexknvl)
-- [Winitzki's book](https://winitzki.gitbooks.io/concurrency-in-reactions-declarative-multicore-in/content/)
-- [The Scalable Commutativity Rule:
-Designing Scalable Software for Multicore Processors](http://www.read.seas.harvard.edu/~kohler/pubs/clements13scalable.pdf)
+
+## Concurrency
+- [Non-blocking transaction atomicity](http://www.bailis.org/blog/non-blocking-transactional-atomicity/)
+- [Existential Type Blog](https://existentialtype.wordpress.com/), [Parallelism is not Concurrerncy](https://existentialtype.wordpress.com/2011/03/17/parallelism-is-not-concurrency/)
+
+## Monadic
+- [Okmij, Continuations and Delimited Control](http://okmij.org/ftp/continuations/)
+- [Partiality is an effect](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/22/slides/tarmo.pdf) (they discovered Kleisli?)
+- [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html)
+- [Oleg Kiselyov, Hiromi Ishii, "Freer Monads, More Extensible Effects"](http://okmij.org/ftp/Haskell/extensible/more.pdf)
 - [Zippers and Comonads](http://mth.io/talks/zippers-and-comonads/#/52)
-- [Styles of config propagation: Manual, Implicits, DynamicVariable, Reader](https://gist.github.com/retronym/1395578)
 - [Tim Perrett, Understanding the State Monad](https://timperrett.com/2013/11/25/understanding-state-monad/)
-- [Gherkin, a dialect of Lisp](https://github.com/alandipert/gherkin)
 - [Simon PEYTON JONES, Tackling the Awkward Squad: monadic input/output, concurrency, exceptions, and foreign-language calls in Haskell](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/mark.pdf?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fsimonpj%2Fpapers%2Fmarktoberdorf%2Fmark.pdf)
 - [Greg Meredith, CtrlShift](https://drive.google.com/file/d/0B5I9qM5f_1cfeGlMRUllMnRsZGc/view)
-- [F* language](https://www.fstar-lang.org/#introduction)
-- [Existential Type Blog](https://existentialtype.wordpress.com/), [Parallelism is not Concurrerncy](https://existentialtype.wordpress.com/2011/03/17/parallelism-is-not-concurrency/)
-- [Luca Cardelli, Peter Wegner, On Understanding Types, Data Abstraction, and Polymorphism](http://lucacardelli.name/Papers/OnUnderstanding.A4.pdf)
+
+## Other links
+- [Railway-oriented programming](https://fsharpforfunandprofit.com/posts/recipe-part2/)
+- [Zraffer, linvect](https://gist.github.com/zraffer/b79bca5627a103ed5b255233065076aa)
+- [Exceeder, Presheaf.js](https://github.com/exceeder/presheaf/tree/master/public/js)
+- [de Goes, Tagless Horror](https://degoes.net/articles/tagless-horror)
+- [Shapeless Party Tricks in the Enterprise](https://github.com/ceedubs/shapeless-party-tricks-in-the-enterprise)
+- [A.Konovalov](https://alexknvl.com/posts/)
+- [A.Konovalov tweets](https://twitter.com/alexknvl)
+- [The Scalable Commutativity Rule:
+Designing Scalable Software for Multicore Processors](http://www.read.seas.harvard.edu/~kohler/pubs/clements13scalable.pdf)
+- [Styles of config propagation: Manual, Implicits, DynamicVariable, Reader](https://gist.github.com/retronym/1395578)
 - [Milewski, Tambara Modules](https://bartoszmilewski.com/2016/01/21/tambara-modules/)
 - [Tardis. Программируем на машине времени](https://lambdasoft.ru/posts/2016-03-05--tardis.html)
 - [Theory of concatenative combinators](http://tunes.org/~iepos/joy.html)
-- [A tour of some useful recursive types](https://medium.com/@jaredtobin/a-tour-of-some-useful-recursive-types-8fa8e423b5b9#.y35qaw5sv)
 - [Partial Evaluation and Automatic Program Generation](http://www.itu.dk/people/sestoft/pebook/jonesgomardsestoft-a4.pdf)
 - [adaptive lock-free maps](https://legacy.cs.indiana.edu/~rrnewton/papers/icfp15_adaptive_data.pdf)
 - [From monoids to near-semirings: the essence of MonadPlus and Alternative](https://legacy.cs.indiana.edu/~rrnewton/papers/icfp15_adaptive_data.pdf)
@@ -104,16 +118,12 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [The exp-log normal form of types](https://arxiv.org/pdf/1502.04634v4.pdf)
 - [Combining algebraic effects with continuations](http://www.sciencedirect.com/science/article/pii/S0304397506009157)
 - [Y.Lafont, The linear abstract machine](http://www.sciencedirect.com/science/article/pii/0304397588901004)
-- [Marcin Rzeźnicki, Path dependent types: Modeling algebraic structures has never been easier](http://virtuslab.com/blog/path-dependent-types-modeling-algebraic-structures-has-never-been-easier-2/)
 - [Pierre-Evariste Dagand, Conor McBride, Elaborating Inductive Definitions](https://arxiv.org/pdf/1210.6390.pdf?t=1&cn=ZmxleGlibGVfcmVjcw%3D%3D&refsrc=email&iid=db4ef77c29754736b8d998ba48c93eb2&uid=32086352&nid=244+289476616)
 - [union types in C++](https://habr.com/ru/post/415737/)
 - [Conor McBride, Turing-Completeness Totally Free](https://personal.cis.strath.ac.uk/conor.mcbride/TotallyFree.pdf)
-- [Final data types and their specification](https://dl.acm.org/doi/pdf/10.1145/357195.357202)
 - [functional TV](https://www.youtube.com/user/FunctionalTV)
 - [S<sup>m</sup><sub>n</sub> theorem](https://en.wikipedia.org/wiki/Smn_theorem) (also called the translation lemma, parameter theorem, and the parameterization theorem) for a given programming language and positive integers m and n, there exists a particular algorithm that accepts as input the source code of a program with m + n free variables, together with m values. This algorithm generates source code that effectively substitutes the values for the first m free variables, leaving the rest of the variables free.
-- [Principal Type Schemes for Functional Programs with Overloading and Subtyping](http://users.cis.fiu.edu/~smithg/papers/scp94.pdf)
 - [Abstract Syntax and Variable Binding](http://homepages.inf.ed.ac.uk/gdp/publications/Abstract_Syn.pdf)
-- [Tarmo Uustalo, Types for Proofs and Programs](http://www.cse.chalmers.se/research/group/logic/Types/Uustalo-lectures.pdf)
 
 
 
