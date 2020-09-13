@@ -43,6 +43,7 @@
 - [Big O cheat sheet](https://www.bigocheatsheet.com/)
 - [A Relatively Small Turing Machine Whose Behavior Is Independent of Set Theory](https://www.scottaaronson.com/busybeaver.pdf); [blog](https://www.scottaaronson.com/blog/?p=2725)
 - [How Not To Sort By Average Rating](http://www.evanmiller.org/how-not-to-sort-by-average-rating.html)
+- [donjon, random stuff generator](http://donjon.bin.sh/?fbclid=IwAR2_5iU7nt0SozNfKxMt0xoDDpo7Y6ytG_Xq2CgAcMZRSFCbPIzRnIENb0k)
 
 ## Data Structures
 - [papers we love, data structures](https://github.com/e3krisztian/papers-we-love/blob/6b72177f3df7bfa71da5bf921318ae2df722f76f/data_structures/README.md)
@@ -54,35 +55,16 @@
 - [Closures](https://doc.rust-lang.org/stable/book/ch13-01-closures.html)
 - [The little book of rust macros](https://danielkeep.github.io/tlborm/book/index.html)
 - [Macros, Internal Rules](https://danielkeep.github.io/tlborm/book/pat-internal-rules.html)
+- [The Rust Programming Language](https://doc.rust-lang.org/book/)
+- [async/.await Primer](https://rust-lang.github.io/async-book/01_getting_started/04_async_await_primer.html)
 
 ## Javascript
+- [SICP JS](https://source-academy.github.io/sicp/)
 - [JavaScript Promises: An introduction](https://web.dev/promises/)
 - [Using XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)
 - [jslab](http://www.gbbservices.com/prog/jslab.html)
 - [js testbed](http://myjavatools.com/js.html)
 - [RaphaelJS](http://shop.oreilly.com/product/0636920029601.do)
-
-## Salesforce Apex
-- [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
-- [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
-
-## AI, ML
-- [Erik Meijer, Gradient Descent](https://www.youtube.com/watch?v=13eYMhuvmXE)
-- [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
-- [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be)
-- [impl of Angluin's DFA via learning](https://github.com/mattearnshaw/angluin)
-- [The world as a neural network](https://arxiv.org/pdf/2008.01540.pdf)
-- [deep learning machine setup](https://github.com/floydhub/dl-setup)
-- [Artificial Personality for AI](https://www.micronauticsresearch.com/empathyWorks.html#relationships)
-- [Stanford NLP software](https://nlp.stanford.edu/software/), [nlp course](http://web.stanford.edu/class/cs224n/)
-- [Activation function](https://en.wikipedia.org/wiki/Activation_function)
-- [Big Picture Machine Learning: Classifying Text with Neural Networks and TensorFlow](https://medium.freecodecamp.com/big-picture-machine-learning-classifying-text-with-neural-networks-and-tensorflow-d94036ac2274)
-- [t-Distributed Stochastic Neighbor Embedding (t-SNE) is a technique for dimensionality reduction](https://lvdmaaten.github.io/tsne/)
-
-## VSCode
-- [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
-- [VSCode tricks](https://dzone.com/articles/10-tricks-every-developer-should-know-in-visual-st)
-
 
 ## shell
 - ncdu
@@ -101,6 +83,30 @@
 - [Secure Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
 - [JSLinux: linux in your browser](https://bellard.org/jslinux/)
 - [shell-functools](https://github.com/sharkdp/shell-functools)
+- [bash cheat sheet](https://devhints.io/bash?fbclid=IwAR23oo5AnGFk11DU3cO5H-xETsTPG8HPlO035HMxCMuW05eX1YZe76aOweM)
+
+## Salesforce Apex
+- [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
+- [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
+
+## VSCode
+- [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
+- [VSCode tricks](https://dzone.com/articles/10-tricks-every-developer-should-know-in-visual-st)
+
+## AI, ML
+- [Erik Meijer, Gradient Descent](https://www.youtube.com/watch?v=13eYMhuvmXE)
+- [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
+- [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be)
+- [impl of Angluin's DFA via learning](https://github.com/mattearnshaw/angluin)
+- [The world as a neural network](https://arxiv.org/pdf/2008.01540.pdf)
+- [deep learning machine setup](https://github.com/floydhub/dl-setup)
+- [Artificial Personality for AI](https://www.micronauticsresearch.com/empathyWorks.html#relationships)
+- [Stanford NLP software](https://nlp.stanford.edu/software/), [nlp course](http://web.stanford.edu/class/cs224n/)
+- [Activation function](https://en.wikipedia.org/wiki/Activation_function)
+- [Big Picture Machine Learning: Classifying Text with Neural Networks and TensorFlow](https://medium.freecodecamp.com/big-picture-machine-learning-classifying-text-with-neural-networks-and-tensorflow-d94036ac2274)
+- [t-Distributed Stochastic Neighbor Embedding (t-SNE) is a technique for dimensionality reduction](https://lvdmaaten.github.io/tsne/)
+- [Distill](https://distill.pub/about/)
+
 
 ##  Latex
 - [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
@@ -112,6 +118,8 @@
 
 ## Graphics
 - [SVG](https://www.w3.org/TR/SVG/)
+### XYPIC
+- [reference](http://texdoc.net/texmf-dist/doc/generic/xypic/xyrefer.pdf)
 ### Tikz
 - [diagrams](https://texample.net/tikz/examples/tag/diagrams/)
 - [graphs](https://texample.net/tikz/examples/graph/)
