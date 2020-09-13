@@ -99,6 +99,7 @@
 - [JSLinux: linux in your browser](https://bellard.org/jslinux/)
 - [shell-functools](https://github.com/sharkdp/shell-functools)
 - [bash cheat sheet](https://devhints.io/bash?fbclid=IwAR23oo5AnGFk11DU3cO5H-xETsTPG8HPlO035HMxCMuW05eX1YZe76aOweM)
+- [Command Line Fu](https://www.commandlinefu.com/commands/browse)
 
 ## Salesforce Apex
 - [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
