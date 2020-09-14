@@ -72,6 +72,8 @@ Concurrent Functional Programs
 - [Scott encoding of Algebraic Data Types](https://kseo.github.io/posts/2016-12-13-scott-encoding.html)
 
 ### Dependent Types
+- [Andrej Bauer Philipp G. Haselwarter
+Peter LeFanu Lumsdaine, A general definition of dependent type theories](https://arxiv.org/pdf/2009.05539.pdf)
 - [Linear Dependent Types for Differential Privacy](https://www.cis.upenn.edu/~ahae/papers/dfuzz-popl2013.pdf)
 - [Checking Dependent Types with Normalization by Evaluation: A Tutorial](http://davidchristiansen.dk/tutorials/nbe/)
 - [Checking Dependent Types with Normalization by Evaluation: A Tutorial (Haskell Version)](https://davidchristiansen.dk/tutorials/implementing-types-hs.pdf)
