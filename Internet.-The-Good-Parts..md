@@ -84,6 +84,7 @@ Everything I want to keep is here.
 - [Русские проблемы в английской речи](https://www.e-reading.club/book.php?book=99688)
 - [Изучаем корейский](https://bytebuster463.livejournal.com/1132979.html?style=mine#cutid1)
 - [English Articles Test](http://englishpage.com/articles/articles-final-test.htm)
+- [multikulti.ru][https://www.multikulti.ru/]
 
 ### [[Comp Sci]]
 Computing: algorithms, data structures, languages, tools, git
