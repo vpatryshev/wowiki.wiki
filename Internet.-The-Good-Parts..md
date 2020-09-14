@@ -53,6 +53,7 @@ Everything I want to keep is here.
 - [airtable](https://airtable.com/shrpj2r4Kjc4YoMu4/tbl8m95GiuWehnIiT)
 - [solar-powered garden sprinkler](https://www.hollynation.com/products/spraycrow-solar-powered-garden-sprinkler)
 - [свидетель](http://www.svidetel.su/)
+- [abrasion holograms](http://amasci.com/amateur/holohint.html#0)
 - *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
 
 ### Maps and stats
