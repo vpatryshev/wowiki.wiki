@@ -73,6 +73,9 @@
 - [RaphaelJS](http://shop.oreilly.com/product/0636920029601.do)
 - [reveal.js is an open source HTML presentation framework](https://github.com/hakimel/reveal.js/)
 
+### Python
+- [collection of scripts](https://github.com/anhinga/2019-python-drafts)
+
 ### R
 - [Intro to R](https://cran.r-project.org/doc/manuals/R-intro.pdf), [R dev tools](https://github.com/mattdowle/devtools)
 
