@@ -1,4 +1,7 @@
 ## Logic
+- [Federico Aschieri, Francesco A. Genco, ⅋ means Parallel: Multiplicative Linear Logic Proofs as
+Concurrent Functional Programs
+](https://arxiv.org/pdf/1907.03631.pdf?fbclid=IwAR1FQ4ssoJYRmYIm94veE6RjKCCpK4kB4Je_B3WTkjLqWsgJFD96E2ISYVE)
 - [Bernardy, Proofs for Free](http://publications.lib.chalmers.se/records/fulltext/local_135303.pdf)
 - [Uli Furbach, Logic for Computer Scientists](https://en.wikibooks.org/wiki/Logic_for_Computer_Scientists)
 - [Valeria de Paiva, Encyclopedia](https://github.com/vcvpaiva/Encyclopedia)
