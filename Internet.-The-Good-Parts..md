@@ -129,6 +129,7 @@ includes lambda and haskell
 - [An Introduction to Indian Philosophy]()https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc
 - [list of the greatest books](https://thegreatestbooks.org/)
 - [Бенилов. Человек, который хотел понять всё](https://mybook.ru/author/evgenij-benilov/chelovek-kotoryj-hotel-ponyat-vse/)
+- [Александров](http://www.math.nsc.ru/LBRT/g2/english/ssk/vol3.pdf)
 
 ### Movies
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
