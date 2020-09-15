@@ -13,6 +13,7 @@
 - [100 ideas for computing](https://github.com/samsquire/ideas)
 - [Generator of random entities](https://www.fakenamegenerator.com/order.php)
 - [Regex debugger](https://www.debuggex.com/)
+- [regex 101](regex101.com)
 - [orleanz, Livejournal IPS](https://github.com/orleanz/livejournal-ips)
 - [decompilers online](http://www.javadecompilers.com/)
 - [TFS - file system](https://github.com/redox-os/tfs/blob/master/README.rst)
