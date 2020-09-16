@@ -100,7 +100,8 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 ## Misc
 ### Baez
   - [Baez, Stay, Rosetta Stone](https://math.ucr.edu/home/baez/rosetta.pdf)
-- [Baez, Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
+  - [Baez, Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
+  - [(via Baez) Stein's estimator](https://en.wikipedia.org/wiki/James%E2%80%93Stein_estimator)
 ### Wadler
   - [Wadler, Theorems for free!](https://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
   - [Wadler, The Girard-Reynolds Isomorphism (second edition)](http://homepages.inf.ed.ac.uk/wadler/papers/gr2/gr2.pdf)
