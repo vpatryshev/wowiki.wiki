@@ -96,12 +96,12 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Domain-Specific Languages of Mathematics: Presenting
 Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.09475.pdf)
 - [G.L.Litvinov, Tropical Mathematics, Idempotent Analysis, Classical Mechanics and Geometry](https://arxiv.org/pdf/1005.1247.pdf)
+- [большой список бесплатных книг](https://www.mccme.ru/free-books/)
 
 ## Misc
 ### Baez
   - [Baez, Stay, Rosetta Stone](https://math.ucr.edu/home/baez/rosetta.pdf)
-  - [Baez, Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
-  - [(via Baez) Stein's estimator](https://en.wikipedia.org/wiki/James%E2%80%93Stein_estimator)
+- [Baez, Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
 ### Wadler
   - [Wadler, Theorems for free!](https://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
   - [Wadler, The Girard-Reynolds Isomorphism (second edition)](http://homepages.inf.ed.ac.uk/wadler/papers/gr2/gr2.pdf)
