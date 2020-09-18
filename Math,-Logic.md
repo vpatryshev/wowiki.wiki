@@ -17,6 +17,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Michael Stay, L.G. Meredith, Logic as a distributive law](https://arxiv.org/pdf/1610.02247.pdf)
 - [Kleene's T predicate](https://en.wikipedia.org/wiki/Kleene%27s_T_predicate) Informally, the T predicate tells whether a particular computer program will halt when run with a particular input, and the corresponding U function is used to obtain the results of the computation if the program does halt.
 - [Rice's theorem](https://en.wikipedia.org/wiki/Rice%27s_theorem) all non-trivial, semantic properties of programs are undecidable.
+- [Dana S. Scott, A Timeline for Logic, λ-Calculus, and Programming Language Theory](http://fm.csl.sri.com/SSFT15/Timeline.pages.pdf)
 
 ## Toposes
 - [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
