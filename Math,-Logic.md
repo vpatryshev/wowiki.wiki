@@ -98,6 +98,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.09475.pdf)
 - [G.L.Litvinov, Tropical Mathematics, Idempotent Analysis, Classical Mechanics and Geometry](https://arxiv.org/pdf/1005.1247.pdf)
 - [большой список бесплатных книг](https://www.mccme.ru/free-books/)
+- [School level geometry problems](https://www.euclidea.xyz/)
 
 ## Misc
 ### Baez
