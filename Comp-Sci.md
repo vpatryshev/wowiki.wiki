@@ -91,6 +91,7 @@
 - [The Rust Programming Language](https://doc.rust-lang.org/book/)
 - [async/.await Primer](https://rust-lang.github.io/async-book/01_getting_started/04_async_await_primer.html)
 - [frunk: Functional Programming Toolbelt](https://github.com/lloydmeta/frunk)
+- [xi-editor, in Rust](https://github.com/xi-editor/xi-editor)
 
 ### shell
 - ncdu
