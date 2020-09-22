@@ -90,6 +90,7 @@
 - [Macros, Internal Rules](https://danielkeep.github.io/tlborm/book/pat-internal-rules.html)
 - [The Rust Programming Language](https://doc.rust-lang.org/book/)
 - [async/.await Primer](https://rust-lang.github.io/async-book/01_getting_started/04_async_await_primer.html)
+- [frunk: Functional Programming Toolbelt](https://github.com/lloydmeta/frunk)
 
 ### shell
 - ncdu
