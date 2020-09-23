@@ -82,14 +82,25 @@
 - [Intro to R](https://cran.r-project.org/doc/manuals/R-intro.pdf), [R dev tools](https://github.com/mattdowle/devtools)
 
 ### Rust
+- [The Rust Programming Language](https://doc.rust-lang.org/book/)
+- [The little book of rust macros](https://danielkeep.github.io/tlborm/book/index.html)
+- [Macros, Internal Rules](https://danielkeep.github.io/tlborm/book/pat-internal-rules.html)
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
+  - Futures and Streams, with zero allocation, because they are compiled, via macros, into an FSM
+  - code sample:
+  ```
+    let requests = ParseStream::new(input);
+    
+    // For each request, run our service's `process` function to handle the request
+    // and generate a response
+    let responses = requests.and_then(|req| service.process(req));
+    
+    // Create a new future that'll write out each response to an `output` I/O object
+    StreamWriter::new(responses, output) 
+- [async/.await Primer](https://rust-lang.github.io/async-book/01_getting_started/04_async_await_primer.html)
 - [How Rust optimizes async/await I](https://tmandry.gitlab.io/blog/posts/optimizing-await-1/)
 - [How Rust optimizes async/await II](https://tmandry.gitlab.io/blog/posts/optimizing-await-2/)
 - [Closures](https://doc.rust-lang.org/stable/book/ch13-01-closures.html)
-- [The little book of rust macros](https://danielkeep.github.io/tlborm/book/index.html)
-- [Macros, Internal Rules](https://danielkeep.github.io/tlborm/book/pat-internal-rules.html)
-- [The Rust Programming Language](https://doc.rust-lang.org/book/)
-- [async/.await Primer](https://rust-lang.github.io/async-book/01_getting_started/04_async_await_primer.html)
 - [frunk: Functional Programming Toolbelt](https://github.com/lloydmeta/frunk)
 - [xi-editor, in Rust](https://github.com/xi-editor/xi-editor)
 
