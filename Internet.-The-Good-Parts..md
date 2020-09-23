@@ -55,6 +55,7 @@ Everything I want to keep is here.
 - [abrasion holograms](http://amasci.com/amateur/holohint.html#0)
 - [LvB, op 27](file:///Users/vpatryshev/Downloads/beethoven_lunnaya_sonata.pdf)
 - *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
+- [Tree pruning tutorial, 4.5 parts, youtube](https://www.youtube.com/watch?v=AtKmsyb70UY)
 
 ### Maps and stats
 - [Show My Street](http://showmystreet.com/)
