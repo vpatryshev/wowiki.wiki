@@ -1,3 +1,6 @@
+## tools, env
+- [single command scala setup](https://alexarchambault.github.io/posts/2020-09-21-cs-setup.html)
+
 ## akka
 - [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 - [Ping pong in Akka](http://alvinalexander.com/scala/scala-akka-actors-ping-pong-simple-example/)
