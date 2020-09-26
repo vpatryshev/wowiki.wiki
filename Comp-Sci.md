@@ -24,6 +24,7 @@
 - [https://nponeccop.livejournal.com/](https://nponeccop.livejournal.com/)
 - [Hidden Features](http://beerpla.net/2009/06/21/hidden-features-of-perl-php-javascript-c-c-c-java-ruby-python-and-others-collection-of-incredibly-useful-lists/)
 - [L.Paulson, lecture notes on Z and Formal Methods](https://www.cl.cam.ac.uk/~lp15/papers/Notes/SE-I.pdf)
+- [Papers We Love, videos](https://www.youtube.com/c/PapersWeLove/videos)
 
 ## General
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
