@@ -37,6 +37,7 @@ Concurrent Functional Programs)
 - [Ben Rudiak-Gould, Alan Mycroft, and Simon Peyton Jones, Haskell Is Not Not ML](https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/not-not-ml.pdf)
 - [clintonmead/haskell_bits](https://github.com/clintonmead/haskell_bits)
 - [Milewski, Recursion Schemes for Higher Algebras](https://bartoszmilewski.com/2018/08/20/recursion-schemes-for-higher-algebras)
+- [Conal Elliott, Can functional programming be liberated from the von Neumann paradigm?](http://conal.net/blog/posts/can-functional-programming-be-liberated-from-the-von-neumann-paradigm)
 
 
 ### Coq
