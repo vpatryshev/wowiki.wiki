@@ -63,6 +63,7 @@
 - [How Not To Sort By Average Rating](http://www.evanmiller.org/how-not-to-sort-by-average-rating.html)
 - [donjon, random stuff generator](http://donjon.bin.sh/?fbclid=IwAR2_5iU7nt0SozNfKxMt0xoDDpo7Y6ytG_Xq2CgAcMZRSFCbPIzRnIENb0k)
 - [Advanced Algorithm course, video, Russian](https://www.advancedalgorithms.com/ru_prelim)
+- [Savich' theorem (space complexity, DS vs NDS)](https://en.wikipedia.org/wiki/Savitch%27s_theorem)
 
 ## Data Structures
 - [papers we love, data structures](https://github.com/e3krisztian/papers-we-love/blob/6b72177f3df7bfa71da5bf921318ae2df722f76f/data_structures/README.md)
