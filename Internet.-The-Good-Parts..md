@@ -73,6 +73,7 @@ Everything I want to keep is here.
 - [Windy](https://www.windy.com/-Pressure-pressure?pressure,37.405,-121.179,5)
 - [Ventusky](https://www.ventusky.com/?p=35.2;-111.9;3&l=pm25)
 - [weather.gov](https://www.weather.gov/)
+- [weather.gov api](https://www.weather.gov/documentation/services-web-api)
 
 ### Linguistics
 - [правильные ударения](http://ia100.mycdn.me/image?t=0&bid=804118005028&id=804118005028&plc=WEB&tkn=%2A3YzXZJlrnwb6yNYTJ4a4oK5PQ34)
