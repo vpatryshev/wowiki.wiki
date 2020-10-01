@@ -31,7 +31,6 @@ Everything I want to keep is here.
 - [search in books](https://b-ok.cc/fulltext/)
 
 #### misc
-- [How to choose colour](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
 - [diagrams](https://app.diagrams.net/)
 - [Free Online OCR](https://www.sodapdf.com/ocr-pdf/)
@@ -165,7 +164,6 @@ includes lambda and haskell
 
 
 ### Misc
-- [Bryan Ford, Packrat Parsing: a Practical Linear-Time Algorithm with Backtracking](https://pdos.csail.mit.edu/~baford/packrat/thesis/thesis.pdf)
 - [Whiteboad cleaner](https://gist.github.com/lelandbatey/8677901)
 - [kilthub: CMU research slides](https://kilthub.cmu.edu/)
 - [sequitur](http://www.sequitur.info/)
