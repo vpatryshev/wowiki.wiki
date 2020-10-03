@@ -4,6 +4,9 @@
 
 Everything I want to keep is here.
 
+死なないで
+
+
 ## Characters
 | Topic | Chars |
 | ----------- | ----------- |
