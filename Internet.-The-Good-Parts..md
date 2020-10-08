@@ -181,3 +181,4 @@ safe=off&q=prius+software+hacks&oq=prius+software+hacks&gs_l=psy-ab.3..0.14132.2
 - [A.E., "On the Electrodynamics of Moving Bodies"](https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies)
 - [Radio 3 en RTVE](https://www.rtve.es/radio/radio3/)
 - [Mark Staley, Understanding Quaternions and the Dirac Belt Trick](https://arxiv.org/pdf/1001.1778.pdf) - that's about 4d and electron's spin 1/2
+- [Corded-Angle-Grinder](https://www.lowes.com/pd/DEWALT-4-5-in-7-5-Amp-Paddle-Switch-Corded-Angle-Grinder/50200183)
