@@ -32,6 +32,7 @@ Everything I want to keep is here.
 - [web economy bs generator](https://www.dack.com/web/bullshit.html)
 - [watabou, image generator](https://watabou.itch.io/)
 - [search in books](https://b-ok.cc/fulltext/)
+- [Rstudio, writing articles in md](https://bookdown.org/yihui/rmarkdown/journals.html), [details](https://cran.r-project.org/web/packages/rticles/rticles.pdf)
 
 #### misc
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
