@@ -32,7 +32,7 @@ Everything I want to keep is here.
 - [web economy bs generator](https://www.dack.com/web/bullshit.html)
 - [watabou, image generator](https://watabou.itch.io/)
 - [search in books](https://b-ok.cc/fulltext/)
-- [Rstudio, writing articles in md](https://bookdown.org/yihui/rmarkdown/journals.html), [details](https://cran.r-project.org/web/packages/rticles/rticles.pdf)
+- [Rstudio, writing articles in md](https://bookdown.org/yihui/rmarkdown/journals.html), [details](https://cran.r-project.org/web/packages/rticles/rticles.pdf), [how to write](https://ulriklyngs.com/post/2018/07/18/how-to-write-acm-articles-with-r-markdown/), [more](https://github.com/rstudio/rticles)
 
 #### misc
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
@@ -167,6 +167,7 @@ includes lambda and haskell
 - [unicode arrow symbols](https://unicode-table.com/en/sets/arrow-symbols/)
 - [Font Awesome](https://fontawesome.com/start)
 - [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
+- [Latex chars](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
 
 
 ### Misc
