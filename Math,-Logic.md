@@ -27,6 +27,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Olivia Caramello, Topos-theoretic background](http://www.oliviacaramello.com/Unification/ToposTheoreticPreliminariesOliviaCaramello.pdf)
 
 ## Model theory
+- [Britannica article](https://www.britannica.com/topic/metalogic/Elementary-logic)
 - [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [list of first order theories](https://en.wikipedia.org/wiki/List_of_first-order_theories#Set_theories)
 - [Lawvere Theories and Monads](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/hyland-power-lawvere-theories-and-monads.pdf)
