@@ -60,7 +60,6 @@ Everything I want to keep is here.
 - *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
 - [Tree pruning tutorial, 4.5 parts, youtube](https://www.youtube.com/watch?v=AtKmsyb70UY)
 - [IPCC reports](https://www.ipcc.ch/about/history/#:~:text=In%201990%2C%20the%20First%20IPCC,consequences%20and%20requiring%20international%20cooperation.&text=The%20first%20of%20these%20Special,governments%20under%20the%20Paris%20Agreement.)
-- [documentary mania](https://www.documentarymania.com/home.php)
 
 ### Maps and stats
 - [Show My Street](http://showmystreet.com/)
@@ -146,6 +145,8 @@ includes lambda and haskell
 - [Собачье сердце, итальянский, 1976, youtube](https://www.youtube.com/watch?v=BKmK6eVCA_E)
 - [Мосфильм, сотни фильмов](https://infosila.ee/main/1062-mosfilm-vylozhil-dlya-besplatnogo-prosmotra-bolee-500-filmov.html#ixzz3I2KtkrI2)
 - [Vyöhyke, Zone - Full Movie, English Subtitles](https://www.youtube.com/watch?v=EwkIaJX3hmg)
+- [documentary mania](https://www.documentarymania.com/home.php)
+- [Long tour inside ISS](https://www.youtube.com/watch?v=QvTmdIhYnes)
 
 ### Social Networks and blogs
 - [Facebook latest](https://www.facebook.com/?sk=h_chr)
