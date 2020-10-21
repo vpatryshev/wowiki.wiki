@@ -89,7 +89,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Just Kidding: Understanding Identity Elimination in Homotopy Type Theory](https://homotopytypetheory.org/2011/04/10/just-kidding-understanding-identity-elimination-in-homotopy-type-theory/)
 
 ## General Math
-- [brief course](https://gumroad.com/l/lcbk02)
+- [Patryshev, brief course in modern math](https://gumroad.com/l/lcbk02)
 - [Mathematics for Computer Science](http://www.dave-reed.com/csc321.F13/LehmanLeightonMeyer.pdf)
 - [Math as hidden reality (video)[https://www.youtube.com/watch?v=YnqQ-BWMHrE]
 - [В. А. Рохлин, Преподавание математики нематематикам](http://www.mathsoc.spb.ru/pantheon/rokhlin/Rokhlin.pdf)
