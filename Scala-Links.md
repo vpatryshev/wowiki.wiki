@@ -2,6 +2,8 @@
 - [single command scala setup](https://alexarchambault.github.io/posts/2020-09-21-cs-setup.html)
 - [Mateusz Kubuszok, Things you need to know about JVM (that matter in Scala)](https://leanpub.com/jvm-scala-book)
 
+## Scala 3
+- [Annoying things in Scala 2 that’ll be (mostly) gone in Scala 3](https://blog.softwaremill.com/annoying-things-in-scala-2-thatll-be-mostly-gone-in-scala-3-e1479a6d855c)
 
 ## akka
 - [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
