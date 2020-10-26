@@ -102,6 +102,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [G.L.Litvinov, Tropical Mathematics, Idempotent Analysis, Classical Mechanics and Geometry](https://arxiv.org/pdf/1005.1247.pdf)
 - [большой список бесплатных книг](https://www.mccme.ru/free-books/)
 - [School level geometry problems](https://www.euclidea.xyz/)
+- [Paul Taylor, Practical Foundations of Mathematics](http://www.cs.man.ac.uk/~pt/Practical_Foundations/html/index.html)
 
 ## Misc
 ### Baez
