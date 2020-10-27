@@ -57,6 +57,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 
 ## Categories
 - [François Métayer, Fixed points of functors](https://www.irif.fr/~metayer/PDF/fix.pdf)
+- [Lawvere's fixed point theorem](https://ncatlab.org/nlab/show/Lawvere%27s+fixed+point+theorem)
 - [Pierce’s Basic Category Theory for Computer Scientists – The Good Parts](https://eranmeir.wordpress.com/2013/08/28/pierces-basic-category-theory-for-computer-scientists-the-good-parts/)
 - [Dan Marsden, Category Theory Using String Diagrams](http://arxiv.org/pdf/1401.7220v1.pdf)
 - [Awesome #categorytheory, κζ-calculus vault](https://twitter.com/irrequietus/status/534395951398801408)
