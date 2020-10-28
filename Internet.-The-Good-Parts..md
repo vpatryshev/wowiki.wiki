@@ -35,6 +35,7 @@ Everything I want to keep is here.
 - [Rstudio, writing articles in md](https://bookdown.org/yihui/rmarkdown/journals.html), [details](https://cran.r-project.org/web/packages/rticles/rticles.pdf), [how to write](https://ulriklyngs.com/post/2018/07/18/how-to-write-acm-articles-with-r-markdown/), [more](https://github.com/rstudio/rticles)
 - [IFTTT - automation tool](ifttt.com)
 - [face](https://face.bubble.ru/ru/face)
+- [NANDgame: build your computer online](http://nandgame.com/)
 
 #### misc
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
