@@ -127,6 +127,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Shut up and let me think! Or why you should work on the foundations of quantum mechanics as much as you please](https://arxiv.org/pdf/1308.5619.pdf)
 - [A THEORY OF TRANSFORMATION MONOIDS: COMBINATORICS AND REPRESENTATION THEORY](https://arxiv.org/pdf/1004.2982.pdf)
 - [Bukatin's essay on Penrose](https://www.cs.brandeis.edu/~bukatin/reading_penrose.html)
+- [reflections on relativity](https://www.mathpages.com/rr/rrtoc.htm)
 
 
 
