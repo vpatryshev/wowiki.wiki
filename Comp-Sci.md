@@ -28,6 +28,7 @@
 - [Slack Remote Terminal](https://github.com/agasy18/slack-remote-terminal)
 - [J.Carlson, Embedded Linux](https://jaycarlson.net/embedded-linux/)
 - [setting up deep learning machine](https://github.com/floydhub/dl-setup)
+- [GitTorrent](https://blog.printf.net/articles/2015/05/29/announcing-gittorrent-a-decentralized-github/)
 
 ## General
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
