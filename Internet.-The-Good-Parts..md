@@ -36,7 +36,7 @@ Everything I want to keep is here.
 - [IFTTT - automation tool](ifttt.com)
 - [face](https://face.bubble.ru/ru/face)
 - [NANDgame: build your computer online](http://nandgame.com/)
-- weather in terminal: `curl wttr.in`
+- weather in terminal: `curl wttr.in`, [details](https://pc-freak.net/blog/check-weather-forecast-console-terminal-gnu-linux-freebsd-howto/)
 
 #### misc
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
