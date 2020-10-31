@@ -37,6 +37,7 @@ Everything I want to keep is here.
 - [face](https://face.bubble.ru/ru/face)
 - [NANDgame: build your computer online](http://nandgame.com/)
 - weather in terminal: `curl wttr.in`, [details](https://pc-freak.net/blog/check-weather-forecast-console-terminal-gnu-linux-freebsd-howto/)
+- [unpaper - postprocessing for scanned documents](https://www.flameeyes.com/projects/unpaper)
 
 #### misc
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
