@@ -27,6 +27,7 @@
 - [Papers We Love, videos](https://www.youtube.com/c/PapersWeLove/videos)
 - [Slack Remote Terminal](https://github.com/agasy18/slack-remote-terminal)
 - [J.Carlson, Embedded Linux](https://jaycarlson.net/embedded-linux/)
+- [setting up deep learning machine](https://github.com/floydhub/dl-setup)
 
 ## General
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
