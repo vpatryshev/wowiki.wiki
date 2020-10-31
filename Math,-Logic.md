@@ -104,6 +104,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [большой список бесплатных книг](https://www.mccme.ru/free-books/)
 - [School level geometry problems](https://www.euclidea.xyz/)
 - [Paul Taylor, Practical Foundations of Mathematics](http://www.cs.man.ac.uk/~pt/Practical_Foundations/html/index.html)
+- [Linear Algebra Done Wrong](https://www.math.brown.edu/~treil/papers/LADW/LADW_2017-09-04.pdf)
 
 ## Misc
 ### Baez
