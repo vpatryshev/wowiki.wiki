@@ -11,7 +11,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Anel, "Ambiguity in Math" (video)](https://www.youtube.com/watch?v=MTG2CGJMvaU)
 - [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
 - [John Alan Robinson, Computational Logic: Memories of the Past and Challenges for the Future](http://www.computational-logic.org/iccl/downloads/Robinson-CL2000.pdf#!)
-- [Mike ShulmanScones, Logical Relations, and Parametricity](https://golem.ph.utexas.edu/category/2013/04/scones_logical_relations_and_p.html)
+- [Mike Shulman, Scones, Logical Relations, and Parametricity](https://golem.ph.utexas.edu/category/2013/04/scones_logical_relations_and_p.html)
 - [principle of equivalence (nlab)](https://ncatlab.org/nlab/show/principle+of+equivalence)
 - [P.N. Benton G.M. Biermany V.C.V. de Paiva, Computational Types from a Logical Perspective I](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.36.5778&rep=rep1&type=pdf)
 - [Michael Stay, L.G. Meredith, Logic as a distributive law](https://arxiv.org/pdf/1610.02247.pdf)
@@ -19,6 +19,8 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Rice's theorem](https://en.wikipedia.org/wiki/Rice%27s_theorem) all non-trivial, semantic properties of programs are undecidable.
 - [Dana S. Scott, A Timeline for Logic, λ-Calculus, and Programming Language Theory](http://fm.csl.sri.com/SSFT15/Timeline.pages.pdf)
 - [Tobias Ganzow and Lukasz Kaiser, New Algorithm for Weak Monadic Second-Order Logic on Inductive Structures](https://logic.rwth-aachen.de/~kaiser/weak_mso_composition.pdf)
+- [MICHAEL A. SHULMAN, SET THEORY FOR CATEGORY THEORY](https://arxiv.org/pdf/0810.1279.pdf)
+
 
 
 ## Toposes
