@@ -19,7 +19,6 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Rice's theorem](https://en.wikipedia.org/wiki/Rice%27s_theorem) all non-trivial, semantic properties of programs are undecidable.
 - [Dana S. Scott, A Timeline for Logic, λ-Calculus, and Programming Language Theory](http://fm.csl.sri.com/SSFT15/Timeline.pages.pdf)
 - [Tobias Ganzow and Lukasz Kaiser, New Algorithm for Weak Monadic Second-Order Logic on Inductive Structures](https://logic.rwth-aachen.de/~kaiser/weak_mso_composition.pdf)
-- [MICHAEL A. SHULMAN, SET THEORY FOR CATEGORY THEORY](https://arxiv.org/pdf/0810.1279.pdf)
 
 
 
@@ -56,6 +55,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Variation on Cubical sets](http://www.cse.chalmers.se/~coquand/comp.pdf)
 - [Kripke–Platek set theory](https://en.wikipedia.org/wiki/Kripke%E2%80%93Platek_set_theory)
 - [Algebraic Set Theory](http://www.phil.cmu.edu/projects/ast/)
+- [MICHAEL A. SHULMAN, SET THEORY FOR CATEGORY THEORY](https://arxiv.org/pdf/0810.1279.pdf)
 
 ## Categories
 - [François Métayer, Fixed points of functors](https://www.irif.fr/~metayer/PDF/fix.pdf)
@@ -85,6 +85,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [A Type-Theoretical Definition of Weak ω-Categories](http://www.lix.polytechnique.fr/Labo/Samuel.Mimram/docs/mimram_catt.pdf)
 - [M.Stay, Category Theory in JavaScript](https://jscategory.wordpress.com/)
 - [Chasing diagrams in cryptography](https://arxiv.org/pdf/1401.6488.pdf)
+- [Steven Lack, On the monadicity of finitary monads](https://www.sciencedirect.com/science/article/pii/S0022404999000195?via%3Dihub) - that's about when a free monad may exist for a functor
 
 ## HoTT
 - [HoTT, A Formalized Interpreter](https://homotopytypetheory.org/2014/08/19/a-formalized-interpreter/)
