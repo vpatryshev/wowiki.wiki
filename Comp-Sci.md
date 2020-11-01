@@ -134,6 +134,7 @@
 - [bash cheat sheet](https://devhints.io/bash?fbclid=IwAR23oo5AnGFk11DU3cO5H-xETsTPG8HPlO035HMxCMuW05eX1YZe76aOweM)
 - [Command Line Fu](https://www.commandlinefu.com/commands/browse)
 - [mcd, $_](https://vanja-y.dreamwidth.org/4779.html)
+- [fp in sh](https://quasimal.com/posts/2012-05-21-funsh.html)
 
 ### Salesforce Apex
 - [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
@@ -167,6 +168,11 @@
 
 ## Graphics
 - [SVG](https://www.w3.org/TR/SVG/)
+- [https://animate.style/](https://animate.style/)
+- [https://css-tricks.com/css-animation-tricks/](https://css-tricks.com/css-animation-tricks/)
+- [https://css-tricks.com/animate-svg-path-changes-in-css/](https://css-tricks.com/animate-svg-path-changes-in-css/ )
+- [CSS/SVG animation examples](https://freefrontend.com/css-animation-examples/)
+ 
 ### XYPIC
 - [reference](http://texdoc.net/texmf-dist/doc/generic/xypic/xyrefer.pdf)
 ### Tikz
