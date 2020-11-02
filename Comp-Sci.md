@@ -15,6 +15,7 @@
 - [Regex debugger](https://www.debuggex.com/)
 - [regex 101](regex101.com)
 - [rosie pattern language](https://gitlab.com/rosie-pattern-language/rosie)
+- [Parboiled PEG parser](https://github.com/sirthias/parboiled2)
 - [orleanz, Livejournal IPS](https://github.com/orleanz/livejournal-ips)
 - [decompilers online](http://www.javadecompilers.com/)
 - [TFS - file system](https://github.com/redox-os/tfs/blob/master/README.rst)
