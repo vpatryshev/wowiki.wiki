@@ -143,6 +143,7 @@ includes lambda and haskell
 - [list of the greatest books](https://thegreatestbooks.org/)
 - [Бенилов. Человек, который хотел понять всё](https://mybook.ru/author/evgenij-benilov/chelovek-kotoryj-hotel-ponyat-vse/)
 - [Александров](http://www.math.nsc.ru/LBRT/g2/english/ssk/vol3.pdf)
+- [Meletis, The Nature of Writing](http://www.fluxus-editions.fr/gla3.php), [pdf](http://www.fluxus-editions.fr/meletis-the-nature-of-writing-2020.pdf)
 
 ### Movies
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
