@@ -182,3 +182,6 @@
 ### Tikz
 - [diagrams](https://texample.net/tikz/examples/tag/diagrams/)
 - [graphs](https://texample.net/tikz/examples/graph/)
+
+### Hardware
+- [FPP ref sheet from Intel](https://software.intel.com/sites/default/files/managed/ae/01/floating-point-reference-sheet.pdf)
