@@ -87,6 +87,7 @@
 - [js testbed](http://myjavatools.com/js.html)
 - [RaphaelJS](http://shop.oreilly.com/product/0636920029601.do)
 - [reveal.js is an open source HTML presentation framework](https://github.com/hakimel/reveal.js/)
+- [javascript operations compendium](http://zero.milosz.ca/)
 
 ### Python
 - [collection of scripts](https://github.com/anhinga/2019-python-drafts)
