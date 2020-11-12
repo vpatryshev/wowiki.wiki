@@ -100,6 +100,7 @@
 - [The Rust Programming Language](https://doc.rust-lang.org/book/)
 - [The little book of rust macros](https://danielkeep.github.io/tlborm/book/index.html)
 - [Macros, Internal Rules](https://danielkeep.github.io/tlborm/book/pat-internal-rules.html)
+- [The Future Trait](https://rust-lang.github.io/async-book/02_execution/02_future.html)
 - [Zero Cost Futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
   - Futures and Streams, with zero allocation, because they are compiled, via macros, into an FSM
   - code sample:
