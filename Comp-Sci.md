@@ -92,6 +92,7 @@
 
 ### Python
 - [collection of scripts](https://github.com/anhinga/2019-python-drafts)
+- [scalapy](github.com/shadaj/scalapy)
 
 ### R
 - [Intro to R](https://cran.r-project.org/doc/manuals/R-intro.pdf), [R dev tools](https://github.com/mattdowle/devtools)
@@ -120,6 +121,7 @@
 - [frunk: Functional Programming Toolbelt](https://github.com/lloydmeta/frunk)
 - [xi-editor, in Rust](https://github.com/xi-editor/xi-editor)
 - [Reducing tail latencies with automatic cooperative task yielding](https://tokio.rs/blog/2020-04-preemption)
+- [idiomatic omnads in Rust](https://varkor.github.io/blog/2019/03/28/idiomatic-monads-in-rust.html)
 
 ### shell
 - ncdu
