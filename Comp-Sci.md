@@ -119,6 +119,7 @@
 - [Closures](https://doc.rust-lang.org/stable/book/ch13-01-closures.html)
 - [frunk: Functional Programming Toolbelt](https://github.com/lloydmeta/frunk)
 - [xi-editor, in Rust](https://github.com/xi-editor/xi-editor)
+- [Reducing tail latencies with automatic cooperative task yielding](https://tokio.rs/blog/2020-04-preemption)
 
 ### shell
 - ncdu
