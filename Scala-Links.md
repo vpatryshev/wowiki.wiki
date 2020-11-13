@@ -2,7 +2,11 @@
 - [single command scala setup](https://alexarchambault.github.io/posts/2020-09-21-cs-setup.html)
 - [Mateusz Kubuszok, Things you need to know about JVM (that matter in Scala)](https://leanpub.com/jvm-scala-book)
 - [Parboiled PEG parser](https://github.com/sirthias/parboiled2)
+
+## optics
 - [Monocle 3 slides](https://blog.fp-tower.com/monocle-3-a-peek-into-the-future/#1)
+- [Error Reporting in optics](https://blog.fp-tower.com/2020-01-27-introducing-error-reporting-in-optics/)
+- [Morris, Intuition for Optics](https://about.chatroulette.com/posts/optics/)
 
 ## Scala 3
 - [Annoying things in Scala 2 that’ll be (mostly) gone in Scala 3](https://blog.softwaremill.com/annoying-things-in-scala-2-thatll-be-mostly-gone-in-scala-3-e1479a6d855c)
