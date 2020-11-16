@@ -40,6 +40,9 @@
 - [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
 - [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
 
+## FP
+- [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
+
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
 - [Beating the CAP Theorem Checklist](https://ferd.ca/beating-the-cap-theorem-checklist.html)
@@ -132,7 +135,6 @@
 - nc
 - apropos
 - [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
-- [FP in Sh](https://quasimal.com/posts/2012-05-21-funsh.html)
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
 - [habr, приемчики](https://habr.com/ru/post/221273/)
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
