@@ -62,7 +62,6 @@ Everything I want to keep is here.
 - [свидетель](http://www.svidetel.su/)
 - [abrasion holograms](http://amasci.com/amateur/holohint.html#0)
 - [LvB, op 27-2, notes](https://www.mutopiaproject.org/ftp/BeethovenLv/O27/moonlight/moonlight-a4.pdf); [youtube notes](https://www.youtube.com/watch?v=kgFfLLdJIK0)
-- *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
 - [Tree pruning tutorial, 4.5 parts, youtube](https://www.youtube.com/watch?v=AtKmsyb70UY)
 - [IPCC reports](https://www.ipcc.ch/about/history/#:~:text=In%201990%2C%20the%20First%20IPCC,consequences%20and%20requiring%20international%20cooperation.&text=The%20first%20of%20these%20Special,governments%20under%20the%20Paris%20Agreement.)
 - [crazy amount of quiz links](https://quiz.directory/)
@@ -146,6 +145,9 @@ includes lambda and haskell
 - [Бенилов. Человек, который хотел понять всё](https://mybook.ru/author/evgenij-benilov/chelovek-kotoryj-hotel-ponyat-vse/)
 - [Александров](http://www.math.nsc.ru/LBRT/g2/english/ssk/vol3.pdf)
 - [Meletis, The Nature of Writing](http://www.fluxus-editions.fr/gla3.php), [pdf](http://www.fluxus-editions.fr/meletis-the-nature-of-writing-2020.pdf)
+- [Журналко - поиск по советским журналам](http://zhurnalko.net/)
+- *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
+
 
 ### Movies
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
