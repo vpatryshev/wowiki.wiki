@@ -22,6 +22,7 @@
 - [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 
 ## Fury
+- [github](https://github.com/propensive/fury)
 - [Jon talk at ScalaBay](https://www.youtube.com/embed/o_8uw6BCliU)
 
 ## types
@@ -42,6 +43,9 @@
 
 ## cats
 - [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
+
+## libraries
+- [scala async](https://ernestine-16.dreamwidth.org/678688.html)
 
 ## language
 - [Scala style guide](https://docs.scala-lang.org/style/)
