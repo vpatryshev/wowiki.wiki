@@ -192,3 +192,7 @@
 
 ### Hardware
 - [FPP ref sheet from Intel](https://software.intel.com/sites/default/files/managed/ae/01/floating-point-reference-sheet.pdf)
+
+## My Presentations
+- [LA functional](http://tinyurl.com/lafunctional)
+- [Finger trees in JS](https://observablehq.com/@vpatryshev/finger-trees-in-js)
