@@ -40,6 +40,11 @@
 - [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
 - [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
 
+## Lambda calculus
+- [online lambda reducer](http://www.itu.dk/people/sestoft/lamreduce/lamframes.html)
+- [Lambda calculus reduction workbench](http://www.itu.dk/people/sestoft/lamreduce/)
+- [Visualizing Lambda Calculus Reduction (paper)](http://www.itu.dk/people/sestoft/lamreduce/lamreduce1.pdf)
+
 ## FP
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
 
