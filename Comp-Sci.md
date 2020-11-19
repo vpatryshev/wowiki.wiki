@@ -44,6 +44,7 @@
 - [online lambda reducer](http://www.itu.dk/people/sestoft/lamreduce/lamframes.html)
 - [Lambda calculus reduction workbench](http://www.itu.dk/people/sestoft/lamreduce/)
 - [Visualizing Lambda Calculus Reduction (paper)](http://www.itu.dk/people/sestoft/lamreduce/lamreduce1.pdf)
+- [lambda to combinators translator](http://ioccc.org/1998/fanf.hint)
 
 ## FP
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
