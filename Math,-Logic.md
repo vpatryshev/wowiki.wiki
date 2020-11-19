@@ -133,6 +133,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [A THEORY OF TRANSFORMATION MONOIDS: COMBINATORICS AND REPRESENTATION THEORY](https://arxiv.org/pdf/1004.2982.pdf)
 - [Bukatin's essay on Penrose](https://www.cs.brandeis.edu/~bukatin/reading_penrose.html)
 - [reflections on relativity](https://www.mathpages.com/rr/rrtoc.htm)
+- [Multiscale Structural Compexity](https://www.pnas.org/content/early/2020/11/17/2004976117), [code](https://github.com/IakovlevIA/structural-complexity/tree/v2.0)
 
 
 
