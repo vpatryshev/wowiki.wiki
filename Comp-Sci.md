@@ -33,7 +33,6 @@
 - [setting up deep learning machine](https://github.com/floydhub/dl-setup)
 - [GitTorrent](https://blog.printf.net/articles/2015/05/29/announcing-gittorrent-a-decentralized-github/)
 - [Practical Functional Programming](https://hackernoon.com/practical-functional-programming-6d7932abc58b)
-- [jslinux](https://bellard.org/jslinux/)
 
 ## General
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
@@ -99,6 +98,8 @@
 - [RaphaelJS](http://shop.oreilly.com/product/0636920029601.do)
 - [reveal.js is an open source HTML presentation framework](https://github.com/hakimel/reveal.js/)
 - [javascript operations compendium](http://zero.milosz.ca/)
+- [jslinux](https://bellard.org/jslinux/)
+- [jsdos](https://js-dos.com/games/)
 
 ### Python
 - [collection of scripts](https://github.com/anhinga/2019-python-drafts)
