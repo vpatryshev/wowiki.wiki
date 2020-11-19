@@ -18,6 +18,9 @@
 - [Ping pong in Akka](http://alvinalexander.com/scala/scala-akka-actors-ping-pong-simple-example/)
 - [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
 
+## Scalaz
+- [Functional Programming for Mortals with Scalaz](https://leanpub.com/fpmortals)
+
 ## zio
 - [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 
