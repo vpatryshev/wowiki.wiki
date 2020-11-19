@@ -33,6 +33,7 @@
 - [setting up deep learning machine](https://github.com/floydhub/dl-setup)
 - [GitTorrent](https://blog.printf.net/articles/2015/05/29/announcing-gittorrent-a-decentralized-github/)
 - [Practical Functional Programming](https://hackernoon.com/practical-functional-programming-6d7932abc58b)
+- [jslinux](https://bellard.org/jslinux/)
 
 ## General
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
