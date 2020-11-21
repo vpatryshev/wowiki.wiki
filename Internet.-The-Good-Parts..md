@@ -147,6 +147,7 @@ includes lambda and haskell
 - [Meletis, The Nature of Writing](http://www.fluxus-editions.fr/gla3.php), [pdf](http://www.fluxus-editions.fr/meletis-the-nature-of-writing-2020.pdf)
 - [Журналко - поиск по советским журналам](http://zhurnalko.net/)
 - *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
+- [блог французского азюлянта](https://zema52.livejournal.com/2014/12/03/)
 
 
 ### Movies
