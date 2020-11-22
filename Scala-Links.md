@@ -76,3 +76,4 @@
 - [Modular Domain-Specific Language Components in Scala](http://www.informatik.uni-marburg.de/~kos/papers/gpce62-hofer.pdf)
 - [zraffer, LinVect](https://gist.github.com/zraffer/c9819f3777586131f9c281565848e36b)
 - [Chymyst: declarative concurrency in Scala](https://winitzki.gitbooks.io/concurrency-in-reactions-declarative-multicore-in/content/)
+- [Bjarnason, Stackless Scala with Free Monads](http://days2012.scala-lang.org/sites/days2012/files/bjarnason_trampolines.pdf)
