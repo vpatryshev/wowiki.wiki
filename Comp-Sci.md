@@ -41,6 +41,7 @@
 - [sharpc. Теорминимум для программиста](https://sharpc.livejournal.com/67583.html)
 - [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
 - [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
+- [Null Island](https://en.wikipedia.org/wiki/Null_Island)
 
 ## Lambda calculus
 - [online lambda reducer](http://www.itu.dk/people/sestoft/lamreduce/lamframes.html)
