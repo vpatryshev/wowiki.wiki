@@ -134,6 +134,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Bukatin's essay on Penrose](https://www.cs.brandeis.edu/~bukatin/reading_penrose.html)
 - [reflections on relativity](https://www.mathpages.com/rr/rrtoc.htm)
 - [Multiscale Structural Compexity](https://www.pnas.org/content/early/2020/11/17/2004976117), [code](https://github.com/IakovlevIA/structural-complexity/tree/v2.0)
+- [Reversible dynamics with closed time-like curves and freedom of choice](https://iopscience.iop.org/article/10.1088/1361-6382/aba4bc/pdf)
 
 
 
