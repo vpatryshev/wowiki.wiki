@@ -55,6 +55,7 @@ Everything I want to keep is here.
 - [Watson – Glaser Critical Thinking Appraisal](http://www.pearsonvue.com/phnro/wg_practice.pdf)
 - [audio joiner](https://audio-joiner.com/)
 - [Susskind, Black Hole War, youtube](https://www.youtube.com/watch?v=KR3Msi1YeXQ)
+- [Inside Check Numbers](https://supersat-tech.livejournal.com/3727.html)
 - [The Offense List](http://whatis.nfshost.com/)
 - [teamblind](https://www.teamblind.com/)
 - [airtable](https://airtable.com/shrpj2r4Kjc4YoMu4/tbl8m95GiuWehnIiT)
