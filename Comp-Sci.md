@@ -182,13 +182,16 @@
 - [t-Distributed Stochastic Neighbor Embedding (t-SNE) is a technique for dimensionality reduction](https://lvdmaaten.github.io/tsne/)
 - [Distill](https://distill.pub/about/)
 
-##  Latex
+## Text
+###  Latex
 - [Latex ref card](http://www.math.brown.edu/~jhs/ReferenceCards/LaTeXRefCard.v2.0.pdf)
 - [Math](http://en.wikibooks.org/wiki/LaTeX/Mathematics)
 - [User’s Guide for the amsmath Package](http://www.tug.org/teTeX/tetex-texmfdist/doc/latex/amsmath/amsldoc.pdf)
 - [Pandoc github repo](https://github.com/jgm/pandoc/wiki/User-contributed-templates)
 - [math fonts, bbold](http://www.math.union.edu/~dpvc/jsmath/download/extra-fonts/bbold10/bbold10.html)
 - [Wandmalfarbe/pandoc-latex-template](https://github.com/Wandmalfarbe/pandoc-latex-template/blob/master/examples/custom-titlepage/custom-titlepage.md)
+###
+- [Jekyll's md](https://www.markdownguide.org/tools/jekyll/)
 
 ## Graphics
 - [SVG](https://www.w3.org/TR/SVG/)
