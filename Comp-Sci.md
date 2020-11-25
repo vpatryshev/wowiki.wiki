@@ -104,6 +104,7 @@
 - [javascript operations compendium](http://zero.milosz.ca/)
 - [jslinux](https://bellard.org/jslinux/)
 - [jsdos](https://js-dos.com/games/)
+- [Borland html/js test site](https://demo.borland.com/testsite/)
 
 ### Python
 - [collection of scripts](https://github.com/anhinga/2019-python-drafts)
