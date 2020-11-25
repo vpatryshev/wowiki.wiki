@@ -29,6 +29,8 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [nLab, Subobject Classifier](https://ncatlab.org/nlab/show/subobject+classifier)
 - [A.Joyal, Crash Course in Topos Theory, 1-4, youtube](https://www.youtube.com/watch?v=Ro8KoFFdtS4)
 - [Olivia Caramello, Topos-theoretic background](http://www.oliviacaramello.com/Unification/ToposTheoreticPreliminariesOliviaCaramello.pdf)
+- [locales](https://ncatlab.org/nlab/show/locale)
+- [Adamek, Locally Presentable and Accessible Categories](https://ncatlab.org/nlab/show/Locally+Presentable+and+Accessible+Categories)
 
 ## Model theory
 - [Britannica article](https://www.britannica.com/topic/metalogic/Elementary-logic)
