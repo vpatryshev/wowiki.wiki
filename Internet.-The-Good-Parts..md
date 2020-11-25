@@ -102,6 +102,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Изучаем корейский](https://bytebuster463.livejournal.com/1132979.html?style=mine#cutid1)
 - [English Articles Test](http://englishpage.com/articles/articles-final-test.htm)
 - [multikulti.ru][https://www.multikulti.ru/]
+- [letter case](https://en.wikipedia.org/wiki/Letter_case)
 
 ### [[Comp Sci]]
 Computing: algorithms, data structures, languages, tools, git
