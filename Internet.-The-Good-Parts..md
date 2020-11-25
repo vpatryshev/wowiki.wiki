@@ -55,7 +55,6 @@ Everything I want to keep is here.
 - [Watson – Glaser Critical Thinking Appraisal](http://www.pearsonvue.com/phnro/wg_practice.pdf)
 - [audio joiner](https://audio-joiner.com/)
 - [Susskind, Black Hole War, youtube](https://www.youtube.com/watch?v=KR3Msi1YeXQ)
-- [Inside Check Numbers](https://supersat-tech.livejournal.com/3727.html)
 - [The Offense List](http://whatis.nfshost.com/)
 - [teamblind](https://www.teamblind.com/)
 - [airtable](https://airtable.com/shrpj2r4Kjc4YoMu4/tbl8m95GiuWehnIiT)
@@ -68,6 +67,8 @@ Everything I want to keep is here.
 - [crazy amount of quiz links](https://quiz.directory/)
 - [youtube-dl](https://github.com/ytdl-org/youtube-dl); `sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl
 sudo chmod a+rx /usr/local/bin/youtube-dl`
+- [Inside Credit Card Numbers](https://supersat-tech.livejournal.com/3549.html)
+- [Inside Check Numbers](https://supersat-tech.livejournal.com/3727.html)
 
 ### Maps and stats
 - [Show My Street](http://showmystreet.com/)
