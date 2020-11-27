@@ -35,6 +35,7 @@
 - [Practical Functional Programming](https://hackernoon.com/practical-functional-programming-6d7932abc58b)
 - [A.Rosien, What Is An Effect](https://www.inner-product.com/posts/what-is-an-effect/)
 - [mrparker, kinds of office activities](https://mcparker.livejournal.com/434739.html)
+- [Narcissistic Design - Stuart Halloway](https://vimeo.com/77199361)
 
 ## General
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
