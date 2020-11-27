@@ -137,6 +137,11 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [reflections on relativity](https://www.mathpages.com/rr/rrtoc.htm)
 - [Multiscale Structural Compexity](https://www.pnas.org/content/early/2020/11/17/2004976117), [code](https://github.com/IakovlevIA/structural-complexity/tree/v2.0)
 - [Reversible dynamics with closed time-like curves and freedom of choice](https://iopscience.iop.org/article/10.1088/1361-6382/aba4bc/pdf)
+- [Infinite Monkey Theorem](https://en.wikipedia.org/wiki/Infinite_monkey_theorem)
+- [Chaitin's Constant](https://en.wikipedia.org/wiki/Chaitin%27s_constant)
+- [Normal Number](https://en.wikipedia.org/wiki/Normal_number)
+- [Cantor Space](https://en.wikipedia.org/wiki/Cantor_space)
+- [Algorithmically Random Sequence](https://en.wikipedia.org/wiki/Algorithmically_random_sequence)
 
 
 
