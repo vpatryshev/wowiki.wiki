@@ -179,6 +179,7 @@ includes lambda and haskell
 - #### dreamwidth
   - [your files in dw](https://www.dreamwidth.org/file)
   - [dw access filters](https://www.dreamwidth.org/manage/circle/editfilters)
+- [Fidonet History](http://www.olografix.org/gubi/estate/archivio/fido/fido.htm)
 
 ### Fonts and Characters
 - [Text2ASCIIart](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
