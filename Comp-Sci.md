@@ -182,6 +182,7 @@
 - [Big Picture Machine Learning: Classifying Text with Neural Networks and TensorFlow](https://medium.freecodecamp.com/big-picture-machine-learning-classifying-text-with-neural-networks-and-tensorflow-d94036ac2274)
 - [t-Distributed Stochastic Neighbor Embedding (t-SNE) is a technique for dimensionality reduction](https://lvdmaaten.github.io/tsne/)
 - [Distill](https://distill.pub/about/)
+- [Optimal Brain Damage](https://proceedings.neurips.cc/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf)
 
 ## Text
 ###  Latex
