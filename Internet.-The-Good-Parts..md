@@ -105,6 +105,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [English Articles Test](http://englishpage.com/articles/articles-final-test.htm)
 - [multikulti.ru][https://www.multikulti.ru/]
 - [letter case](https://en.wikipedia.org/wiki/Letter_case)
+- [French level test](https://french.kwiziq.com/my-languages/french?fnStp=dshView)
 
 ### [[Comp Sci]]
 Computing: algorithms, data structures, languages, tools, git
