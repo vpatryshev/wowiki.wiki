@@ -43,6 +43,7 @@
 - [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
 - [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
 - [Null Island](https://en.wikipedia.org/wiki/Null_Island)
+- [Paul Graham, How to Think for Yourself](http://paulgraham.com/think.html)
 
 ## Lambda calculus
 - [online lambda reducer](http://www.itu.dk/people/sestoft/lamreduce/lamframes.html)
