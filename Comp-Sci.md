@@ -53,6 +53,10 @@
 
 ## FP
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
+- [Kiselyov etc, Extended Effects](https://legacy.cs.indiana.edu/~sabry/papers/exteff.pdf)
+- [Bauer, Pretnar, Programming with Algebraic Effects and Handlers](http://math.andrej.com/wp-content/uploads/2012/03/eff.pdf)
+- [Brady, Programming and Reasoning with Algebraic Effects and Dependent Types](https://eb.host.cs.st-andrews.ac.uk/drafts/effects.pdf)
+- [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
@@ -88,6 +92,7 @@
 - [Savich' theorem (space complexity, DS vs NDS)](https://en.wikipedia.org/wiki/Savitch%27s_theorem)
 - [How to choose colour](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
 - [Bryan Ford, Packrat Parsing: a Practical Linear-Time Algorithm with Backtracking](https://pdos.csail.mit.edu/~baford/packrat/thesis/thesis.pdf)
+- [Timsort](https://en.wikipedia.org/wiki/Timsort)
 
 
 ## Data Structures
