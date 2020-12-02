@@ -86,14 +86,16 @@
 - [Ukkonen](https://www.cs.helsinki.fi/u/ukkonen/SuffixT1withFigs.pdf)
 - [Big O cheat sheet](https://www.bigocheatsheet.com/)
 - [A Relatively Small Turing Machine Whose Behavior Is Independent of Set Theory](https://www.scottaaronson.com/busybeaver.pdf); [blog](https://www.scottaaronson.com/blog/?p=2725)
-- [How Not To Sort By Average Rating](http://www.evanmiller.org/how-not-to-sort-by-average-rating.html)
 - [donjon, random stuff generator](http://donjon.bin.sh/?fbclid=IwAR2_5iU7nt0SozNfKxMt0xoDDpo7Y6ytG_Xq2CgAcMZRSFCbPIzRnIENb0k)
 - [Advanced Algorithm course, video, Russian](https://www.advancedalgorithms.com/ru_prelim)
 - [Savich' theorem (space complexity, DS vs NDS)](https://en.wikipedia.org/wiki/Savitch%27s_theorem)
 - [How to choose colour](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
 - [Bryan Ford, Packrat Parsing: a Practical Linear-Time Algorithm with Backtracking](https://pdos.csail.mit.edu/~baford/packrat/thesis/thesis.pdf)
-- [Timsort](https://en.wikipedia.org/wiki/Timsort)
 
+### Sort
+- [SmoothSort](https://en.wikipedia.org/wiki/Smoothsort)
+- [Timsort](https://en.wikipedia.org/wiki/Timsort)
+- [How Not To Sort By Average Rating](http://www.evanmiller.org/how-not-to-sort-by-average-rating.html)
 
 ## Data Structures
 - [papers we love, data structures](https://github.com/e3krisztian/papers-we-love/blob/6b72177f3df7bfa71da5bf921318ae2df722f76f/data_structures/README.md)
