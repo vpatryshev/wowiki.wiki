@@ -36,6 +36,7 @@
 - [A.Rosien, What Is An Effect](https://www.inner-product.com/posts/what-is-an-effect/)
 - [mrparker, kinds of office activities](https://mcparker.livejournal.com/434739.html)
 - [Narcissistic Design - Stuart Halloway](https://vimeo.com/77199361)
+- [William R. Cook, On Understanding Data Abstraction, Revisited](https://www.cs.utexas.edu/~wcook/Drafts/2009/essay.pdf)
 
 ## General
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
