@@ -156,6 +156,8 @@ includes lambda and haskell
 - [Журналко - поиск по советским журналам](http://zhurnalko.net/)
 - *TODO*: review - [index of books stored on my site](http://patryshev.com/books/)
 - [блог французского азюлянта](https://zema52.livejournal.com/2014/12/03/)
+- [Голоса ушедшей России, какие-то чужие интонации, странное произношение...
+Колумбийский университет оцифровал и выложил в открытый доступ записи устных бесед с русскими эмигрантами о революции 1917 года и Гражданской войне.](https://dlc.library.columbia.edu/catalog?utf8=%E2%9C%93&search_field=all_text_teim&q=Radio%20Liberty&fbclid=IwAR1CvixlTgk7w5nPcQesriQKvog62sU6rlMSRKOJg8VPH5mV8L90oDhFIbs)
 
 
 ### Movies
