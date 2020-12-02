@@ -93,7 +93,7 @@
 - [Bryan Ford, Packrat Parsing: a Practical Linear-Time Algorithm with Backtracking](https://pdos.csail.mit.edu/~baford/packrat/thesis/thesis.pdf)
 
 ### Sort
-- [SmoothSort](https://en.wikipedia.org/wiki/Smoothsort)
+- [SmoothSort](https://en.wikipedia.org/wiki/Smoothsort), [имплементация](https://thedeemon.livejournal.com/43344.html)
 - [Timsort](https://en.wikipedia.org/wiki/Timsort)
 - [How Not To Sort By Average Rating](http://www.evanmiller.org/how-not-to-sort-by-average-rating.html)
 
