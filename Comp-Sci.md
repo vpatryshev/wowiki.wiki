@@ -95,6 +95,9 @@
 
 ## Languages
 
+### C
+- [Jens Gustedt, Modern C](https://modernc.gforge.inria.fr/)
+
 ### Javascript
 - [SICP JS](https://source-academy.github.io/sicp/)
 - [JavaScript Promises: An introduction](https://web.dev/promises/)
@@ -139,7 +142,11 @@
 - [frunk: Functional Programming Toolbelt](https://github.com/lloydmeta/frunk)
 - [xi-editor, in Rust](https://github.com/xi-editor/xi-editor)
 - [Reducing tail latencies with automatic cooperative task yielding](https://tokio.rs/blog/2020-04-preemption)
-- [idiomatic omnads in Rust](https://varkor.github.io/blog/2019/03/28/idiomatic-monads-in-rust.html)
+- [idiomatic monads in Rust](https://varkor.github.io/blog/2019/03/28/idiomatic-monads-in-rust.html)
+
+### Salesforce Apex
+- [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
+- [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
 
 ### shell
 - ncdu
@@ -161,10 +168,6 @@
 - [Command Line Fu](https://www.commandlinefu.com/commands/browse)
 - [mcd, $_](https://vanja-y.dreamwidth.org/4779.html)
 - [fp in sh](https://quasimal.com/posts/2012-05-21-funsh.html)
-
-### Salesforce Apex
-- [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
-- [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
 
 ## VSCode
 - [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
