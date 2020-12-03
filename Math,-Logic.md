@@ -82,13 +82,14 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
 - [Milewski, Free Monoidsl Functors, Categorically!](https://bartoszmilewski.com/2018/05/16/free-monoidal-functors-categorically/)
 - [Reprints in Theory and Applications of Categories (list of works)](http://tac.mta.ca/tac/reprints/index.html)
-- [Francis BorceuxGilberte Van den Bossche, Categories of algebraic sheaves](https://link.springer.com/chapter/10.1007/BFb0073031#page-1)
+- [Francis Borceux, Gilberte Van den Bossche, Categories of algebraic sheaves](https://link.springer.com/chapter/10.1007/BFb0073031#page-1)
 - [CMCS 2016, Fixed Points of Functors](http://www.coalg.org/cmcs16/adamek.pdf)
 - [Joachim Kock, Notes on Polynomial Functors](http://mat.uab.cat/~kock/cat/polynomial.pdf)
 - [A Type-Theoretical Definition of Weak ω-Categories](http://www.lix.polytechnique.fr/Labo/Samuel.Mimram/docs/mimram_catt.pdf)
 - [M.Stay, Category Theory in JavaScript](https://jscategory.wordpress.com/)
 - [Chasing diagrams in cryptography](https://arxiv.org/pdf/1401.6488.pdf)
 - [Steven Lack, On the monadicity of finitary monads](https://www.sciencedirect.com/science/article/pii/S0022404999000195?via%3Dihub) - that's about when a free monad may exist for a functor
+- [Finster, Reutter, A Type Theory for Strictly Unital ∞-Categories](https://www.youtube.com/watch?v=TSCggv_YE7M&feature=share)
 
 ## HoTT
 - [HoTT, A Formalized Interpreter](https://homotopytypetheory.org/2014/08/19/a-formalized-interpreter/)
