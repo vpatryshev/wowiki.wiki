@@ -90,6 +90,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Chasing diagrams in cryptography](https://arxiv.org/pdf/1401.6488.pdf)
 - [Steven Lack, On the monadicity of finitary monads](https://www.sciencedirect.com/science/article/pii/S0022404999000195?via%3Dihub) - that's about when a free monad may exist for a functor
 - [Finster, Reutter, A Type Theory for Strictly Unital ∞-Categories](https://www.youtube.com/watch?v=TSCggv_YE7M&feature=share)
+- [Introduction to Turing Categories](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.2387&rep=rep1&type=pdf)
 
 ## HoTT
 - [HoTT, A Formalized Interpreter](https://homotopytypetheory.org/2014/08/19/a-formalized-interpreter/)
