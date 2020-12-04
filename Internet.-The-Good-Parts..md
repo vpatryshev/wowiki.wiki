@@ -74,6 +74,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Inside Check Numbers](https://supersat-tech.livejournal.com/3727.html)
 - [http://le-meow.com/tag/catsandboobs](http://le-meow.com/tag/catsandboobs)
 - [who makes the most money in America](https://tobyscott.substack.com/p/who-makes-the-most-money)
+- [BS Historian](https://bshistorian.wordpress.com/)
 
 ### Maps and stats
 - [Show My Street](http://showmystreet.com/)
