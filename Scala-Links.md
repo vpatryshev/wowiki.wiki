@@ -77,3 +77,4 @@
 - [zraffer, LinVect](https://gist.github.com/zraffer/c9819f3777586131f9c281565848e36b)
 - [Chymyst: declarative concurrency in Scala](https://winitzki.gitbooks.io/concurrency-in-reactions-declarative-multicore-in/content/)
 - [Bjarnason, Stackless Scala with Free Monads](http://days2012.scala-lang.org/sites/days2012/files/bjarnason_trampolines.pdf)
+- [MIX in Scala](https://content.sciendo.com/view/journals/acss/22/1/article-p47.xml)
