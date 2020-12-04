@@ -105,6 +105,8 @@
 
 ### C
 - [Jens Gustedt, Modern C](https://modernc.gforge.inria.fr/)
+- [cpp.sh](cpp.sh)
+- [compiler exlorer (Godbolt)](https://godbolt.org/)
 
 ### Javascript
 - [SICP JS](https://source-academy.github.io/sicp/)
