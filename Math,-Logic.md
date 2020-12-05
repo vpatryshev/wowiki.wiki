@@ -93,6 +93,9 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Finster, Reutter, A Type Theory for Strictly Unital ∞-Categories](https://www.youtube.com/watch?v=TSCggv_YE7M&feature=share)
 - [Introduction to Turing Categories](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.2387&rep=rep1&type=pdf)
 
+## Type Theory
+- [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
+
 ## HoTT
 - [HoTT, A Formalized Interpreter](https://homotopytypetheory.org/2014/08/19/a-formalized-interpreter/)
 - [Course of HOTT](http://www.cs.cmu.edu/~rwh/courses/hott/)
