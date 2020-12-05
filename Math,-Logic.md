@@ -59,6 +59,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Kripke–Platek set theory](https://en.wikipedia.org/wiki/Kripke%E2%80%93Platek_set_theory)
 - [Algebraic Set Theory](http://www.phil.cmu.edu/projects/ast/)
 - [MICHAEL A. SHULMAN, SET THEORY FOR CATEGORY THEORY](https://arxiv.org/pdf/0810.1279.pdf)
+- [Set Theory for Computer Science](https://www.cl.cam.ac.uk/~gw104/STfCS2010.pdf)
 
 ## Categories
 - [François Métayer, Fixed points of functors](https://www.irif.fr/~metayer/PDF/fix.pdf)
@@ -144,8 +145,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Normal Number](https://en.wikipedia.org/wiki/Normal_number)
 - [Cantor Space](https://en.wikipedia.org/wiki/Cantor_space)
 - [Algorithmically Random Sequence](https://en.wikipedia.org/wiki/Algorithmically_random_sequence)
-
-
+- [Compositional Game Theory](https://arxiv.org/abs/1603.04641)
 
 ## Formal Methods
 - [Formal Methods -- Course Notes](https://www.academia.edu/1733551/CE304_Formal_Methods_Course_Notes#2)
