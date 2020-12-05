@@ -52,11 +52,14 @@
 - [Visualizing Lambda Calculus Reduction (paper)](http://www.itu.dk/people/sestoft/lamreduce/lamreduce1.pdf)
 - [lambda to combinators translator](http://ioccc.org/1998/fanf.hint)
 
+## Types
+- [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
+- [Brady, Programming and Reasoning with Algebraic Effects and Dependent Types](https://eb.host.cs.st-andrews.ac.uk/drafts/effects.pdf)
+
 ## FP
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
 - [Kiselyov etc, Extended Effects](https://legacy.cs.indiana.edu/~sabry/papers/exteff.pdf)
 - [Bauer, Pretnar, Programming with Algebraic Effects and Handlers](http://math.andrej.com/wp-content/uploads/2012/03/eff.pdf)
-- [Brady, Programming and Reasoning with Algebraic Effects and Dependent Types](https://eb.host.cs.st-andrews.ac.uk/drafts/effects.pdf)
 - [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
 
 ## Concurrency and parallelism
@@ -102,6 +105,8 @@
 - [papers we love, data structures](https://github.com/e3krisztian/papers-we-love/blob/6b72177f3df7bfa71da5bf921318ae2df722f76f/data_structures/README.md)
 
 ## Languages
+- [THE SEMANTIC ANALYSIS OF ADVANCED PROGRAMMING LANGUAGES](https://metatheorem.org/includes/pubs/thesis.pdf)
+- [Program = Proof](http://www.lix.polytechnique.fr/Labo/Samuel.Mimram/teaching/INF551/course.pdf)
 
 ### C
 - [Jens Gustedt, Modern C](https://modernc.gforge.inria.fr/)
