@@ -119,6 +119,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Paul Taylor, Practical Foundations of Mathematics](http://www.cs.man.ac.uk/~pt/Practical_Foundations/html/index.html)
 - [Linear Algebra Done Wrong](https://www.math.brown.edu/~treil/papers/LADW/LADW_2017-09-04.pdf)
 [Brett Wick, The Corona Problem](https://www.math.wustl.edu/~wick/talks/AMSSectional_2011.pdf)
+- [VOEVODSKY’S UNACHIEVED PROJECT](https://arxiv.org/pdf/2012.01150.pdf)
 
 ## Misc
 ### Baez
