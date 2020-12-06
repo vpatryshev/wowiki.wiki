@@ -173,6 +173,7 @@ includes lambda and haskell
 - [Long tour inside ISS](https://www.youtube.com/watch?v=QvTmdIhYnes)
 - [Bergen-Oslo, 7 hours video](https://nrkbeta.no/2009/12/18/bergensbanen-eng/)
 - [collection of chemistry videos](https://www.youtube.com/user/Thoisoi/videos)
+- [my movies ratings](https://docs.google.com/spreadsheets/d/1Vg3BP2BQ9kMriBWbsrMqiPfGBfjdhye42kCZB1tgJN0/edit#gid=0)
 
 ### Social Networks and blogs
 - [Facebook latest](https://www.facebook.com/?sk=h_chr)
