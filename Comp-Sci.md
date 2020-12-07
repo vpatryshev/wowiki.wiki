@@ -62,6 +62,7 @@
 - [Bauer, Pretnar, Programming with Algebraic Effects and Handlers](http://math.andrej.com/wp-content/uploads/2012/03/eff.pdf)
 - [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
 - [Describing Data...with free applicative functors (and more)—Kris Nuttycombe](https://www.youtube.com/watch?v=oRLkb6mqvVM)
+- [Functional Design Patterns](https://www.slideshare.net/ScottWlaschin/fp-patterns-ndc-london2014)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
