@@ -45,6 +45,7 @@
 - [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
 - [Null Island](https://en.wikipedia.org/wiki/Null_Island)
 - [Paul Graham, How to Think for Yourself](http://paulgraham.com/think.html)
+- [What Happens When the Board Begins to Panic](http://www.smashcompany.com/business/what-happens-when-the-board-of-directors-begins-to-panic)
 
 ## Lambda calculus
 - [online lambda reducer](http://www.itu.dk/people/sestoft/lamreduce/lamframes.html)
