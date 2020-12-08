@@ -92,6 +92,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Steven Lack, On the monadicity of finitary monads](https://www.sciencedirect.com/science/article/pii/S0022404999000195?via%3Dihub) - that's about when a free monad may exist for a functor
 - [Finster, Reutter, A Type Theory for Strictly Unital ∞-Categories](https://www.youtube.com/watch?v=TSCggv_YE7M&feature=share)
 - [Introduction to Turing Categories](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.2387&rep=rep1&type=pdf)
+- [Ian Stark, Free-Algebra Models for the π-Calculus](http://homepages.inf.ed.ac.uk/stark/freamp-qmul-slides.pdf)
 
 ## Type Theory
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
