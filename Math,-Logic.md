@@ -93,6 +93,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Finster, Reutter, A Type Theory for Strictly Unital ∞-Categories](https://www.youtube.com/watch?v=TSCggv_YE7M&feature=share)
 - [Introduction to Turing Categories](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.2387&rep=rep1&type=pdf)
 - [Ian Stark, Free-Algebra Models for the π-Calculus](http://homepages.inf.ed.ac.uk/stark/freamp-qmul-slides.pdf)
+- [Gershom Bazerman on "Homological Computations for Term Rewriting Systems"](https://www.youtube.com/watch?v=WdawrT-6Qzk)
 
 ## Type Theory
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
