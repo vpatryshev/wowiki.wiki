@@ -51,6 +51,7 @@
 - [Lambda calculus reduction workbench](http://www.itu.dk/people/sestoft/lamreduce/)
 - [Visualizing Lambda Calculus Reduction (paper)](http://www.itu.dk/people/sestoft/lamreduce/lamreduce1.pdf)
 - [lambda to combinators translator](http://ioccc.org/1998/fanf.hint)
+- [Typed Lambda Calculus with One Binder](https://www.cambridge.org/core/journals/journal-of-functional-programming/article/abs/typed-lambdacalculi-with-one-binder/4B1A0F23966F5E95A5D6658C176AFF99)
 
 ## Types
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
