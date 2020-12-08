@@ -41,6 +41,7 @@ Everything I want to keep is here.
 - weather in terminal: `curl wttr.in`, [details](https://pc-freak.net/blog/check-weather-forecast-console-terminal-gnu-linux-freebsd-howto/)
 - [unpaper - postprocessing for scanned documents](https://www.flameeyes.com/projects/unpaper)
 - [youtube ad blocker](https://ublockorigin.com/)
+- [bongo.cat](https://bongo.cat/)
 
 #### misc
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
