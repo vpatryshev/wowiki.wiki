@@ -78,3 +78,31 @@
 - [Chymyst: declarative concurrency in Scala](https://winitzki.gitbooks.io/concurrency-in-reactions-declarative-multicore-in/content/)
 - [Bjarnason, Stackless Scala with Free Monads](http://days2012.scala-lang.org/sites/days2012/files/bjarnason_trampolines.pdf)
 - [MIX in Scala](https://content.sciendo.com/view/journals/acss/22/1/article-p47.xml)
+- [R.Shevchenko, Scala Gopher](https://www.slideshare.net/rssh1/scala-gopher2014)
+
+
+# Snippets
+```
+
+object closable {
+  type Closable = { def close }
+  class Autoclose[A <: Closable](c: A){
+    def foreach(f: A => Unit) = {
+      try { f(c) }finally { c.close }
+    }
+  }
+  implicit def autoClosable[A <: Closable](c: A) = new Autoclose(c)
+//...
+  case class Connection(name:String) {
+    def close = println("closing " + this) 
+  }
+  case class Statement(c: Connection,q :String){
+    def close = println("closing " + this)
+    def exec = println("executing " + q + " on " + c)
+  }
+  def test = for(c <- Connection("conn"); 
+		 st <- Statement(c,"select * from table")){
+		   st.exec
+		 }
+}
+```
