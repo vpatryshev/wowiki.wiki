@@ -152,6 +152,8 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Cantor Space](https://en.wikipedia.org/wiki/Cantor_space)
 - [Algorithmically Random Sequence](https://en.wikipedia.org/wiki/Algorithmically_random_sequence)
 - [Compositional Game Theory](https://arxiv.org/abs/1603.04641)
+- [Gert Smolka, Confluence](https://www.ps.uni-saarland.de/courses/sem-ws17/confluence.pdf) <i>We study confluence of abstract relations and an abstract λβ-calculus parameterized with a function for β-reduction</i>
+
 
 ## Formal Methods
 - [Formal Methods -- Course Notes](https://www.academia.edu/1733551/CE304_Formal_Methods_Course_Notes#2)
