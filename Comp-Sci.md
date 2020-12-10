@@ -68,6 +68,7 @@
 - [Functional Design Patterns](https://www.slideshare.net/ScottWlaschin/fp-patterns-ndc-london2014)
 - [Lucius Gregory Meredith, Beyond the monadic API for delimited continuations](https://drive.google.com/file/d/0B5I9qM5f_1cfeGlMRUllMnRsZGc/view)
 - [VARMO VENE, CATEGORICAL PROGRAMMING WITH INDUCTIVE AND COINDUCTIVE TYPES](https://kodu.ut.ee/~varmo/papers/thesis.pdf)
+- [Data.Functor.Foldable](https://hackage.haskell.org/package/recursion-schemes-5.2.1/docs/Data-Functor-Foldable.html)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
