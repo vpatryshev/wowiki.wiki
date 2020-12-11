@@ -77,6 +77,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [who makes the most money in America](https://tobyscott.substack.com/p/who-makes-the-most-money)
 - [BS Historian](https://bshistorian.wordpress.com/)
 - [Etrecheck - Mac health checker](https://etrecheck.com/)
+- [who makes the most money](https://tobyscott.substack.com/p/who-makes-the-most-money)
 
 ### Maps and stats
 - [Show My Street](http://showmystreet.com/)
