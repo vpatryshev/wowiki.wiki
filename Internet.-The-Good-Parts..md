@@ -198,6 +198,9 @@ includes lambda and haskell
 - #### livejournal
   - [Косилова](https://elenakosilova.livejournal.com/)
   - [Зема](https://zema52.livejournal.com/)
+  - [Moskowitza](https://moskovitza.livejournal.com/?skip=100)
+    - Мир Колхозной Тьмы
+      - [1](https://moskovitza.livejournal.com/64396.html)
 
 ### Fonts and Characters
 - [Text2ASCIIart](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
