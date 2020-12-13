@@ -79,6 +79,9 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Etrecheck - Mac health checker](https://etrecheck.com/)
 - [who makes the most money](https://tobyscott.substack.com/p/who-makes-the-most-money)
 
+### DIY
+- [DIY Coffee Mug Holder Wall Mounted Rack](https://www.youtube.com/watch?v=lnqNqWyb5sc)
+
 ### Maps and stats
 - [Show My Street](http://showmystreet.com/)
 - [Tracking Coronavirus](https://bnonews.com/index.php/2020/04/the-latest-coronavirus-cases/)
