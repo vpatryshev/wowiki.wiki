@@ -199,7 +199,7 @@ includes lambda and haskell
   - [Косилова](https://elenakosilova.livejournal.com/)
   - [Зема](https://zema52.livejournal.com/)
   - [Moskowitza](https://moskovitza.livejournal.com/?skip=100)
-    - Мир Колхозной Тьмы: [1](https://moskovitza.livejournal.com/64396.html), [2](https://moskovitza.livejournal.com/65221.html)
+    - Мир Колхозной Тьмы: [1](https://moskovitza.livejournal.com/64396.html), [2](https://moskovitza.livejournal.com/65221.html), [3](https://moskovitza.livejournal.com/65485.html), [4](https://moskovitza.livejournal.com/65794.html), [5](https://moskovitza.livejournal.com/66285.html), [6](https://moskovitza.livejournal.com/66545.html), [7](https://moskovitza.livejournal.com/66734.html), [8](https://moskovitza.livejournal.com/67031.html), [9](https://moskovitza.livejournal.com/67324.html), [10](https://moskovitza.livejournal.com/67413.html), [11](https://moskovitza.livejournal.com/67705.html)
    
 
 ### Fonts and Characters
