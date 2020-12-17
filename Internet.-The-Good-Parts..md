@@ -127,7 +127,7 @@ includes lambda and haskell
 
 ### [[Scala Links]]
 
-### Литература, искусство
+### Books, Art, Литература, искусство
 - <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
 - <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
 - [Free Books Sifter](https://www.freebooksifter.com/)
@@ -166,6 +166,7 @@ includes lambda and haskell
 - [блог французского азюлянта](https://zema52.livejournal.com/2014/12/03/)
 - [Голоса ушедшей России, какие-то чужие интонации, странное произношение...
 Колумбийский университет оцифровал и выложил в открытый доступ записи устных бесед с русскими эмигрантами о революции 1917 года и Гражданской войне.](https://dlc.library.columbia.edu/catalog?utf8=%E2%9C%93&search_field=all_text_teim&q=Radio%20Liberty&fbclid=IwAR1CvixlTgk7w5nPcQesriQKvog62sU6rlMSRKOJg8VPH5mV8L90oDhFIbs)
+- [Le Mariage de Figaro](https://www.bibliotheque-agglo-stomer.fr/userfiles/album/11527/big/media/45563_2144-PIERRE_AUGUSTIN_CARON_DE_BEAUMARCHAIS-Le_mariage_de_figaro-%5BInLibroVeritas.net%5D.pdf)
 
 
 ### Movies
