@@ -42,6 +42,7 @@ Everything I want to keep is here.
 - [unpaper - postprocessing for scanned documents](https://www.flameeyes.com/projects/unpaper)
 - [youtube ad blocker](https://ublockorigin.com/)
 - [bongo.cat](https://bongo.cat/)
+- [iUniverse, publishers](https://www.iuniverse.com/en)
 
 #### misc
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
