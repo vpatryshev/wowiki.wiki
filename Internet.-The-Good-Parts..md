@@ -193,6 +193,7 @@ includes lambda and haskell
 - [scuttlebutt (decentralized platform)](https://scuttlebutt.nz/)
 - [Asphodel-Lee](https://asphodel-lee.blogspot.com/?fbclid=IwAR1bJzuIlubcC9aAUQjqG45TdE47XDJPzymd448OQtTs_eUQB4JqgESvSsI)
 - [Jason Schwartz blog](https://www.bks2.com/)
+- [Brian Glyn Williams](https://www.brianglynwilliams.com/
 - #### dreamwidth
   - [your files in dw](https://www.dreamwidth.org/file)
   - [dw access filters](https://www.dreamwidth.org/manage/circle/editfilters)
