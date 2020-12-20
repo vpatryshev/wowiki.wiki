@@ -70,6 +70,8 @@
 - [Lucius Gregory Meredith, Beyond the monadic API for delimited continuations](https://drive.google.com/file/d/0B5I9qM5f_1cfeGlMRUllMnRsZGc/view)
 - [VARMO VENE, CATEGORICAL PROGRAMMING WITH INDUCTIVE AND COINDUCTIVE TYPES](https://kodu.ut.ee/~varmo/papers/thesis.pdf)
 - [Data.Functor.Foldable](https://hackage.haskell.org/package/recursion-schemes-5.2.1/docs/Data-Functor-Foldable.html)
+- [Bird, Patterson, Generalised Folds for Nested Datatypes](http://citeseer.ist.psu.edu/viewdoc/download;jsessionid=19E9FE6EF8EE51EDD2D7959E6D8F2676?doi=10.1.1.42.1517&rep=rep1&type=pdf)
+- [J.Reynolds, Using category theory to design implicit conversions and generic operators](http://www.cs.cmu.edu/afs/cs/user/jcr/ftp/cattheodesign.pdf)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
