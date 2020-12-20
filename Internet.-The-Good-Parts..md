@@ -168,6 +168,7 @@ includes lambda and haskell
 - [Голоса ушедшей России, какие-то чужие интонации, странное произношение...
 Колумбийский университет оцифровал и выложил в открытый доступ записи устных бесед с русскими эмигрантами о революции 1917 года и Гражданской войне.](https://dlc.library.columbia.edu/catalog?utf8=%E2%9C%93&search_field=all_text_teim&q=Radio%20Liberty&fbclid=IwAR1CvixlTgk7w5nPcQesriQKvog62sU6rlMSRKOJg8VPH5mV8L90oDhFIbs)
 - [Le Mariage de Figaro](https://www.bibliotheque-agglo-stomer.fr/userfiles/album/11527/big/media/45563_2144-PIERRE_AUGUSTIN_CARON_DE_BEAUMARCHAIS-Le_mariage_de_figaro-%5BInLibroVeritas.net%5D.pdf)
+- Александр Иличевский, Математик [1](https://magazines.gorky.media/znamia/2011/4/matematik.html), [2](https://magazines.gorky.media/znamia/2011/5/matematik-2.html)
 
 
 ### Movies
