@@ -80,6 +80,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [BS Historian](https://bshistorian.wordpress.com/)
 - [Etrecheck - Mac health checker](https://etrecheck.com/)
 - [who makes the most money](https://tobyscott.substack.com/p/who-makes-the-most-money)
+- [Маск, Дедушка и Лагранжиан](https://nplus1.ru/material/2019/12/22/simple-math)
 
 ### DIY
 - [DIY Coffee Mug Holder Wall Mounted Rack](https://www.youtube.com/watch?v=lnqNqWyb5sc)
