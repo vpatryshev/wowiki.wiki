@@ -60,6 +60,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Algebraic Set Theory](http://www.phil.cmu.edu/projects/ast/)
 - [MICHAEL A. SHULMAN, SET THEORY FOR CATEGORY THEORY](https://arxiv.org/pdf/0810.1279.pdf)
 - [Set Theory for Computer Science](https://www.cl.cam.ac.uk/~gw104/STfCS2010.pdf)
+- [Shulman, Rethinking Set Theory](https://golem.ph.utexas.edu/category/2012/12/rethinking_set_theory.html)
 
 ## Categories
 - [François Métayer, Fixed points of functors](https://www.irif.fr/~metayer/PDF/fix.pdf)
@@ -95,6 +96,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Ian Stark, Free-Algebra Models for the π-Calculus](http://homepages.inf.ed.ac.uk/stark/freamp-qmul-slides.pdf)
 - [Gershom Bazerman on "Homological Computations for Term Rewriting Systems"](https://www.youtube.com/watch?v=WdawrT-6Qzk)
 - [VARMO VENE, CATEGORICAL PROGRAMMING WITH INDUCTIVE AND COINDUCTIVE TYPES](https://kodu.ut.ee/~varmo/papers/thesis.pdf)
+- [Shulman, Scones, Logical Relations, and Parametricity](https://golem.ph.utexas.edu/category/2013/04/scones_logical_relations_and_p.html)
 
 ## Type Theory
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
