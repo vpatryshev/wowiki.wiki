@@ -33,7 +33,6 @@ Everything I want to keep is here.
 - [report abusive IP address](https://www.abuseipdb.com/)
 - [web economy bs generator](https://www.dack.com/web/bullshit.html)
 - [watabou, image generator](https://watabou.itch.io/)
-- [search in books](https://b-ok.cc/fulltext/)
 - [Rstudio, writing articles in md](https://bookdown.org/yihui/rmarkdown/journals.html), [details](https://cran.r-project.org/web/packages/rticles/rticles.pdf), [how to write](https://ulriklyngs.com/post/2018/07/18/how-to-write-acm-articles-with-r-markdown/), [more](https://github.com/rstudio/rticles)
 - [IFTTT - automation tool](ifttt.com)
 - [face](https://face.bubble.ru/ru/face)
@@ -132,6 +131,7 @@ includes lambda and haskell
 ### [[Scala Links]]
 
 ### Books, Art, Литература, искусство
+- [search in books](https://b-ok.cc/fulltext/)
 - <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
 - <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
 - [Free Books Sifter](https://www.freebooksifter.com/)
@@ -173,6 +173,7 @@ includes lambda and haskell
 - [Le Mariage de Figaro](https://www.bibliotheque-agglo-stomer.fr/userfiles/album/11527/big/media/45563_2144-PIERRE_AUGUSTIN_CARON_DE_BEAUMARCHAIS-Le_mariage_de_figaro-%5BInLibroVeritas.net%5D.pdf)
 - Александр Иличевский, Математик [1](https://magazines.gorky.media/znamia/2011/4/matematik.html), [2](https://magazines.gorky.media/znamia/2011/5/matematik-2.html)
 - [Strauss, Palimpsest](https://readfrom.net/charles-stross/page,1,138902-palimpsest.html)
+- [Даниэль, Говорит Москва](http://antology.igrunov.ru/authors/daniel/1059481947.html)
 
 
 ### Movies
