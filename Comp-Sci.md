@@ -62,6 +62,7 @@
 
 ## FP
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
+- [J. de Goes, Glossary of FP](https://degoes.net/articles/fp-glossary)
 - [Kiselyov etc, Extended Effects](https://legacy.cs.indiana.edu/~sabry/papers/exteff.pdf)
 - [Bauer, Pretnar, Programming with Algebraic Effects and Handlers](http://math.andrej.com/wp-content/uploads/2012/03/eff.pdf)
 - [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
@@ -72,6 +73,8 @@
 - [Data.Functor.Foldable](https://hackage.haskell.org/package/recursion-schemes-5.2.1/docs/Data-Functor-Foldable.html)
 - [Bird, Patterson, Generalised Folds for Nested Datatypes](http://citeseer.ist.psu.edu/viewdoc/download;jsessionid=19E9FE6EF8EE51EDD2D7959E6D8F2676?doi=10.1.1.42.1517&rep=rep1&type=pdf)
 - [J.Reynolds, Using category theory to design implicit conversions and generic operators](http://www.cs.cmu.edu/afs/cs/user/jcr/ftp/cattheodesign.pdf)
+- [Gibbons, Comprehending Ringads](http://www.cs.ox.ac.uk/jeremy.gibbons/publications/ringads.pdf)
+- [Hinze, Kan Extensions for Program Optimisation](http://www.cs.ox.ac.uk/ralf.hinze/Kan.pdf)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
