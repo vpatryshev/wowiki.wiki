@@ -43,6 +43,7 @@ Everything I want to keep is here.
 - [bongo.cat](https://bongo.cat/)
 - [iUniverse, publishers](https://www.iuniverse.com/en)
 - [Jupiter and moons](https://shallowsky.com/jupiter/)
+- [typeless numbers addition](https://i.pinimg.com/originals/50/bc/4b/50bc4b916b5ca39e01934f748d287879.jpg)
 
 #### misc
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
