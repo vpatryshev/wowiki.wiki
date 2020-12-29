@@ -177,7 +177,7 @@ includes lambda and haskell
 - Александр Иличевский, Математик [1](https://magazines.gorky.media/znamia/2011/4/matematik.html), [2](https://magazines.gorky.media/znamia/2011/5/matematik-2.html)
 - [Strauss, Palimpsest](https://readfrom.net/charles-stross/page,1,138902-palimpsest.html)
 - [Даниэль, Говорит Москва](http://antology.igrunov.ru/authors/daniel/1059481947.html)
-- [Мария Башкирцева, Дневник](http://www.gutenberg.org/files/13916/13916-h/13916-h.htm)
+- [Marie Bashkirtseff, Diaries](http://www.gutenberg.org/files/13916/13916-h/13916-h.htm)
 
 
 ### Movies
