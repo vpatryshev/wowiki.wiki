@@ -29,7 +29,6 @@
 - [L.Paulson, lecture notes on Z and Formal Methods](https://www.cl.cam.ac.uk/~lp15/papers/Notes/SE-I.pdf)
 - [Papers We Love, videos](https://www.youtube.com/c/PapersWeLove/videos)
 - [Slack Remote Terminal](https://github.com/agasy18/slack-remote-terminal)
-- [J.Carlson, Embedded Linux](https://jaycarlson.net/embedded-linux/)
 - [setting up deep learning machine](https://github.com/floydhub/dl-setup)
 - [GitTorrent](https://blog.printf.net/articles/2015/05/29/announcing-gittorrent-a-decentralized-github/)
 - [Practical Functional Programming](https://hackernoon.com/practical-functional-programming-6d7932abc58b)
@@ -187,7 +186,7 @@
 - [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
 - [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
 
-### shell
+### unix
 - ncdu
 - man ascii
 - cd -
@@ -197,6 +196,9 @@
 - apropos
 - [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
+- [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
+- [J.Carlson, Embedded Linux](https://jaycarlson.net/embedded-linux/)
+
 - [habr, приемчики](https://habr.com/ru/post/221273/)
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
 - [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
