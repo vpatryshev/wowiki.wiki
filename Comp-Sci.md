@@ -48,6 +48,7 @@
 - [What Happens When the Board Begins to Panic](http://www.smashcompany.com/business/what-happens-when-the-board-of-directors-begins-to-panic)
 - [Crisis and Aftermath](http://www.cs.cmu.edu/~dga/15-712/F14/papers//Spafford89.pdf)
 - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
+- [How to Extract Exif Data From a JPEG Photo Using Java](http://www.whycouch.com/2016/07/java-how-to-extract-exif-data-from-jpeg.html)
 
 ## Lambda calculus
 - [online lambda reducer](http://www.itu.dk/people/sestoft/lamreduce/lamframes.html)
@@ -75,6 +76,8 @@
 - [J.Reynolds, Using category theory to design implicit conversions and generic operators](http://www.cs.cmu.edu/afs/cs/user/jcr/ftp/cattheodesign.pdf)
 - [Gibbons, Comprehending Ringads](http://www.cs.ox.ac.uk/jeremy.gibbons/publications/ringads.pdf)
 - [Hinze, Kan Extensions for Program Optimisation](http://www.cs.ox.ac.uk/ralf.hinze/Kan.pdf)
+- [The Essence of Iterator Pattern](http://www.comlab.ox.ac.uk/jeremy.gibbons/publications/iterator.pdf)
+- [Torre-Borre, Essence of Iterator Pattern](http://etorreborre.blogspot.com/2011/06/essence-of-iterator-pattern.html)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
