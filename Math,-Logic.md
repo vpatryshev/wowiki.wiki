@@ -64,6 +64,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Shulman, Rethinking Set Theory](https://golem.ph.utexas.edu/category/2012/12/rethinking_set_theory.html)
 - [List of Set Theories](https://en.wikipedia.org/wiki/List_of_first-order_theories#Set_theories)
 - [Krivine, Realizability and forcing (Curry-Howard correspondence in set theory)](https://www.irif.fr/~krivine/articles/lc2000.pdf)
+- [The 8000th Busy Beaver number eludes ZF set theory](https://www.scottaaronson.com/blog/?p=2725)
 
 ## Categories
 - [François Métayer, Fixed points of functors](https://www.irif.fr/~metayer/PDF/fix.pdf)
