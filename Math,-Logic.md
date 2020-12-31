@@ -62,6 +62,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [MICHAEL A. SHULMAN, SET THEORY FOR CATEGORY THEORY](https://arxiv.org/pdf/0810.1279.pdf)
 - [Set Theory for Computer Science](https://www.cl.cam.ac.uk/~gw104/STfCS2010.pdf)
 - [Shulman, Rethinking Set Theory](https://golem.ph.utexas.edu/category/2012/12/rethinking_set_theory.html)
+- [List of Set Theories](https://en.wikipedia.org/wiki/List_of_first-order_theories#Set_theories)
 
 ## Categories
 - [François Métayer, Fixed points of functors](https://www.irif.fr/~metayer/PDF/fix.pdf)
