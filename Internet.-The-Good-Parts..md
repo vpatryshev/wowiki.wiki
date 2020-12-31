@@ -84,6 +84,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [GAB tv](https://tv.gab.com/)
 - [The Limits of Understanding (youtube)](https://www.youtube.com/watch?v=DfY-DRsE86s&feature=youtu.be)
 - [The Ultimate Mobile Miter Saw Station (youtube)](https://www.youtube.com/watch?v=WZ5XaNE6_50&feature=youtu.be)
+- [Jain World](https://jainworld.com/languages/jw-in-world-languages/english/)
 
 ### DIY
 - [DIY Coffee Mug Holder Wall Mounted Rack](https://www.youtube.com/watch?v=lnqNqWyb5sc)
