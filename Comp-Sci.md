@@ -77,6 +77,7 @@
 - [Hinze, Kan Extensions for Program Optimisation](http://www.cs.ox.ac.uk/ralf.hinze/Kan.pdf)
 - [The Essence of Iterator Pattern](http://www.comlab.ox.ac.uk/jeremy.gibbons/publications/iterator.pdf)
 - [Torre-Borre, Essence of Iterator Pattern](http://etorreborre.blogspot.com/2011/06/essence-of-iterator-pattern.html)
+- [Three Popular FP Myths](https://vpatryshev.wordpress.com/2017/01/07/three-popular-fp-myths)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
