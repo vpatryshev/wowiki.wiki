@@ -48,6 +48,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [J. McCarthy, On the Model Theory of Knowledge](http://jmc.stanford.edu/articles/model/model.html)
 - [Neil GhaniFredrik Nordvall ForsbergEmail authorAlex Simpson, Comprehensive Parametric Polymorphism: Categorical Models and Type Theory](https://link.springer.com/chapter/10.1007/978-3-662-49630-5_1)
 - [Finite Model Theory and its Applications](http://homepages.inf.ed.ac.uk/libkin/papers/philly.pdf)
+- [D B MacQueen, G D Plotkin, R Sethi, An ideal model for recursive polymorphic types](https://www.sciencedirect.com/science/article/pii/S0019995886800195)
 
 ## Sets
 - [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
