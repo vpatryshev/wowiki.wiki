@@ -26,7 +26,6 @@ Everything I want to keep is here.
 ### Internets
 #### Services
 - [motherfucking website](http://motherfuckingwebsite.com/)
-- [unicodeit.net](https://www.unicodeit.net/) - converts your latex to unicode
 - [Fuck off as a service](https://foaas.com/)
 - [Excuses for Lazy](http://programmingexcuses.com/)
 - [Noise generator](https://simplynoise.com/#mobile)
@@ -85,6 +84,28 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [The Limits of Understanding (youtube)](https://www.youtube.com/watch?v=DfY-DRsE86s&feature=youtu.be)
 - [The Ultimate Mobile Miter Saw Station (youtube)](https://www.youtube.com/watch?v=WZ5XaNE6_50&feature=youtu.be)
 - [Jain World](https://jainworld.com/languages/jw-in-world-languages/english/)
+
+
+### Unicode; Fonts and Characters
+- [Text2ASCIIart](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
+- [fontello: custom icons](http://fontello.com/)
+- [my keyboard test page](http://myjavatools.com/k/kas/index.html)
+- [keyboard bookmarklets](http://vpatryshev.blogspot.com/2008/11/find-your-language-below-and-drag-grey.html)
+- [unicode arrow symbols](https://unicode-table.com/en/sets/arrow-symbols/)
+- [Font Awesome](https://fontawesome.com/start)
+- [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
+- [Latex chars](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
+- [Unicode ref page](http://www.unicode.org/charts/#symbols)
+- [weird letters](http://www.unicode.org/charts/PDF/U2100.pdf)
+- [arrows](http://www.unicode.org/charts/PDF/U2100.pdf)
+- [more symbols and arrows](http://www.unicode.org/charts/PDF/U2B00.pdf)
+- [misc technical](http://www.unicode.org/charts/PDF/U2300.pdf)
+- [operators](http://www.unicode.org/charts/PDF/U2200.pdf)
+- [more operators](http://www.unicode.org/charts/PDF/U2A00.pdf)
+- [shapes](http://www.unicode.org/charts/PDF/U25A0.pdf)
+- [big collection of chars](http://rsiqueira.postbit.com/upload/2/posts/unicode.html)
+- [unicodeit.net](https://www.unicodeit.net/) - converts your latex to unicode
+
 
 ### DIY
 - [DIY Coffee Mug Holder Wall Mounted Rack](https://www.youtube.com/watch?v=lnqNqWyb5sc)
@@ -215,17 +236,6 @@ includes lambda and haskell
   - [Moskowitza](https://moskovitza.livejournal.com/?skip=100)
     - Мир Колхозной Тьмы: [1](https://moskovitza.livejournal.com/64396.html), [2](https://moskovitza.livejournal.com/65221.html), [3](https://moskovitza.livejournal.com/65485.html), [4](https://moskovitza.livejournal.com/65794.html), [5](https://moskovitza.livejournal.com/66285.html), [6](https://moskovitza.livejournal.com/66545.html), [7](https://moskovitza.livejournal.com/66734.html), [8](https://moskovitza.livejournal.com/67031.html), [9](https://moskovitza.livejournal.com/67324.html), [10](https://moskovitza.livejournal.com/67413.html), [11](https://moskovitza.livejournal.com/67705.html), [12](https://moskovitza.livejournal.com/68004.html), [13](https://moskovitza.livejournal.com/68286.html), [14](https://moskovitza.livejournal.com/68578.html), [15](https://moskovitza.livejournal.com/68611.html), [16](https://moskovitza.livejournal.com/68871.html), [17](https://moskovitza.livejournal.com/69277.html)
    
-
-### Fonts and Characters
-- [Text2ASCIIart](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
-- [fontello: custom icons](http://fontello.com/)
-- [my keyboard test page](http://myjavatools.com/k/kas/index.html)
-- [keyboard bookmarklets](http://vpatryshev.blogspot.com/2008/11/find-your-language-below-and-drag-grey.html)
-- [unicode arrow symbols](https://unicode-table.com/en/sets/arrow-symbols/)
-- [Font Awesome](https://fontawesome.com/start)
-- [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
-- [Latex chars](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
-
 
 ### Misc
 - [Whiteboad cleaner](https://gist.github.com/lelandbatey/8677901)
