@@ -148,6 +148,7 @@
 - [jslinux](https://bellard.org/jslinux/)
 - [jsdos](https://js-dos.com/games/)
 - [Borland html/js test site](https://demo.borland.com/testsite/)
+- [140 chars of javascript](https://www.dwitter.net/top)
 
 ### Python
 - [collection of scripts](https://github.com/anhinga/2019-python-drafts)
