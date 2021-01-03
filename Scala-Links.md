@@ -79,6 +79,7 @@
 - [Bjarnason, Stackless Scala with Free Monads](http://days2012.scala-lang.org/sites/days2012/files/bjarnason_trampolines.pdf)
 - [MIX in Scala](https://content.sciendo.com/view/journals/acss/22/1/article-p47.xml)
 - [R.Shevchenko, Scala Gopher](https://www.slideshare.net/rssh1/scala-gopher2014)
+- [Dummy app for Android](https://github.com/makingthematrix/scala_android_dummyapp)
 
 
 # Snippets
