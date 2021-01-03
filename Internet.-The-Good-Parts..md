@@ -103,6 +103,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [operators](http://www.unicode.org/charts/PDF/U2200.pdf)
 - [more operators](http://www.unicode.org/charts/PDF/U2A00.pdf)
 - [shapes](http://www.unicode.org/charts/PDF/U25A0.pdf)
+- [combined diacritical marks](http://www.unicode.org/charts/PDF/U0300.pdf)
 - [big collection of chars](http://rsiqueira.postbit.com/upload/2/posts/unicode.html)
 - [unicodeit.net](https://www.unicodeit.net/) - converts your latex to unicode
 
