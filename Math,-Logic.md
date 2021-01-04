@@ -23,7 +23,6 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [De Bruijn Monads](https://web.math.unifi.it/~maggesi/talks/2017-04-26-fpfm.pdf)
 - [The technical part of Godel’s proof](https://sbseminar.wordpress.com/2009/12/07/the-technical-part-of-godels-proof/)
 
-
 ## Toposes
 - [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
@@ -49,6 +48,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Neil GhaniFredrik Nordvall ForsbergEmail authorAlex Simpson, Comprehensive Parametric Polymorphism: Categorical Models and Type Theory](https://link.springer.com/chapter/10.1007/978-3-662-49630-5_1)
 - [Finite Model Theory and its Applications](http://homepages.inf.ed.ac.uk/libkin/papers/philly.pdf)
 - [D B MacQueen, G D Plotkin, R Sethi, An ideal model for recursive polymorphic types](https://www.sciencedirect.com/science/article/pii/S0019995886800195)
+- [Nortström, Petersson, Smith, Programming in Martin-Löf's Type Theory](https://intuitionistic.files.wordpress.com/2010/07/nordstrom-et-al-programming.pdf)
 
 ## Sets
 - [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
@@ -102,6 +102,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Gershom Bazerman on "Homological Computations for Term Rewriting Systems"](https://www.youtube.com/watch?v=WdawrT-6Qzk)
 - [VARMO VENE, CATEGORICAL PROGRAMMING WITH INDUCTIVE AND COINDUCTIVE TYPES](https://kodu.ut.ee/~varmo/papers/thesis.pdf)
 - [Shulman, Scones, Logical Relations, and Parametricity](https://golem.ph.utexas.edu/category/2013/04/scones_logical_relations_and_p.html)
+- [Marina Christina Lehner, All Concepts are Kan Extensions”](https://www.math.harvard.edu/media/lehner.pdf)
 
 ## Type Theory
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
