@@ -80,6 +80,7 @@
 - [MIX in Scala](https://content.sciendo.com/view/journals/acss/22/1/article-p47.xml)
 - [R.Shevchenko, Scala Gopher](https://www.slideshare.net/rssh1/scala-gopher2014)
 - [Dummy app for Android](https://github.com/makingthematrix/scala_android_dummyapp)
+- [Greg Meredith, Agents and Agency on the Internets](https://github.com/leithaus/SpecialK/blob/master/docs/presentations/Agents%20and%20agency%20in%20the%20Internet.pdf?raw=true)
 
 
 # Snippets
