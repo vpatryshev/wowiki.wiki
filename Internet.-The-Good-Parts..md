@@ -231,6 +231,7 @@ includes lambda and haskell
 - #### dreamwidth
   - [your files in dw](https://www.dreamwidth.org/file)
   - [dw access filters](https://www.dreamwidth.org/manage/circle/editfilters)
+  - [vit_r, оглавление](https://vit-r.dreamwidth.org/1110852.html)
 - [Fidonet History](http://www.olografix.org/gubi/estate/archivio/fido/fido.htm)
 - #### livejournal
   - [Косилова](https://elenakosilova.livejournal.com/)
