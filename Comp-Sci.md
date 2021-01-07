@@ -48,6 +48,7 @@
 - [Crisis and Aftermath](http://www.cs.cmu.edu/~dga/15-712/F14/papers//Spafford89.pdf)
 - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
 - [How to Extract Exif Data From a JPEG Photo Using Java](http://www.whycouch.com/2016/07/java-how-to-extract-exif-data-from-jpeg.html)
+- [Computational Geometry Algorithms Library](https://www.cgal.org/)
 
 ## Lambda calculus
 - [online lambda reducer](http://www.itu.dk/people/sestoft/lamreduce/lamframes.html)
