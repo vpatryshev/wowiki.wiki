@@ -81,6 +81,7 @@
 - [Torre-Borre, Essence of Iterator Pattern](http://etorreborre.blogspot.com/2011/06/essence-of-iterator-pattern.html)
 - [Three Popular FP Myths](https://vpatryshev.wordpress.com/2017/01/07/three-popular-fp-myths)
 - [Neural Networks, Types, and Functional Programming](http://colah.github.io/posts/2015-09-NN-Types-FP/)
+- [Leinster, Where Do Monads Come From](https://golem.ph.utexas.edu/category/2012/09/where_do_monads_come_from.html#c042100)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
