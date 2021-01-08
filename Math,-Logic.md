@@ -49,6 +49,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Finite Model Theory and its Applications](http://homepages.inf.ed.ac.uk/libkin/papers/philly.pdf)
 - [D B MacQueen, G D Plotkin, R Sethi, An ideal model for recursive polymorphic types](https://www.sciencedirect.com/science/article/pii/S0019995886800195)
 - [Nortström, Petersson, Smith, Programming in Martin-Löf's Type Theory](https://intuitionistic.files.wordpress.com/2010/07/nordstrom-et-al-programming.pdf)
+- [D.Scott, Domains for Denotational Semantics](https://www.researchgate.net/publication/220897586_Domains_for_Denotational_Semantics)
 
 ## Sets
 - [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
