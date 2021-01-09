@@ -234,6 +234,7 @@ includes lambda and haskell
   - [vit_r, оглавление](https://vit-r.dreamwidth.org/1110852.html)
 - [Fidonet History](http://www.olografix.org/gubi/estate/archivio/fido/fido.htm)
 - #### livejournal
+  - [chaource](https://chaource.livejournal.com/)
   - [Косилова](https://elenakosilova.livejournal.com/)
   - [Зема](https://zema52.livejournal.com/)
   - [Moskowitza](https://moskovitza.livejournal.com/?skip=100)
