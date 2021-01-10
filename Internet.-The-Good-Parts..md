@@ -46,6 +46,7 @@ Everything I want to keep is here.
 - [typeless numbers addition](https://i.pinimg.com/originals/50/bc/4b/50bc4b916b5ca39e01934f748d287879.jpg)
 
 #### misc
+- [rsnapshot, a backup tool based on rsync](https://rsnapshot.org/)
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
 - [diagrams](https://app.diagrams.net/)
 - [Free Online OCR](https://www.sodapdf.com/ocr-pdf/)
@@ -219,6 +220,8 @@ includes lambda and haskell
 - [В круге первом](https://youtu.be/4W-uPWb-i7g)
 
 ### Social Networks and blogs
+- [plume, an aggregator](https://joinplu.me/)
+- mewe, parler, gab
 - [Facebook latest](https://www.facebook.com/?sk=h_chr)
 - [Parler](https://parler.com/auth/logout)
 - [discord](https://discord.com/)
