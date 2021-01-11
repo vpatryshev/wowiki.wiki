@@ -106,6 +106,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Shulman, Scones, Logical Relations, and Parametricity](https://golem.ph.utexas.edu/category/2013/04/scones_logical_relations_and_p.html)
 - [Marina Christina Lehner, All Concepts are Kan Extensions”](https://www.math.harvard.edu/media/lehner.pdf)
 - [Adámek, Fixed Points of Functors](https://www.coalg.org/cmcs16/adamek.pdf)
+- [strong monads in cartesian-closed categories are applicative functors](https://juan-gandhi.dreamwidth.org/1833413.html)
 
 ## Type Theory
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
