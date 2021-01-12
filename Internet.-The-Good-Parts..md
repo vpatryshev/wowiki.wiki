@@ -204,6 +204,7 @@ includes lambda and haskell
 - [Strauss, Palimpsest](https://readfrom.net/charles-stross/page,1,138902-palimpsest.html)
 - [Даниэль, Говорит Москва](http://antology.igrunov.ru/authors/daniel/1059481947.html)
 - [Marie Bashkirtseff, Diaries](http://www.gutenberg.org/files/13916/13916-h/13916-h.htm)
+- [Лесь Подерв'янський, Павлік Морозов](https://sigwait.gitlab.io/les_podervyansky--plays/ch18.html)
 
 
 ### Movies
