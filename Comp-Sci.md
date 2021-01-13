@@ -61,6 +61,7 @@
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
 - [Brady, Programming and Reasoning with Algebraic Effects and Dependent Types](https://eb.host.cs.st-andrews.ac.uk/drafts/effects.pdf)
 - [Nortström, Petersson, Smith, Programming in Martin-Löf's Type Theory](https://intuitionistic.files.wordpress.com/2010/07/nordstrom-et-al-programming.pdf)
+- [Gradual Type Theory](https://arxiv.org/pdf/1811.02440.pdf)
 
 ## FP
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
