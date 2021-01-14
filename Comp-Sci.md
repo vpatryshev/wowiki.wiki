@@ -193,6 +193,9 @@
 - [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
 - [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
 
+## OS
+- [historical OS collection](https://winworldpc.com/library/operating-systems)
+
 ### unix
 - ncdu
 - man ascii
