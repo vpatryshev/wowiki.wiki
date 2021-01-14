@@ -235,6 +235,7 @@
 - [t-Distributed Stochastic Neighbor Embedding (t-SNE) is a technique for dimensionality reduction](https://lvdmaaten.github.io/tsne/)
 - [Distill](https://distill.pub/about/)
 - [Optimal Brain Damage](https://proceedings.neurips.cc/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf)
+- [An Anatomy of Lie](https://jaytaylor.com/WWW19COMPANION-138--An_Anatomy_of_a_Lie-Discourse_Patterns_in_Customer_Complaints_Deception_Dataset.pdf)
 
 ## Text
 ###  Latex
