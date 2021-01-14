@@ -62,6 +62,7 @@
 
 ## misc
 - [InnerProduct.com](https://www.inner-product.com/posts/)
+- [Essential Effects book](https://essentialeffects.dev)
 - ##### Scala Mad, Tagless Final
   - Talk1 [youtube](https://www.youtube.com/watch?v=IjrR5isbGo0), [slides](https://docs.google.com/presentation/d/13aIIeicm4r-9iorLmVBuezPnzkyh1E-bDDxuNtp8e4w/edit#slide=id.g8873dc9f6e_0_649),[code](https://github.com/hablapps/tagless-final-tutorial)
   - Talk2, J.J.Vázquez [youtube](https://www.youtube.com/watch?v=F5hXgAcK0xk),
