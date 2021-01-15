@@ -39,6 +39,7 @@
 - [William R. Cook, On Understanding Data Abstraction, Revisited](https://www.cs.utexas.edu/~wcook/Drafts/2009/essay.pdf)
 
 ## General
+- [Top 24 Programming Errors](https://www.sans.org/top25-software-errors/)
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
 - [sharpc. Теорминимум для программиста](https://sharpc.livejournal.com/67583.html)
 - [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
@@ -50,6 +51,7 @@
 - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
 - [How to Extract Exif Data From a JPEG Photo Using Java](http://www.whycouch.com/2016/07/java-how-to-extract-exif-data-from-jpeg.html)
 - [Computational Geometry Algorithms Library](https://www.cgal.org/)
+- [10k worst passwords](https://github.com/danielmiessler/SecLists/tree/master/Passwords)
 
 - ## File Formats
 - [Matroska file format](https://en.wikipedia.org/wiki/Matroska)
