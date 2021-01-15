@@ -1,3 +1,4 @@
+## Misc
 - [Winitzki explains theorems for free](https://www.youtube.com/watch?v=nSyG5USX3-c&feature=emb_logo)
 - [Cap'n'proto data exchange protocol](https://capnproto.org/)
 - [Michael O. Church, Why “Agile” and especially Scrum are terrible](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/)
@@ -49,6 +50,12 @@
 - [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
 - [How to Extract Exif Data From a JPEG Photo Using Java](http://www.whycouch.com/2016/07/java-how-to-extract-exif-data-from-jpeg.html)
 - [Computational Geometry Algorithms Library](https://www.cgal.org/)
+
+- ## File Formats
+- [Matroska file format](https://en.wikipedia.org/wiki/Matroska)
+- [ASN.1](https://en.wikipedia.org/wiki/ASN.1)
+- [EBML](https://en.wikipedia.org/wiki/Extensible_Binary_Meta_Language)
+
 
 ## Lambda calculus
 - [online lambda reducer](http://www.itu.dk/people/sestoft/lamreduce/lamframes.html)
