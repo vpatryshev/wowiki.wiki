@@ -205,6 +205,7 @@ includes lambda and haskell
 - [Даниэль, Говорит Москва](http://antology.igrunov.ru/authors/daniel/1059481947.html)
 - [Marie Bashkirtseff, Diaries](http://www.gutenberg.org/files/13916/13916-h/13916-h.htm)
 - [Лесь Подерв'янський, Павлік Морозов](https://sigwait.gitlab.io/les_podervyansky--plays/ch18.html)
+- [Levy-Bruhl, Primitive Mentality](https://ia601901.us.archive.org/12/items/in.ernet.dli.2015.214191/2015.214191.Primitive-Mentality_text.pdf)
 
 
 ### Movies
