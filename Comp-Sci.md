@@ -37,6 +37,7 @@
 - [mrparker, kinds of office activities](https://mcparker.livejournal.com/434739.html)
 - [Narcissistic Design - Stuart Halloway](https://vimeo.com/77199361)
 - [William R. Cook, On Understanding Data Abstraction, Revisited](https://www.cs.utexas.edu/~wcook/Drafts/2009/essay.pdf)
+- [Parallel programming (unc.edu)](https://www.cs.unc.edu/~prins/Classes/633/)
 
 ## General
 - [Top 24 Programming Errors](https://www.sans.org/top25-software-errors/)
