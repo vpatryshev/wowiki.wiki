@@ -87,6 +87,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [The Ultimate Mobile Miter Saw Station (youtube)](https://www.youtube.com/watch?v=WZ5XaNE6_50&feature=youtu.be)
 - [Jain World](https://jainworld.com/languages/jw-in-world-languages/english/)
 - [F-Droid is an installable catalogue of FOSS (Free and Open Source Software) applications for the Android platform. ](https://www.f-droid.org/)
+- [office snapshots](https://www.officesnapshots.com/)
 
 
 ### Unicode; Fonts and Characters
