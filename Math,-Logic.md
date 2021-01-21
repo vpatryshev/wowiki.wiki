@@ -70,6 +70,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 
 ## Categories
 - [Riehl, Categories in Context](https://math.jhu.edu/~eriehl/context.pdf)
+- [Riehl, ∞-categories for undergraduates](https://www.youtube.com/watch?v=A6hXn6QCu0k&t=2s)
 - [François Métayer, Fixed points of functors](https://www.irif.fr/~metayer/PDF/fix.pdf)
 - [Lawvere's fixed point theorem](https://ncatlab.org/nlab/show/Lawvere%27s+fixed+point+theorem)
 - [Pierce’s Basic Category Theory for Computer Scientists – The Good Parts](https://eranmeir.wordpress.com/2013/08/28/pierces-basic-category-theory-for-computer-scientists-the-good-parts/)
