@@ -242,6 +242,7 @@
 
 ## OS
 - [historical OS collection](https://winworldpc.com/library/operating-systems)
+- [retroBSD, github](https://github.com/RetroBSD/retrobsd-early)
 
 ### unix
 - ncdu
