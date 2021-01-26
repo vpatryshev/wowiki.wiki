@@ -54,16 +54,17 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 ## Sets
 - [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
 - [ncatlab, Material Set Theory](https://ncatlab.org/nlab/show/material+set+theory)
-- [M.Shulman, Comparing Material and Structural Set Theories](https://arxiv.org/pdf/1808.05204.pdf)
 - [Awodey, Butz, Simpson, Streicher, "Relating first-order set theories, toposes and categories of
 classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
-- [Mike Shulman, From Set Theory to Type Theory](https://golem.ph.utexas.edu/category/2013/01/from_set_theory_to_type_theory.html)
 - [Variation on Cubical sets](http://www.cse.chalmers.se/~coquand/comp.pdf)
 - [Kripke–Platek set theory](https://en.wikipedia.org/wiki/Kripke%E2%80%93Platek_set_theory)
 - [Algebraic Set Theory](http://www.phil.cmu.edu/projects/ast/)
-- [MICHAEL A. SHULMAN, SET THEORY FOR CATEGORY THEORY](https://arxiv.org/pdf/0810.1279.pdf)
 - [Set Theory for Computer Science](https://www.cl.cam.ac.uk/~gw104/STfCS2010.pdf)
-- [Shulman, Rethinking Set Theory](https://golem.ph.utexas.edu/category/2012/12/rethinking_set_theory.html)
+### Michael A. Shulman
+   - [Comparing Material and Structural Set Theories](https://arxiv.org/pdf/1808.05204.pdf)
+   - [From Set Theory to Type Theory](https://golem.ph.utexas.edu/category/2013/01/from_set_theory_to_type_theory.html)
+   - [SET THEORY FOR CATEGORY THEORY](https://arxiv.org/pdf/0810.1279.pdf)
+   - [Rethinking Set Theory](https://golem.ph.utexas.edu/category/2012/12/rethinking_set_theory.html)
 - [List of Set Theories](https://en.wikipedia.org/wiki/List_of_first-order_theories#Set_theories)
 - [Krivine, Realizability and forcing (Curry-Howard correspondence in set theory)](https://www.irif.fr/~krivine/articles/lc2000.pdf)
 - [The 8000th Busy Beaver number eludes ZF set theory](https://www.scottaaronson.com/blog/?p=2725)
@@ -90,7 +91,6 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
   - Fully integrated documentation with 16 tutorial notebooks
   - Requires Mathematica® 8.x
 - [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
-- [Milewski, Free Monoidsl Functors, Categorically!](https://bartoszmilewski.com/2018/05/16/free-monoidal-functors-categorically/)
 - [Reprints in Theory and Applications of Categories (list of works)](http://tac.mta.ca/tac/reprints/index.html)
 - [Francis Borceux, Gilberte Van den Bossche, Categories of algebraic sheaves](https://link.springer.com/chapter/10.1007/BFb0073031#page-1)
 - [CMCS 2016, Fixed Points of Functors](http://www.coalg.org/cmcs16/adamek.pdf)
@@ -140,10 +140,13 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 ## Misc
 ### Baez
   - [Baez, Stay, Rosetta Stone](https://math.ucr.edu/home/baez/rosetta.pdf)
-- [Baez, Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
+  - [Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
+### Bartosz
+  - [Free Monoids, Functors, Categorically!](https://bartoszmilewski.com/2018/05/16/free-monoidal-functors-categorically/)
+  - [Tambara Modules](https://bartoszmilewski.com/2016/01/21/tambara-modules/)
 ### Wadler
-  - [Wadler, Theorems for free!](https://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
-  - [Wadler, The Girard-Reynolds Isomorphism (second edition)](http://homepages.inf.ed.ac.uk/wadler/papers/gr2/gr2.pdf)
+  - [Theorems for free!](https://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
+  - [The Girard-Reynolds Isomorphism (second edition)](http://homepages.inf.ed.ac.uk/wadler/papers/gr2/gr2.pdf)
 - [GRAMATICAS MATRICIALES DE GRAFOS](https://repositorio.uam.es/bitstream/handle/10486/1815/5599_perez_velasco_pedro.pdf)
 - [Hinze, Wu, Gibbons, "Conjugate Hylomorphisms"](http://www.cs.ox.ac.uk/people/nicolas.wu/papers/Hylomorphisms.pdf)
 - [Admissible numbering](https://en.wikipedia.org/wiki/Admissible_numbering#Rogers'_equivalence_theorem) Rogers' equivalence theorem shows that all acceptable programming systems are equivalent to each other in the formal sense of numbering theory.
@@ -158,7 +161,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [A THEORY OF TRANSFORMATION MONOIDS: COMBINATORICS AND REPRESENTATION THEORY](https://arxiv.org/pdf/1004.2982.pdf)
 - [Bukatin's essay on Penrose](https://www.cs.brandeis.edu/~bukatin/reading_penrose.html)
 - [reflections on relativity](https://www.mathpages.com/rr/rrtoc.htm)
-- [Multiscale Structural Compexity](https://www.pnas.org/content/early/2020/11/17/2004976117), [code](https://github.com/IakovlevIA/structural-complexity/tree/v2.0)
+- [Multi-scale Structural Complexity](https://www.pnas.org/content/early/2020/11/17/2004976117), [code](https://github.com/IakovlevIA/structural-complexity/tree/v2.0)
 - [Reversible dynamics with closed time-like curves and freedom of choice](https://iopscience.iop.org/article/10.1088/1361-6382/aba4bc/pdf)
 - [Infinite Monkey Theorem](https://en.wikipedia.org/wiki/Infinite_monkey_theorem)
 - [Chaitin's Constant](https://en.wikipedia.org/wiki/Chaitin%27s_constant)
