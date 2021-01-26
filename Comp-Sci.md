@@ -141,6 +141,7 @@
 ## Languages
 - [THE SEMANTIC ANALYSIS OF ADVANCED PROGRAMMING LANGUAGES](https://metatheorem.org/includes/pubs/thesis.pdf)
 - [Program = Proof](http://www.lix.polytechnique.fr/Labo/Samuel.Mimram/teaching/INF551/course.pdf)
+- [Categorical semantics of a differential programming language](http://www.reluctantm.com/gcruttw/publications/rdrc-act-extended-abstract.pdf)
 
 ### Agda
 - [рекурсия (статья на хабре)](https://habr.com/ru/post/521100/)
