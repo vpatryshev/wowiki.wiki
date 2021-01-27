@@ -26,6 +26,7 @@ Everything I want to keep is here.
 
 ### Internets
 #### Services
+- [web archive](https://web.archive.org/)
 - [radiogarden](http://radio.garden)
 - [сделать все хорошо](http://button.dekel.ru/)
 - [motherfucking website](http://motherfuckingwebsite.com/)
@@ -39,7 +40,6 @@ Everything I want to keep is here.
 - [IFTTT - automation tool](ifttt.com)
 - [face](https://face.bubble.ru/ru/face)
 - [NANDgame: build your computer online](http://nandgame.com/)
-- weather in terminal: `curl wttr.in`, [details](https://pc-freak.net/blog/check-weather-forecast-console-terminal-gnu-linux-freebsd-howto/)
 - [unpaper - postprocessing for scanned documents](https://www.flameeyes.com/projects/unpaper)
 - [youtube ad blocker](https://ublockorigin.com/)
 - [bongo.cat](https://bongo.cat/)
@@ -135,6 +135,8 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Ventusky](https://www.ventusky.com/?p=35.2;-111.9;3&l=pm25)
 - [weather.gov](https://www.weather.gov/)
 - [weather.gov api](https://www.weather.gov/documentation/services-web-api)
+- [weathershare](https://oss.weathershare.org)
+- weather in terminal: `curl wttr.in`, [details](https://pc-freak.net/blog/check-weather-forecast-console-terminal-gnu-linux-freebsd-howto/)
 
 ### Linguistics
 - [правильные ударения](http://ia100.mycdn.me/image?t=0&bid=804118005028&id=804118005028&plc=WEB&tkn=%2A3YzXZJlrnwb6yNYTJ4a4oK5PQ34)
