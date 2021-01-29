@@ -137,6 +137,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 [Brett Wick, The Corona Problem](https://www.math.wustl.edu/~wick/talks/AMSSectional_2011.pdf)
 - [VOEVODSKY’S UNACHIEVED PROJECT](https://arxiv.org/pdf/2012.01150.pdf)
 - [Flat tori in three-dimensional space and convex integration](https://www.pnas.org/content/109/19/7218)
+- [Rotations of the three-sphere and symmetry of the Clifford Torus](https://arxiv.org/pdf/math/9810023.pdf)
 
 ## Misc
 ### Baez
