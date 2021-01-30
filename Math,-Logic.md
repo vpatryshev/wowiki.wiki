@@ -173,6 +173,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Compositional Game Theory](https://arxiv.org/abs/1603.04641)
 - [Gert Smolka, Confluence](https://www.ps.uni-saarland.de/courses/sem-ws17/confluence.pdf) <i>We study confluence of abstract relations and an abstract λβ-calculus parameterized with a function for β-reduction</i>
 - [my other shit](https://pubmed.ncbi.nlm.nih.gov/8135051/)
+- [Dmitri Pavlov](https://dmitripavlov.org/)
 
 
 ## Formal Methods
