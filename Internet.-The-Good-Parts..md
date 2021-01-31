@@ -117,12 +117,13 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 ### DIY
 - [DIY Coffee Mug Holder Wall Mounted Rack](https://www.youtube.com/watch?v=lnqNqWyb5sc)
 
+
+
 ### Maps and stats
 - [Show My Street](http://showmystreet.com/)
 - [Tracking Coronavirus](https://bnonews.com/index.php/2020/04/the-latest-coronavirus-cases/)
 - [wordometer](https://www.worldometers.info/coronavirus/)
 - [history timeline](https://ybogdanov.github.io/history-timeline/)
-- [California hot springs](https://www.outdoorproject.com/travel/14-soak-worthy-california-hot-springs)
 - [Crime Data Map](https://cityprotect.com/map/list/agencies?toDate=2020-09-12T23:59:59.999Z&fromDate=2020-09-09T00:00:00.000Z&pageSize=2000&parentIncidentTypeIds=149,150,148,8,97,104,165,98,100,179,178,180,101,99,103,163,168,166,12,161,14,16,15&zoomLevel=5&latitude=36.18646141845831&longitude=-114.50924894784504&days=1,2,3,4,5,6,7&startHour=0&endHour=24&timezone=%2B00:00&relativeDate=custom)
 - [Your location history](https://maps.google.com/locationhistory/b/0)
 - [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
@@ -137,6 +138,10 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [weather.gov api](https://www.weather.gov/documentation/services-web-api)
 - [weathershare](https://oss.weathershare.org)
 - weather in terminal: `curl wttr.in`, [details](https://pc-freak.net/blog/check-weather-forecast-console-terminal-gnu-linux-freebsd-howto/)
+
+#### Travel
+- [Round the world flights](https://en.wikivoyage.org/wiki/Round_the_world_flights)
+- [California hot springs](https://www.outdoorproject.com/travel/14-soak-worthy-california-hot-springs)
 
 ### Linguistics
 - [правильные ударения](http://ia100.mycdn.me/image?t=0&bid=804118005028&id=804118005028&plc=WEB&tkn=%2A3YzXZJlrnwb6yNYTJ4a4oK5PQ34)
