@@ -167,6 +167,8 @@
 - [jsdos](https://js-dos.com/games/)
 - [Borland html/js test site](https://demo.borland.com/testsite/)
 - [140 chars of javascript](https://www.dwitter.net/top)
+- [Selector level 3](https://www.w3.org/TR/selectors-3/)
+- [Selector level 4](https://drafts.csswg.org/selectors-4/)
 - sounds of wind:
    ```
       var AMP = 0.5; // amplitude
