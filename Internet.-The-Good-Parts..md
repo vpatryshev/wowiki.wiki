@@ -141,6 +141,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 #### Travel
 - [Round the world flights](https://en.wikivoyage.org/wiki/Round_the_world_flights)
+- [Skyteam Round the World Planner](https://www.skyteam.com/en/round-the-world-planner)
 - [California hot springs](https://www.outdoorproject.com/travel/14-soak-worthy-california-hot-springs)
 
 ### Linguistics
