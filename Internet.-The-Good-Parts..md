@@ -235,6 +235,7 @@ includes lambda and haskell
 
 ### Social Networks and blogs
 - [plume, an aggregator](https://joinplu.me/)
+- [element](https://f-droid.org/en/packages/im.vector.app/)
 - mewe, parler, gab
 - [Facebook latest](https://www.facebook.com/?sk=h_chr)
 - [Parler](https://parler.com/auth/logout)
