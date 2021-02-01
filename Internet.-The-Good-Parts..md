@@ -90,6 +90,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Jain World](https://jainworld.com/languages/jw-in-world-languages/english/)
 - [F-Droid is an installable catalogue of FOSS (Free and Open Source Software) applications for the Android platform. ](https://www.f-droid.org/)
 - [office snapshots](https://www.officesnapshots.com/)
+- [Valve Sofware Rules of Conduct](http://media.steampowered.com/apps/valve/Valve_Handbook_LowRes.pdf)
 
 
 ### Unicode; Fonts and Characters
