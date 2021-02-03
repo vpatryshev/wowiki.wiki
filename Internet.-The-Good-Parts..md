@@ -6,6 +6,10 @@ Everything I want to keep is here.
 
 死なないで
 
+**How to add comments to your .md file (remove spaces):**
+
+[ / / ] : # (this is just a sample comment.) 
+
 
 ## Characters
 | Topic | Chars |
