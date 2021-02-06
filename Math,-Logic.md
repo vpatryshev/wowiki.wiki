@@ -149,6 +149,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 ### Wadler
   - [Theorems for free!](https://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
   - [The Girard-Reynolds Isomorphism (second edition)](http://homepages.inf.ed.ac.uk/wadler/papers/gr2/gr2.pdf)
+  - [Idioms are oblivious, arrows are meticulous, monads are promiscuous](http://homepages.inf.ed.ac.uk/wadler/papers/arrows-and-idioms/arrows-and-idioms.pdf)
 - [GRAMATICAS MATRICIALES DE GRAFOS](https://repositorio.uam.es/bitstream/handle/10486/1815/5599_perez_velasco_pedro.pdf)
 - [Hinze, Wu, Gibbons, "Conjugate Hylomorphisms"](http://www.cs.ox.ac.uk/people/nicolas.wu/papers/Hylomorphisms.pdf)
 - [Admissible numbering](https://en.wikipedia.org/wiki/Admissible_numbering#Rogers'_equivalence_theorem) Rogers' equivalence theorem shows that all acceptable programming systems are equivalent to each other in the formal sense of numbering theory.
