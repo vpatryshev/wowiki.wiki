@@ -95,6 +95,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [F-Droid is an installable catalogue of FOSS (Free and Open Source Software) applications for the Android platform. ](https://www.f-droid.org/)
 - [office snapshots](https://www.officesnapshots.com/)
 - [Valve Sofware Rules of Conduct](http://media.steampowered.com/apps/valve/Valve_Handbook_LowRes.pdf)
+- [Snow, "The Two Cultures and the Scientific Revolution](http://sciencepolicy.colorado.edu/students/envs_5110/snow_1959.pdf)
 
 
 ### Unicode; Fonts and Characters
@@ -238,6 +239,7 @@ includes lambda and haskell
 - [collection of chemistry videos](https://www.youtube.com/user/Thoisoi/videos)
 - [my movies ratings](https://docs.google.com/spreadsheets/d/1Vg3BP2BQ9kMriBWbsrMqiPfGBfjdhye42kCZB1tgJN0/edit#gid=0)
 - [В круге первом](https://youtu.be/4W-uPWb-i7g)
+- [Eastern-European movies](https://easterneuropeanmovies.com/get-membership)
 
 ### Social Networks and blogs
 - [plume, an aggregator](https://joinplu.me/)
