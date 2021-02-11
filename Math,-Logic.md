@@ -139,6 +139,9 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Flat tori in three-dimensional space and convex integration](https://www.pnas.org/content/109/19/7218)
 - [Rotations of the three-sphere and symmetry of the Clifford Torus](https://arxiv.org/pdf/math/9810023.pdf)
 
+## Automata
+  - [Krohn-Rhodes](https://en.wikipedia.org/wiki/Krohn%E2%80%93Rhodes_theory)
+
 ## Misc
 ### Baez
   - [Baez, Stay, Rosetta Stone](https://math.ucr.edu/home/baez/rosetta.pdf)
