@@ -265,6 +265,7 @@ includes lambda and haskell
   - [Зема](https://zema52.livejournal.com/)
   - [Moskowitza](https://moskovitza.livejournal.com/?skip=100)
     - Мир Колхозной Тьмы: [1](https://moskovitza.livejournal.com/64396.html), [2](https://moskovitza.livejournal.com/65221.html), [3](https://moskovitza.livejournal.com/65485.html), [4](https://moskovitza.livejournal.com/65794.html), [5](https://moskovitza.livejournal.com/66285.html), [6](https://moskovitza.livejournal.com/66545.html), [7](https://moskovitza.livejournal.com/66734.html), [8](https://moskovitza.livejournal.com/67031.html), [9](https://moskovitza.livejournal.com/67324.html), [10](https://moskovitza.livejournal.com/67413.html), [11](https://moskovitza.livejournal.com/67705.html), [12](https://moskovitza.livejournal.com/68004.html), [13](https://moskovitza.livejournal.com/68286.html), [14](https://moskovitza.livejournal.com/68578.html), [15](https://moskovitza.livejournal.com/68611.html), [16](https://moskovitza.livejournal.com/68871.html), [17](https://moskovitza.livejournal.com/69277.html)
+  - [Malka Lorenz. "Если мужик ненужный,  но хороший - я позволяю ему за меня заплатить"](https://malka-lorenz.livejournal.com/176165.html)  
    
 
 ### Misc
