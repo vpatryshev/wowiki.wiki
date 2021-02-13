@@ -224,6 +224,7 @@ includes lambda and haskell
 - [Лесь Подерв'янський, Павлік Морозов](https://sigwait.gitlab.io/les_podervyansky--plays/ch18.html)
 - [Levy-Bruhl, Primitive Mentality](https://ia601901.us.archive.org/12/items/in.ernet.dli.2015.214191/2015.214191.Primitive-Mentality_text.pdf)
 - [Анна Яблонская, Видеокамера](https://topos.ru/article/6546)
+- [Smullian, "What's the name.."](http://cs.bme.hu/~szeredi/ait/Smullyan-What-is-the-Name-of-This-Book.pdf)
 
 
 ### Movies
