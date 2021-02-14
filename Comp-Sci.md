@@ -156,7 +156,7 @@
 - [Kmett, Codensity Improvement of Free Monad](https://mail.haskell.org/pipermail/haskell-cafe/2010-January/072454.html)
 - [Voigtländer, Asymptotic Improvement of Computations over Free Monads](https://www.janis-voigtlaender.eu/Voi08d.html)
 - [Monatron](https://www.fceia.unr.edu.ar/~mauro/monatron/index.html)
-- [Winitzky's explanations (in Russian)](https://juan-gandhi.dreamwidth.org/4962221.html?thread=133104813#cmt133104813)
+- [Winitzki's explanations (in Russian)](https://juan-gandhi.dreamwidth.org/4962221.html?thread=133104813#cmt133104813)
 
 ### Java
 - [online decompilers](http://www.javadecompilers.com/)
