@@ -52,6 +52,7 @@ Everything I want to keep is here.
 - [typeless numbers addition](https://i.pinimg.com/originals/50/bc/4b/50bc4b916b5ca39e01934f748d287879.jpg)
 
 #### misc
+- [Offline QR code generator](https://addons.mozilla.org/en-US/firefox/addon/offline-qr-code-generator/?src=external-github-top)
 - [rsnapshot, a backup tool based on rsync](https://rsnapshot.org/)
 - [HTTP posters](https://github.com/bigcompany/know-your-http)
 - [diagrams](https://app.diagrams.net/)
