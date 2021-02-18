@@ -22,6 +22,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Tobias Ganzow and Lukasz Kaiser, New Algorithm for Weak Monadic Second-Order Logic on Inductive Structures](https://logic.rwth-aachen.de/~kaiser/weak_mso_composition.pdf)
 - [De Bruijn Monads](https://web.math.unifi.it/~maggesi/talks/2017-04-26-fpfm.pdf)
 - [The technical part of Godel’s proof](https://sbseminar.wordpress.com/2009/12/07/the-technical-part-of-godels-proof/)
+- [Lutz Straßburger, What is a logic, and what is a proof?](https://www.lix.polytechnique.fr/~lutz/papers/WhatLogicProof.pdf)
 
 ## Toposes
 - [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
