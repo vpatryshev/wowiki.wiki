@@ -108,7 +108,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [unicode arrow symbols](https://unicode-table.com/en/sets/arrow-symbols/)
 - [Font Awesome](https://fontawesome.com/start)
 - [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
-- [Latex chars](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
+- [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
 - [Unicode ref page](http://www.unicode.org/charts/#symbols)
 - [weird letters](http://www.unicode.org/charts/PDF/U2100.pdf)
 - [arrows](http://www.unicode.org/charts/PDF/U2100.pdf)
