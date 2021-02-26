@@ -1,5 +1,6 @@
 ## Misc
 - [радикальный перфекционизм в коде](https://habr.com/ru/post/543490/)
+- [basecamp shape up](https://basecamp.com/shapeup)
 - [Winitzki explains theorems for free](https://www.youtube.com/watch?v=nSyG5USX3-c&feature=emb_logo)
 - [Cap'n'proto data exchange protocol](https://capnproto.org/)
 - [Michael O. Church, Why “Agile” and especially Scrum are terrible](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/)
