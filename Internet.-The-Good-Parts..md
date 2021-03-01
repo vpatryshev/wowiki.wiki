@@ -228,6 +228,7 @@ includes lambda and haskell
 - [Levy-Bruhl, Primitive Mentality](https://ia601901.us.archive.org/12/items/in.ernet.dli.2015.214191/2015.214191.Primitive-Mentality_text.pdf)
 - [Анна Яблонская, Видеокамера](https://topos.ru/article/6546)
 - [Smullian, "What's the name.."](http://cs.bme.hu/~szeredi/ait/Smullyan-What-is-the-Name-of-This-Book.pdf)
+- [How Polish Mathematicians Deciphered the Enigma](https://drive.google.com/file/d/0BwRrcixvqFQgVnYxSjZtdnJDcm8/view)
 
 
 ### Movies
