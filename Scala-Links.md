@@ -61,6 +61,7 @@
 - [list of scala magic functions](https://stackoverflow.com/questions/1483212/list-of-scalas-magic-functions)
 
 ## misc
+- [simplify via implicits, my gist](https://gist.github.com/vpatryshev/dfdee1b6b0813c8bed5b0917df732e8c)
 - [InnerProduct.com](https://www.inner-product.com/posts/)
 - [Essential Effects book](https://essentialeffects.dev)
 - ##### Scala Mad, Tagless Final
