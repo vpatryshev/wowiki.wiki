@@ -229,6 +229,7 @@ includes lambda and haskell
 - [Анна Яблонская, Видеокамера](https://topos.ru/article/6546)
 - [Smullian, "What's the name.."](http://cs.bme.hu/~szeredi/ait/Smullyan-What-is-the-Name-of-This-Book.pdf)
 - [How Polish Mathematicians Deciphered the Enigma](https://drive.google.com/file/d/0BwRrcixvqFQgVnYxSjZtdnJDcm8/view)
+- [Из жизни евреев в СССР](https://www.berkovich-zametki.com/2017/Zametki/Nomer2_3/Fajn1.php)
 
 
 ### Movies
