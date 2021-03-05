@@ -58,11 +58,14 @@
 - [Computational Geometry Algorithms Library](https://www.cgal.org/)
 - [10k worst passwords](https://github.com/danielmiessler/SecLists/tree/master/Passwords)
 
-- ## File Formats
+## File Formats
 - [Matroska file format](https://en.wikipedia.org/wiki/Matroska)
 - [ASN.1](https://en.wikipedia.org/wiki/ASN.1)
 - [EBML](https://en.wikipedia.org/wiki/Extensible_Binary_Meta_Language)
 
+
+## Http, Html
+- [Http 700 RFC](https://github.com/joho/7XX-rfc)
 
 ## Lambda calculus
 - [online lambda reducer](http://www.itu.dk/people/sestoft/lamreduce/lamframes.html)
