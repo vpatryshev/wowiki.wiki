@@ -85,6 +85,9 @@
 - [Dummy app for Android](https://github.com/makingthematrix/scala_android_dummyapp)
 - [Greg Meredith, Agents and Agency on the Internets](https://github.com/leithaus/SpecialK/blob/master/docs/presentations/Agents%20and%20agency%20in%20the%20Internet.pdf?raw=true)
 
+# SBT
+- [project templates](https://www.scala-sbt.org/1.x/docs/sbt-new-and-Templates.html)
+
 
 # Snippets
 ```
