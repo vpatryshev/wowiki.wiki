@@ -156,6 +156,7 @@
 - [Jens Gustedt, Modern C](https://modernc.gforge.inria.fr/)
 - [cpp.sh](cpp.sh)
 - [compiler exlorer (Godbolt)](https://godbolt.org/)
+- [Semi-Automated Reasoning About Non-Determinism in C Expressions](https://cs.ru.nl/~dfrumin/wpc/iris-c-monad.pdf)
 
 ### Haskell
 - [Kmett, Codensity Improvement of Free Monad](https://mail.haskell.org/pipermail/haskell-cafe/2010-January/072454.html)
