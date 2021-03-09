@@ -62,6 +62,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Kripke–Platek set theory](https://en.wikipedia.org/wiki/Kripke%E2%80%93Platek_set_theory)
 - [Algebraic Set Theory](http://www.phil.cmu.edu/projects/ast/)
 - [Set Theory for Computer Science](https://www.cl.cam.ac.uk/~gw104/STfCS2010.pdf)
+- [Pocket Set Theory](https://en.wikipedia.org/wiki/Pocket_set_theory)
 ### Michael A. Shulman
    - [Comparing Material and Structural Set Theories](https://arxiv.org/pdf/1808.05204.pdf)
    - [From Set Theory to Type Theory](https://golem.ph.utexas.edu/category/2013/01/from_set_theory_to_type_theory.html)
