@@ -112,6 +112,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Adámek, Fixed Points of Functors](https://www.coalg.org/cmcs16/adamek.pdf)
 - [strong monads in cartesian-closed categories are applicative functors](https://juan-gandhi.dreamwidth.org/1833413.html)
 - [Giri monad](https://ncatlab.org/nlab/show/Giry+monad)
+- [Niles Johnson, Donald Yau, 2-Dimensional Categories](https://arxiv.org/abs/2002.06055)
 
 ## Type Theory
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
