@@ -135,6 +135,7 @@
 - [Savich' theorem (space complexity, DS vs NDS)](https://en.wikipedia.org/wiki/Savitch%27s_theorem)
 - [How to choose colour](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
 - [Bryan Ford, Packrat Parsing: a Practical Linear-Time Algorithm with Backtracking](https://pdos.csail.mit.edu/~baford/packrat/thesis/thesis.pdf)
+- [Solving the mystery behind Abstract Algorithm’s magical optimizations](https://medium.com/@maiavictor/solving-the-mystery-behind-abstract-algorithms-magical-optimizations-144225164b07), [project on github](https://github.com/maiavictor/abstract-algorithm)
 
 ### Sort
 - [SmoothSort](https://en.wikipedia.org/wiki/Smoothsort), [имплементация](https://thedeemon.livejournal.com/43344.html)
