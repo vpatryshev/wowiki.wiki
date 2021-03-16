@@ -52,6 +52,8 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Nortström, Petersson, Smith, Programming in Martin-Löf's Type Theory](https://intuitionistic.files.wordpress.com/2010/07/nordstrom-et-al-programming.pdf)
 - [D.Scott, Domains for Denotational Semantics](https://www.researchgate.net/publication/220897586_Domains_for_Denotational_Semantics)
 - [Is there a known natural model of Peano Arithmetic where Goodstein's theorem fails?](https://mathoverflow.net/questions/37329/is-there-a-known-natural-model-of-peano-arithmetic-where-goodsteins-theorem-fai)
+- [Geometric Model Theory](http://www.emis.de/journals/DMJDMV/xvol-icm/00/Hrushovski.MAN.ps.gz)
+- [Model Theory and Category Theory](https://dialinf.wordpress.com/2008/07/29/model-theory-and-category-theory/)
 
 ## Sets
 - [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
