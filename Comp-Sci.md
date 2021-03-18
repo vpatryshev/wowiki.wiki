@@ -1,4 +1,5 @@
 ## Misc
+- [vit-r. Язык Agile](https://vit-r.dreamwidth.org/1119501.html)
 - [радикальный перфекционизм в коде](https://habr.com/ru/post/543490/)
 - [basecamp shape up](https://basecamp.com/shapeup)
 - [Winitzki explains theorems for free](https://www.youtube.com/watch?v=nSyG5USX3-c&feature=emb_logo)
