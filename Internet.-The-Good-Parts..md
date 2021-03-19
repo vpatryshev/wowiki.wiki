@@ -182,6 +182,7 @@ includes lambda and haskell
 
 ### Books, Art, Литература, искусство
 - [search in books](https://b-ok.cc/fulltext/)
+- [bookfi, the largest book library](http://en.bookfi.net/)
 - <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
 - <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
 - [Free Books Sifter](https://www.freebooksifter.com/)
