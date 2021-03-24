@@ -231,7 +231,10 @@
 - [scalapy](github.com/shadaj/scalapy)
 
 ### R
-- [Intro to R](https://cran.r-project.org/doc/manuals/R-intro.pdf), [R dev tools](https://github.com/mattdowle/devtools)
+- [Intro to R](https://cran.r-project.org/doc/manuals/R-intro.pdf), [R dev tools](https://github.com/mattdowle/devtools)er i
+
+### Racket
+- [fast interpreter in 90 lines](https://thedeemon.dreamwidth.org/141859.html)
 
 ### Rust
 - [The Rust Programming Language](https://doc.rust-lang.org/book/)
