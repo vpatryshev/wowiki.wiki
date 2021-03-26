@@ -58,6 +58,7 @@
 - [How to Extract Exif Data From a JPEG Photo Using Java](http://www.whycouch.com/2016/07/java-how-to-extract-exif-data-from-jpeg.html)
 - [Computational Geometry Algorithms Library](https://www.cgal.org/)
 - [10k worst passwords](https://github.com/danielmiessler/SecLists/tree/master/Passwords)
+- [James Ward](https://github.com/jamesward)
 
 ## File Formats
 - [Matroska file format](https://en.wikipedia.org/wiki/Matroska)
