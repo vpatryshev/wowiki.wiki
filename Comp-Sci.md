@@ -43,6 +43,8 @@
 - [Parallel programming (unc.edu)](https://www.cs.unc.edu/~prins/Classes/633/)
 - [sdkman](https://sdkman.io/install)
 - [MSFT "off" button](http://moishelettvin.blogspot.com/2006/11/windows-shutdown-crapfest.html)
+- [Tonsky on emoji](https://tonsky.me/blog/emoji/)
+
 
 ## General
 - [Top 24 Programming Errors](https://www.sans.org/top25-software-errors/)
