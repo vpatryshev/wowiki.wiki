@@ -176,6 +176,7 @@
 ### Java
 - [online decompilers](http://www.javadecompilers.com/)
 - [good practices in Java 6 (my slides)](http://tinyurl.com/goodjava6)
+- [skija graphics](https://github.com/jetbrains/skija)
 
 ### Javascript
 - [SICP JS](https://source-academy.github.io/sicp/)
