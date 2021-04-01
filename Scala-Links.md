@@ -84,6 +84,8 @@
 - [R.Shevchenko, Scala Gopher](https://www.slideshare.net/rssh1/scala-gopher2014)
 - [Dummy app for Android](https://github.com/makingthematrix/scala_android_dummyapp)
 - [Greg Meredith, Agents and Agency on the Internets](https://github.com/leithaus/SpecialK/blob/master/docs/presentations/Agents%20and%20agency%20in%20the%20Internet.pdf?raw=true)
+- [A Scala DSL for Rust code generation](https://chschulte.github.io/teaching/theses/TRITA-ICT-EX-2018:171.pdf)
+
 
 # SBT
 - [project templates](https://www.scala-sbt.org/1.x/docs/sbt-new-and-Templates.html)
