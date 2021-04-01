@@ -266,6 +266,8 @@
 - [Reducing tail latencies with automatic cooperative task yielding](https://tokio.rs/blog/2020-04-preemption)
 - [idiomatic monads in Rust](https://varkor.github.io/blog/2019/03/28/idiomatic-monads-in-rust.html)
 - [Rust online playground](http://play.rust-lang.org/)
+- [Monads and GATs in nightly Rust](https://www.fpcomplete.com/blog/monads-gats-nightly-rust/)
+- [A Scala DSL for Rust code generation](https://chschulte.github.io/teaching/theses/TRITA-ICT-EX-2018:171.pdf)
 
 ### Salesforce Apex
 - [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
