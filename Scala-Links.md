@@ -59,6 +59,7 @@
 - [Functions passing](https://infoscience.epfl.ch/record/205822/files/f-p.pdf)
 - [Hidden features of Scala](https://stackoverflow.com/questions/1025181/hidden-features-of-scala)
 - [list of scala magic functions](https://stackoverflow.com/questions/1483212/list-of-scalas-magic-functions)
+- [Implicits in Scala 3](https://www.youtube.com/watch?v=LpvnBgxzE9k&feature=emb_logo)
 
 ## misc
 - [simplify via implicits, my gist](https://gist.github.com/vpatryshev/dfdee1b6b0813c8bed5b0917df732e8c)
