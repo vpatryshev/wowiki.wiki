@@ -44,6 +44,7 @@
 - [sdkman](https://sdkman.io/install)
 - [MSFT "off" button](http://moishelettvin.blogspot.com/2006/11/windows-shutdown-crapfest.html)
 - [Tonsky on emoji](https://tonsky.me/blog/emoji/)
+- [Adjoint Reactive UI](https://arxiv.org/abs/2010.12338) - Kripke–Joyal presheaf semantics
 
 
 ## General
