@@ -43,6 +43,7 @@
 - [Scala Types are objects of Cartesian Closed Category](https://gist.github.com/zraffer/dee6aad36dc54f60fca005b2410239fb)
 - [Martin Odersky, Guillaume Martres, Dmitry Petrashko, Implementing Higher-Kinded Types in Dotty](http://guillaume.martres.me/publications/dotty-hk.pdf)
 - [Builder Pattern in Scala with Phantom Types](https://medium.com/@maximilianofelice/builder-pattern-in-scala-with-phantom-types-3e29a167e863)
+- [Cache is a product of stream and time](https://juan-gandhi.dreamwidth.org/3537900.html)
 
 ## cats
 - [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
