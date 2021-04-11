@@ -100,6 +100,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [коми кыв йылысь](https://kv.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B8_%D0%BA%D1%8B%D0%B2)
 - [Интервью с Керенским, ютьюб](https://www.youtube.com/watch?v=EDCT5BnJVzg)
 - [Tools store](https://www.harryepstein.com/)
+- [robots dancing](https://youtu.be/YmbyIqRjocY)
 
 
 ### Unicode; Fonts and Characters
