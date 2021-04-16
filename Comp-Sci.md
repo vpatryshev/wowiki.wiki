@@ -1,4 +1,5 @@
 ## Misc
+- [using netcat and named pipes to build tcp proxy](https://notes.tweakblogs.net/blog/7955/using-netcat-to-build-a-simple-tcp-proxy-in-linux.html)
 - [vit-r. Язык Agile](https://vit-r.dreamwidth.org/1119501.html)
 - [радикальный перфекционизм в коде](https://habr.com/ru/post/543490/)
 - [basecamp shape up](https://basecamp.com/shapeup)
