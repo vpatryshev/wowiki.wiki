@@ -75,6 +75,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [The 8000th Busy Beaver number eludes ZF set theory](https://www.scottaaronson.com/blog/?p=2725)
 
 ## Categories
+- [Joseph Goguen, Tossing the Algebraic Flowers Down the Great Divide](http://cseweb.ucsd.edu/~goguen/pps/tcs97.pdf)
 - [Riehl, Categories in Context](https://math.jhu.edu/~eriehl/context.pdf)
 - [Riehl, ∞-categories for undergraduates](https://www.youtube.com/watch?v=A6hXn6QCu0k&t=2s)
 - [François Métayer, Fixed points of functors](https://www.irif.fr/~metayer/PDF/fix.pdf)
