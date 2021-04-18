@@ -188,6 +188,7 @@ includes lambda and haskell
 - <a href="https://www.lulu.com/en/ca/shop/vlad-patryshev/to-the-north/paperback/product-17km4jnv.html">На Север</a>
 - <a href="https://www.lulu.com/en/ie/shop/vlad-patryshev/to-the-east/paperback/product-1dy574p6.html">На Восток</a>
 - [Free Books Sifter](https://www.freebooksifter.com/)
+- [Илличевский, "УЗКОЕ НЕБО, ШИРОКАЯ РЕКА"](https://www.ilichevsky.com/post/%D1%83%D0%B7%D0%BA%D0%BE%D0%B5-%D0%BD%D0%B5%D0%B1%D0%BE-%D1%88%D0%B8%D1%80%D0%BE%D0%BA%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%B0-%D0%BF%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D1%8C)
 - [Наринэ Абгарян, "С неба упали три яблока"](http://loveread.ec/contents.php?id=45980)
 - [Ремарк, Триумфальная Арка](http://www.eunet.lv/library/win/INPROZ/REMARK/triumf.txt)
 - [Чуковский, "Илья Репин"](http://www.chukfamily.ru/kornei/prosa/knigi/sovremenniki/ilya-repin)
