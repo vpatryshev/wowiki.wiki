@@ -6,7 +6,7 @@
 - []()
 - []()
 
-## Categories for Noops
+## Categories for Noobs
 - [2016. Part 1](http://tinyurl.com/coen260-16-f)
 - [2017. Part 2](http://tinyurl.com/categories-2)
 
@@ -60,22 +60,12 @@
 - []()
 - []()
 
-## Software Architecture (COEN 386)
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-
-## FP in JavaScript (COEN 287)
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+## FP in JavaScript (COEN 261)
+- [1. Intro](https://tinyurl.com/coen261-1)
+- [2. Subset of JavaScript](https://tinyurl.com/coen261-2)
+- [3. Functions. Recursion.](https://tinyurl.com/coen261-3)
+- [4. Higher-Order Functions](https://tinyurl.com/coen261-4)
+- [5. Building Abstractions with Data](https://tinyurl.com/coen261-5)
+- [6. Functional Data Structures](https://tinyurl.com/coen261-6)
+- [7. Dispatch Table. Finger Trees](https://tinyurl.com/coen261-7)
+- [8. Streams](https://tinyurl.com/coen261-8)
