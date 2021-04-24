@@ -75,4 +75,7 @@
 
 # Old Stuff
 ## HealthExpense
-- [Our Common Scala Library (2016)](https://docs.google.com/presentation/d/1KatXgXwucsqh5OmIXEe_pZmcGuRhrPb46RysOMVB_ZE/edit#slide=id.p)
+- [Our Common Scala Library (2016)](https://docs.google.com/presentation/d/1KatXgXwucsqh5OmIXEe_pZmcGuRhrPb46RysOMVB_ZE/edit?usp=sharing)
+- [HealthExpense Architecture (2016)](https://docs.google.com/presentation/d/12W_Cn_2ak__jtZSWgWRw2jodllOZWqcUXCcDPwIESwo/edit?usp=sharing)
+- [Parsers (2015)](https://docs.google.com/presentation/d/1WMjResrpPjsIjBxdyQSr8BjjMBsktaVeXq73SbPoco4/edit?usp=sharing)
+- [How Parsers Work (2014)](https://docs.google.com/presentation/d/1PkOTrbyfgyQCnqnqiXhWold6RGKr3BCWxjrsi1t7aZ8/edit?usp=sharing)
