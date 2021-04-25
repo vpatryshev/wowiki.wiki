@@ -170,6 +170,9 @@
 ### Forth
 - [Sector Forth](https://github.com/cesarblum/sectorforth)
 
+### Gleam
+- [FAQ](https://gleam.run/frequently-asked-questions/)
+
 ### Haskell
 - [Kmett, Codensity Improvement of Free Monad](https://mail.haskell.org/pipermail/haskell-cafe/2010-January/072454.html)
 - [Voigtländer, Asymptotic Improvement of Computations over Free Monads](https://www.janis-voigtlaender.eu/Voi08d.html)
