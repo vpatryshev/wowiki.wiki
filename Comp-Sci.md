@@ -88,6 +88,7 @@
 - [Gradual Type Theory](https://arxiv.org/pdf/1811.02440.pdf)
 
 ## FP
+- [Course of Advanced Functional Programming (youtube)](https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc)
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
 - [J. de Goes, Glossary of FP](https://degoes.net/articles/fp-glossary)
 - [Kiselyov etc, Extended Effects](https://legacy.cs.indiana.edu/~sabry/papers/exteff.pdf)
