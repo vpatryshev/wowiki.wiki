@@ -30,6 +30,7 @@ Everything I want to keep is here.
 
 ### Internets
 #### Services
+- [Lucille Ball's gifs](https://tenor.com/search/lucille-ball-gifs)
 - [web archive](https://web.archive.org/)
 - [radiogarden](http://radio.garden)
 - [сделать все хорошо](http://button.dekel.ru/)
