@@ -51,8 +51,10 @@ Everything I want to keep is here.
 - [iUniverse, publishers](https://www.iuniverse.com/en)
 - [Jupiter and moons](https://shallowsky.com/jupiter/)
 - [typeless numbers addition](https://i.pinimg.com/originals/50/bc/4b/50bc4b916b5ca39e01934f748d287879.jpg)
+- [ublacklist - filters search outputs in your browser](https://github.com/iorate/uBlacklist)
 
 #### misc
+- [wiki for arts, media and humanities](http://monoskop.org/Monoskop)
 - [Biochemical Pathways](http://biochemical-pathways.com/#/map/1)
 - [Offline QR code generator](https://addons.mozilla.org/en-US/firefox/addon/offline-qr-code-generator/?src=external-github-top)
 - [rsnapshot, a backup tool based on rsync](https://rsnapshot.org/)
