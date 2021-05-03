@@ -19,6 +19,7 @@
 - [Functors, Monads, etc in Scala](http://tinyurl.com/functorsinscala)
 - [2009. Small Categories, Scala Implementation](https://docs.google.com/presentation/d/1KY7z2HJNxfyZILE8XJBs5Dd_9kEXr-9fc8TW_GhH8gw/edit#slide=id.i0)
 - [Solutions for collections variance (text)](https://docs.google.com/document/d/1sC42GKY7WvztXzgWPGDqFukZ0smZFmNnQksD_lJzm20/edit#heading=h.vretnjiclmxc)
+- [Scala2 to Scala3](https://tinyurl.com/scala2to3)
 
 # Java
 - [Untangle Your Threads](https://docs.google.com/presentation/d/1iYatilXRoWaRrda7rtuYSF7GMkDdpG26eG9C91D7Y4c/edit#slide=id.i0)
