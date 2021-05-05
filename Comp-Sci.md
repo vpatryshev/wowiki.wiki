@@ -316,6 +316,7 @@
 - [VSCode tricks](https://dzone.com/articles/10-tricks-every-developer-should-know-in-visual-st)
 
 ## AI, ML
+- [Yuri Manin, Matilde Marcolli, Homotopy Theoretic and Categorical Models of Neural Information Networks](https://arxiv.org/abs/2006.15136)
 - [Erik Meijer, Gradient Descent](https://www.youtube.com/watch?v=13eYMhuvmXE)
 - [ncatlab, Day Convolution](https://ncatlab.org/nlab/show/Day+convolution)
 - [Joscha Bach: Artificial Consciousness and the Nature of Reality](https://www.youtube.com/watch?v=P-2P3MSZrBM&feature=youtu.be)
