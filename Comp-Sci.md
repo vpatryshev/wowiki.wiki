@@ -187,6 +187,7 @@
 - [skija graphics](https://github.com/jetbrains/skija)
 
 ### Javascript
+- [Unix and C++ in your browser](https://browsix.org/)
 - [SICP JS](https://source-academy.github.io/sicp/)
 - [JavaScript Promises: An introduction](https://web.dev/promises/)
 - [Using XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)
