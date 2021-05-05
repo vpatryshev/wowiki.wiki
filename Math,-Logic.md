@@ -126,6 +126,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [HoTT, A Formalized Interpreter](https://homotopytypetheory.org/2014/08/19/a-formalized-interpreter/)
 - [Course of HOTT](http://www.cs.cmu.edu/~rwh/courses/hott/)
 - [Just Kidding: Understanding Identity Elimination in Homotopy Type Theory](https://homotopytypetheory.org/2011/04/10/just-kidding-understanding-identity-elimination-in-homotopy-type-theory/)
+- [Yuri Manin, Matilde Marcolli, Homotopy Theoretic and Categorical Models of Neural Information Networks](https://arxiv.org/abs/2006.15136)
 
 ## General Math
 - [Patryshev, brief course in modern math](https://gumroad.com/l/lcbk02)
