@@ -87,6 +87,7 @@
 - [Nortström, Petersson, Smith, Programming in Martin-Löf's Type Theory](https://intuitionistic.files.wordpress.com/2010/07/nordstrom-et-al-programming.pdf)
 - [Gradual Type Theory](https://arxiv.org/pdf/1811.02440.pdf)
 - [Diehl, Firsov, Stump, Generic Zero-Cost Reuse for Dependent Types](https://arxiv.org/pdf/1803.08150.pdf)
+- [GADTs, Functoriality, Parametricity: Pick Two - Patricia Johann, Enrico Ghiorzi, Daniel Jeffries](https://arxiv.org/abs/2105.03389)
 
 ## FP
 - [Course of Advanced Functional Programming (youtube)](https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc)
