@@ -240,6 +240,7 @@ includes lambda and haskell
 - [How Polish Mathematicians Deciphered the Enigma](https://drive.google.com/file/d/0BwRrcixvqFQgVnYxSjZtdnJDcm8/view)
 - [Из жизни евреев в СССР](https://www.berkovich-zametki.com/2017/Zametki/Nomer2_3/Fajn1.php)
 - [digiteca project](https://vsenauka.ru/knigi/besplatnyie-knigi.html) - бесплатные книги
+- [Роберт Робинсон. Чёрный о красных: 44 года в Советском Союзе](https://www.litmir.me/br/?b=555797&p=1)
 
 
 ### Movies
