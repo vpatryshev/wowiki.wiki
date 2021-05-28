@@ -104,6 +104,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Joachim Kock, Notes on Polynomial Functors](http://mat.uab.cat/~kock/cat/polynomial.pdf)
 - [A Type-Theoretical Definition of Weak ω-Categories](http://www.lix.polytechnique.fr/Labo/Samuel.Mimram/docs/mimram_catt.pdf)
 - [M.Stay, Category Theory in JavaScript](https://jscategory.wordpress.com/)
+- [C.Williams, M.Stay, Native Type Theory](https://arxiv.org/pdf/2102.04672.pdf)
 - [Chasing diagrams in cryptography](https://arxiv.org/pdf/1401.6488.pdf)
 - [Steven Lack, On the monadicity of finitary monads](https://www.sciencedirect.com/science/article/pii/S0022404999000195?via%3Dihub) - that's about when a free monad may exist for a functor
 - [Finster, Reutter, A Type Theory for Strictly Unital ∞-Categories](https://www.youtube.com/watch?v=TSCggv_YE7M&feature=share)
