@@ -242,6 +242,31 @@ includes lambda and haskell
 - [digiteca project](https://vsenauka.ru/knigi/besplatnyie-knigi.html) - бесплатные книги
 - Black on Red : my 44 years inside the Soviet Union : an autobiography by black American: [English](https://archive.org/details/blackonredmy44ye00robi), [русский перевод](https://www.litmir.me/br/?b=555797&p=1)
 
+### Music
+- [Beethoven, 32 sonatas, M.Grinberg](https://www.youtube.com/watch?v=-cwnJ4F8TtQ&list=PLnBPlUJ5Pxguho3aL_4tNxUB1-f4MhavP&index=32)
+
+#### Скрябин (со слов С.Виницкого)
+Есть два разныхъ Скрябина - раннiй и позднiй. Раннiй это такой шопено-образный романтикъ конца 19 вѣка. Первая, вторая симфонiи, фортепiанный концертъ, мазурки и этюды какъ у Шопена, и т.д.
+
+Линки на симфонии я уже давалъ, вотъ навскидку еще кое-что -
+
+https://www.youtube.com/watch?v=JF6j6I7tsaM
+https://www.youtube.com/watch?v=F734PyD3NAw
+https://www.youtube.com/watch?v=i39dyE2bXbo
+https://www.youtube.com/watch?v=kUGvRzTW2ME
+
+Позднiй Скрябинъ звучитъ почти какъ Прокофьевъ, это нѣчто сильно диссонансное и далеко ушедшее отъ стандартной гармонiи 19 вѣка.
+
+https://www.youtube.com/watch?v=1CtmdgxtMHs
+https://www.youtube.com/watch?v=Xka1fq_42fo
+https://www.youtube.com/watch?v=RN9g_K6zzdw
+https://www.youtube.com/watch?v=xvOsH7jw8Zw
+
+Интересно то, что былъ и короткiй переходный перiодъ, когда Скрябинъ постепенно разрабатывалъ свой новый музыкальный языкъ. Поэтому можно изучить и понять, почему позднiй стиль сталъ такимъ. Можно прослушать сонаты отъ 1 до 10 и разобраться. Вотъ пьесы "переходнаго перiода". Это звучитъ иногда похоже на джазъ.
+https://www.youtube.com/watch?v=E_EYeRbVXBU
+https://www.youtube.com/watch?v=B_CZhsTEj1o
+
+
 
 
 ### Movies
