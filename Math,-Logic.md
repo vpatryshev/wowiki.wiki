@@ -151,6 +151,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [VOEVODSKY’S UNACHIEVED PROJECT](https://arxiv.org/pdf/2012.01150.pdf)
 - [Flat tori in three-dimensional space and convex integration](https://www.pnas.org/content/109/19/7218)
 - [Rotations of the three-sphere and symmetry of the Clifford Torus](https://arxiv.org/pdf/math/9810023.pdf)
+- [И. М. Гельфанд, З. Я. Шапиро, Представления группы вращений трёхмерного пространства и их применения](http://www.mathnet.ru/links/d3717d926bfe5f88d6ce7c252c2464ea/rm8282.pdf)
 
 ## Automata
   - [Krohn-Rhodes](https://en.wikipedia.org/wiki/Krohn%E2%80%93Rhodes_theory)
