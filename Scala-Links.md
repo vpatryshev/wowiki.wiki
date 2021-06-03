@@ -87,6 +87,7 @@
 - [Dummy app for Android](https://github.com/makingthematrix/scala_android_dummyapp)
 - [Greg Meredith, Agents and Agency on the Internets](https://github.com/leithaus/SpecialK/blob/master/docs/presentations/Agents%20and%20agency%20in%20the%20Internet.pdf?raw=true)
 - [A Scala DSL for Rust code generation](https://chschulte.github.io/teaching/theses/TRITA-ICT-EX-2018:171.pdf)
+- [Free: back with a vengeance by Régis Kuckaertz (free profunctors)](https://www.youtube.com/watch?v=2yRtxYbV1h4)
 
 
 # SBT
