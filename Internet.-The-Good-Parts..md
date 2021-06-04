@@ -242,6 +242,7 @@ includes lambda and haskell
 - [digiteca project](https://vsenauka.ru/knigi/besplatnyie-knigi.html) - бесплатные книги
 - Black on Red : my 44 years inside the Soviet Union : an autobiography by black American: [English](https://archive.org/details/blackonredmy44ye00robi), [русский перевод](https://www.litmir.me/br/?b=555797&p=1)
 - [Можейко, 1185](https://www.litres.ru/igor-mozheyko/1185-god/chitat-onlayn/)
+- [Кибиров о Логосе](https://math-mommy.dreamwidth.org/5844.html)
 
 ### Music
 - [Beethoven, 32 sonatas, M.Grinberg](https://www.youtube.com/watch?v=-cwnJ4F8TtQ&list=PLnBPlUJ5Pxguho3aL_4tNxUB1-f4MhavP&index=32)
