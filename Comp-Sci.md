@@ -293,6 +293,9 @@
 - [historical OS collection](https://winworldpc.com/library/operating-systems)
 - [retroBSD, github](https://github.com/RetroBSD/retrobsd-early)
 
+### NIX
+- [Nix as a Homebrew replacement](https://www.youtube.com/watch?v=NYyImy-lqaA&t=1s)
+
 ### unix
 - ncdu
 - man ascii
@@ -305,7 +308,6 @@
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
 - [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
 - [J.Carlson, Embedded Linux](https://jaycarlson.net/embedded-linux/)
-
 - [habr, приемчики](https://habr.com/ru/post/221273/)
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
 - [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
