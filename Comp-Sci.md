@@ -47,6 +47,8 @@
 - [Tonsky on emoji](https://tonsky.me/blog/emoji/)
 - [Adjoint Reactive UI](https://arxiv.org/abs/2010.12338) - Kripke–Joyal presheaf semantics
 - [Semantic Domain blog](https://semantic-domain.blogspot.com/)
+- [DAML: Build full-stack, distributed applications for DLT, Blockchain, or databases in days.](https://daml.com/)
+- [How This Presentation (github)](https://github.com/markus1189/how-this-presentation)
 
 
 ## General
