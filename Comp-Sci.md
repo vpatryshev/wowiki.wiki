@@ -367,6 +367,11 @@
 ### Hardware
 - [FPP ref sheet from Intel](https://software.intel.com/sites/default/files/managed/ae/01/floating-point-reference-sheet.pdf)
 
+### Convey's Life
+- [implementation of Life in Life](https://www.youtube.com/watch?v=xP5-iIeKXE8), [description](https://www.conwaylife.com/w/index.php?title=OTCA_metapixel), [library used](http://golly.sourceforge.net/)
+- [Logical elements](https://www.nicolasloizeau.com/gol-computer)
+- [Tetris](https://codegolf.stackexchange.com/questions/11880/build-a-working-game-of-tetris-in-conways-game-of-life)
+
 ## My Presentations
 - [LA functional](http://tinyurl.com/lafunctional)
 - [Finger trees in JS](https://observablehq.com/@vpatryshev/finger-trees-in-js)
