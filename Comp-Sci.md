@@ -169,6 +169,9 @@
 ### Agda
 - [рекурсия (статья на хабре)](https://habr.com/ru/post/521100/)
 
+### APL
+- [getting started with APL](https://www.sacrideo.us/getting-started-with-apl/)
+
 ### C
 - [Jens Gustedt, Modern C](https://modernc.gforge.inria.fr/)
 - [cpp.sh](cpp.sh)
