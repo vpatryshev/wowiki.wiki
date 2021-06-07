@@ -114,6 +114,7 @@
 - [Neural Networks, Types, and Functional Programming](http://colah.github.io/posts/2015-09-NN-Types-FP/)
 - [Leinster, Where Do Monads Come From](https://golem.ph.utexas.edu/category/2012/09/where_do_monads_come_from.html#c042100)
 - [Tony Morris, Flip-Cons (youtube)](https://www.youtube.com/watch?v=GPwtT31zKRY)
+- [Tony Morris, Zippers](https://github.com/system-f/zippers)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
