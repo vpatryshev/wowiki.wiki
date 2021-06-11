@@ -44,6 +44,7 @@
 - [Martin Odersky, Guillaume Martres, Dmitry Petrashko, Implementing Higher-Kinded Types in Dotty](http://guillaume.martres.me/publications/dotty-hk.pdf)
 - [Builder Pattern in Scala with Phantom Types](https://medium.com/@maximilianofelice/builder-pattern-in-scala-with-phantom-types-3e29a167e863)
 - [Cache is a product of stream and time](https://juan-gandhi.dreamwidth.org/3537900.html)
+- [Opaque Types to Infinity](http://is.gd/OpaqueTypesInfinity)
 
 ## cats
 - [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
@@ -88,6 +89,7 @@
 - [Greg Meredith, Agents and Agency on the Internets](https://github.com/leithaus/SpecialK/blob/master/docs/presentations/Agents%20and%20agency%20in%20the%20Internet.pdf?raw=true)
 - [A Scala DSL for Rust code generation](https://chschulte.github.io/teaching/theses/TRITA-ICT-EX-2018:171.pdf)
 - [Free: back with a vengeance by Régis Kuckaertz (free profunctors)](https://www.youtube.com/watch?v=2yRtxYbV1h4)
+- [Aux Pattern Evolution](http://www.vlachjosef.com/aux-pattern-evolution/)
 
 
 # SBT
