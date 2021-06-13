@@ -105,6 +105,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Интервью с Керенским, ютьюб](https://www.youtube.com/watch?v=EDCT5BnJVzg)
 - [Tools store](https://www.harryepstein.com/)
 - [robots dancing](https://youtu.be/YmbyIqRjocY)
+- [Feynman's lectures on quantum physics](https://feynmanlectures.caltech.edu/III_toc.html)
 
 
 ### Unicode; Fonts and Characters
