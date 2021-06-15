@@ -106,6 +106,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Tools store](https://www.harryepstein.com/)
 - [robots dancing](https://youtu.be/YmbyIqRjocY)
 - [Feynman's lectures on quantum physics](https://feynmanlectures.caltech.edu/III_toc.html)
+- [every country's most popular beer](https://vinepair.com/features/external/beer-world-map-3000-full-web.jpg)
 
 
 ### Unicode; Fonts and Characters
