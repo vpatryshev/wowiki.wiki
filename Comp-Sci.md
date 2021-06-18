@@ -289,6 +289,7 @@
 - [Monads and GATs in nightly Rust](https://www.fpcomplete.com/blog/monads-gats-nightly-rust/)
 - [A Scala DSL for Rust code generation](https://chschulte.github.io/teaching/theses/TRITA-ICT-EX-2018:171.pdf)
 - [Scala programmer's view of Rust](https://beachape.com/blog/2017/05/24/rust-from-scala/)
+- [Writing Compiler in Rust](https://thume.ca/2019/04/18/writing-a-compiler-in-rust/)
 
 ### Salesforce Apex
 - [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
