@@ -23,6 +23,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [De Bruijn Monads](https://web.math.unifi.it/~maggesi/talks/2017-04-26-fpfm.pdf)
 - [The technical part of Godel’s proof](https://sbseminar.wordpress.com/2009/12/07/the-technical-part-of-godels-proof/)
 - [Lutz Straßburger, What is a logic, and what is a proof?](https://www.lix.polytechnique.fr/~lutz/papers/WhatLogicProof.pdf)
+- [Jacobs, Categorical Logic and Type Theory (pdf)](https://people.mpi-sws.org/~dreyer/courses/catlogic/jacobs.pdf)
 
 ## Toposes
 - [Topos Colloquium online](https://topos.site/topos-colloquium/)
