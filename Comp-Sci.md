@@ -67,6 +67,7 @@
 - [Computational Geometry Algorithms Library](https://www.cgal.org/)
 - [10k worst passwords](https://github.com/danielmiessler/SecLists/tree/master/Passwords)
 - [James Ward](https://github.com/jamesward)
+- [FNV hash algorithm](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function)
 
 ## File Formats
 - [Matroska file format](https://en.wikipedia.org/wiki/Matroska)
