@@ -92,6 +92,7 @@
 - [Gradual Type Theory](https://arxiv.org/pdf/1811.02440.pdf)
 - [Diehl, Firsov, Stump, Generic Zero-Cost Reuse for Dependent Types](https://arxiv.org/pdf/1803.08150.pdf)
 - [GADTs, Functoriality, Parametricity: Pick Two - Patricia Johann, Enrico Ghiorzi, Daniel Jeffries](https://arxiv.org/abs/2105.03389)
+- [Simon Thompson, Type Theory & Functional Programming](https://www.cs.kent.ac.uk/people/staff/sjt/TTFP/ttfp.pdf)
 
 ## FP
 - [Course of Advanced Functional Programming (youtube)](https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc)
