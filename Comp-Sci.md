@@ -326,6 +326,21 @@
 - [Command Line Fu](https://www.commandlinefu.com/commands/browse)
 - [mcd, $_](https://vanja-y.dreamwidth.org/4779.html)
 - [fp in sh](https://quasimal.com/posts/2012-05-21-funsh.html)
+- text to binary:
+   ```
+    $ echo 01234567 deadface | xxd -p -r > foo
+    $ hexdump foo
+    0000000 01 23 45 67 de ad fa ce
+    ```
+
+## Containers
+- [anatomy of dockerfile](https://gist.github.com/adamveld12/4815792fadf119ef41bd)
+- [docker.com get started](https://www.docker.com/get-started)
+- [docker dashboard](https://docs.docker.com/desktop/dashboard/)
+- [Docker for Beginners (youtube)](https://www.youtube.com/watch?v=i7ABlHngi1Q)
+- [Containers from scratch (youtube)](https://www.youtube.com/watch?v=8fi7uSYlOdc)
+- [k8s install docs](https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/#install-with-homebrew-on-macos)
+
 
 ## VSCode
 - [local history plugin](https://marketplace.visualstudio.com/items?itemName=xyz.local-history)
