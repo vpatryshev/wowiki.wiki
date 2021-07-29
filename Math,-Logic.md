@@ -121,6 +121,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Niles Johnson, Donald Yau, 2-Dimensional Categories](https://arxiv.org/abs/2002.06055)
 - [Categorical programming language with effects (github)](https://github.com/jameshaydon/lawvere)
 - [Visual Category Theory](https://www.dumpanalysis.org/VCT/VisualCategoryTheoryPart0.pdf)
+- [Applied Category Theory](http://www.appliedcategorytheory.org/)
 
 ## Type Theory
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
