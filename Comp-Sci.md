@@ -51,6 +51,7 @@
 - [DAML: Build full-stack, distributed applications for DLT, Blockchain, or databases in days.](https://daml.com/)
 - [How This Presentation (github)](https://github.com/markus1189/how-this-presentation)
 - [Stepanov, EOP](http://elementsofprogramming.com/eop.pdf)
+- [Categorical Databases](https://www.categoricaldata.net/)
 
 
 ## General
