@@ -26,6 +26,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Jacobs, Categorical Logic and Type Theory (pdf)](https://people.mpi-sws.org/~dreyer/courses/catlogic/jacobs.pdf)
 
 ## Toposes
+- [A.Joyal, Topos Theory, youtube](https://www.youtube.com/watch?v=Ro8KoFFdtS4&t=1631s)
 - [Topos Colloquium online](https://topos.site/topos-colloquium/)
 - [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
@@ -194,6 +195,9 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Gert Smolka, Confluence](https://www.ps.uni-saarland.de/courses/sem-ws17/confluence.pdf) <i>We study confluence of abstract relations and an abstract λβ-calculus parameterized with a function for β-reduction</i>
 - [my other shit](https://pubmed.ncbi.nlm.nih.gov/8135051/)
 - [Dmitri Pavlov](https://dmitripavlov.org/)
+- [M.Bukatin, Generalized Distances and Generalized Equalities](https://www.cs.brandeis.edu/~bukatin/distances_and_equalities.html)
+- [M.Bukatin, Partial Metrics and Quantale-valued Sets](https://www.cs.brandeis.edu/~bukatin/dist_eq_preprint.pdf)
+- [Quantale (nCatLab)](https://ncatlab.org/nlab/show/quantale)
 
 
 ## Formal Methods
