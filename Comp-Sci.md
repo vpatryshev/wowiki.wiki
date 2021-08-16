@@ -97,10 +97,17 @@
 - [Simon Thompson, Type Theory & Functional Programming](https://www.cs.kent.ac.uk/people/staff/sjt/TTFP/ttfp.pdf)
 
 ## FP
+- [De Goes, No More Transformers: High-Performance Effects in Scalaz 8](https://degoes.net/articles/effects-without-transformers)
+- [Yokota, Stacking Futures with Either](https://eed3si9n.com/herding-cats/stacking-future-and-either.html)
+- [Yokota, Monad Transformers](https://eed3si9n.com/learning-scalaz/Monad+transformers.html)
+- [Morris, An Intuition for Optics](https://www.scalapeno2018.com/videos?pgid=jjnyrr8j-db1d4eae-840e-46ae-8fd5-066f5203d6c1)
+- [Szulc, "Let's write some FP code", youtube](https://www.scalapeno2018.com/videos?pgid=jjnyrr8j-db1d4eae-840e-46ae-8fd5-066f5203d6c1)
 - [Course of Advanced Functional Programming (youtube)](https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc)
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
 - [J. de Goes, Glossary of FP](https://degoes.net/articles/fp-glossary)
 - [Kiselyov etc, Extended Effects](https://legacy.cs.indiana.edu/~sabry/papers/exteff.pdf)
+- [Kiselyov et al, Finally Tagless, Partially Evaluated](http://okmij.org/ftp/tagless-final/JFP.pdf)
+- [Kiselyov, Typed Tagless Final Interpreters](http://okmij.org/ftp/tagless-final/course/lecture.pdf)
 - [Bauer, Pretnar, Programming with Algebraic Effects and Handlers](http://math.andrej.com/wp-content/uploads/2012/03/eff.pdf)
 - [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
 - [Describing Data...with free applicative functors (and more)—Kris Nuttycombe](https://www.youtube.com/watch?v=oRLkb6mqvVM)
