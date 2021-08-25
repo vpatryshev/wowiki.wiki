@@ -248,7 +248,7 @@ includes lambda and haskell
 - [Кибиров о Логосе](https://math-mommy.dreamwidth.org/5844.html)
 - [Про Балдева](https://gimli-m.livejournal.com/210215.html)
 - [Сидор Пидорович](https://docs.google.com/file/d/0B3sMJh4j1hOEa1hBREUyMk9hV0U/edit?resourcekey=0-R57VL8osbb8JAoR7D485IQ)
-- [Дашевский](http://www.vavilon.ru/texts/prim/dashevsky1.html)
+- Дашевский [стихи](http://www.vavilon.ru/texts/prim/dashevsky1.html) (статьи](https://stengazeta.net/?author=100115)
 
 ### Music
 - [Beethoven, 32 sonatas, M.Grinberg](https://www.youtube.com/watch?v=-cwnJ4F8TtQ&list=PLnBPlUJ5Pxguho3aL_4tNxUB1-f4MhavP&index=32)
