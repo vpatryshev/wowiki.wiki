@@ -91,6 +91,8 @@
 - [A Scala DSL for Rust code generation](https://chschulte.github.io/teaching/theses/TRITA-ICT-EX-2018:171.pdf)
 - [Free: back with a vengeance by Régis Kuckaertz (free profunctors)](https://www.youtube.com/watch?v=2yRtxYbV1h4)
 - [Aux Pattern Evolution](http://www.vlachjosef.com/aux-pattern-evolution/)
+- [the evolution of a scala programmer](https://medium.com/@olxc)
+- [Fun(c) 2018.6: Bartosz Milewski - Free Monoidal Functors](https://www.youtube.com/watch?v=lIWCxRBaQG8)
 
 
 # SBT
