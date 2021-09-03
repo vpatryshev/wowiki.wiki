@@ -25,6 +25,7 @@
 - [Parboiled PEG parser](https://github.com/sirthias/parboiled2)
 - [orleanz, Livejournal IPS](https://github.com/orleanz/livejournal-ips)
 - [decompilers online](http://www.javadecompilers.com/)
+- [compiler explorer](https://godbolt.org/)
 - [TFS - file system](https://github.com/redox-os/tfs/blob/master/README.rst)
 - [Building account systems](https://blog.plan99.net/building-account-systems-f790bf5fdbe0)
 - [Automatic Ethics: The Effects of Implicit Assumptions and Contextual Cues on Moral Behavior](https://www-2.rotman.utoronto.ca/facbios/file/Reynolds%20Leavitt%20DeCelles%20JAP%202010.pdf)
