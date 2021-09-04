@@ -147,6 +147,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
 - [wireless passwords from airports and lounges around the world](https://www.google.com/maps/d/u/0/viewer?mid=1Z1dI8hoBZSJNWFx2xr_MMxSxSxY&hl=en_US&ll=-3.81666561775622e-14%2C48.86813719999998&z=1)
 - [языковые семьи (language groups)[https://glav.dreamwidth.org/699206.html]
+- [Great Circle Mapper](http://www.gcmap.com)
 
 #### Weather
 - [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
