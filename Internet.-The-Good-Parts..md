@@ -24,6 +24,7 @@ Everything I want to keep is here.
 |  *sets and functions* | ∅⊆⊂∉∈∘×∩∪ | 
 |  *relations* | ≡≠≺↔≅ | 
 |  *Z-notation* | ▷ ◁ ⩤ ⩥ ≥ ≤  ≘   ⟨⟩ ◠ •  · ⨁ | 
+| other math symbols | see [unicode](https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode) |
 | *ударения* | Для обозначения ударения есть в юникоде combining acute accent, U+301, который можно ввести в комментарий с помощью конструкции &#769; т.е. &amp;#769;. | 
 | *Emoticons* |  <font color="red">❤️</font>😀😠😡😢🙏🆗👍 ϾѠϿ [see also](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Facebook_like_thumb.png/897px-Facebook_like_thumb.png)|
 
