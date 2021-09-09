@@ -256,6 +256,7 @@ includes lambda and haskell
 - [Про Балдева](https://gimli-m.livejournal.com/210215.html)
 - [Сидор Пидорович](https://docs.google.com/file/d/0B3sMJh4j1hOEa1hBREUyMk9hV0U/edit?resourcekey=0-R57VL8osbb8JAoR7D485IQ)
 - Дашевский [стихи](http://www.vavilon.ru/texts/prim/dashevsky1.html) (статьи](https://stengazeta.net/?author=100115)
+- [Слово о плъку Игоревѣ, Игоря сына Святъславля, внука Ольгова](https://dajbojic.livejournal.com/4207.html)
 
 ### Music
 - [Beethoven, 32 sonatas, M.Grinberg](https://www.youtube.com/watch?v=-cwnJ4F8TtQ&list=PLnBPlUJ5Pxguho3aL_4tNxUB1-f4MhavP&index=32)
