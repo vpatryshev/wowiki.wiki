@@ -27,6 +27,7 @@
 ## Scale by the Bay
 - [2018. Functional Linear Algebra in Scala](http://tinyurl.com/lafunctional)
 - [2020. Finger Trees in JS](https://observablehq.com/@vpatryshev/finger-trees-in-js), [youtube](https://www.youtube.com/watch?v=r2a_VjJtQbY)
+- [2021. Algebraic Data Types, Categorically](https://tinyurl.com/adtincat)
 
 ## LambdaConf
 - [2015. Introduction to Intuitionistic Type Theory](http://tinyurl.com/lambda15itt)
