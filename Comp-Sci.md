@@ -1,7 +1,7 @@
 ## Misc
 - [Dahl, Dijkstra, Hoare, Structured Programming](https://dl.acm.org/doi/pdf/10.5555/1243380)
 - [using netcat and named pipes to build tcp proxy](https://notes.tweakblogs.net/blog/7955/using-netcat-to-build-a-simple-tcp-proxy-in-linux.html)
-- [vit-r. Язык Agile](https://vit-r.dreamwidth.org/1119501.html)
+- [vit-r. Язык Agile](https://vit-r.dreamwidth.org/1119501.html)https://www.cl.cam.ac.uk/~lp15/papers/Notes/SE-I.pdf
 - [радикальный перфекционизм в коде](https://habr.com/ru/post/543490/)
 - [basecamp shape up](https://basecamp.com/shapeup)
 - [Winitzki explains theorems for free](https://www.youtube.com/watch?v=nSyG5USX3-c&feature=emb_logo)
@@ -34,6 +34,7 @@
 - [https://nponeccop.livejournal.com/](https://nponeccop.livejournal.com/)
 - [Hidden Features](http://beerpla.net/2009/06/21/hidden-features-of-perl-php-javascript-c-c-c-java-ruby-python-and-others-collection-of-incredibly-useful-lists/)
 - [L.Paulson, lecture notes on Z and Formal Methods](https://www.cl.cam.ac.uk/~lp15/papers/Notes/SE-I.pdf)
+- [L.Paulson, Software Engineering](https://www.cl.cam.ac.uk/~lp15/papers/Notes/SE-I.pdf)
 - [Papers We Love, videos](https://www.youtube.com/c/PapersWeLove/videos)
 - [Slack Remote Terminal](https://github.com/agasy18/slack-remote-terminal)
 - [setting up deep learning machine](https://github.com/floydhub/dl-setup)
