@@ -112,6 +112,7 @@ Peter LeFanu Lumsdaine, A general definition of dependent type theories](https:/
 Designing Scalable Software for Multicore Processors](http://www.read.seas.harvard.edu/~kohler/pubs/clements13scalable.pdf)
 - [Styles of config propagation: Manual, Implicits, DynamicVariable, Reader](https://gist.github.com/retronym/1395578)
 - [Milewski, Tambara Modules](https://bartoszmilewski.com/2016/01/21/tambara-modules/)
+- [Milewski, Profunctor Optics](https://bartoszmilewski.com/2017/07/07/profunctor-optics-the-categorical-view/)
 - [Tardis. Программируем на машине времени](https://lambdasoft.ru/posts/2016-03-05--tardis.html)
 - [Theory of concatenative combinators](http://tunes.org/~iepos/joy.html)
 - [Partial Evaluation and Automatic Program Generation](http://www.itu.dk/people/sestoft/pebook/jonesgomardsestoft-a4.pdf)
