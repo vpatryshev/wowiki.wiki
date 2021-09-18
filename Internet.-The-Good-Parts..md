@@ -114,6 +114,10 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Feynman's lectures on quantum physics](https://feynmanlectures.caltech.edu/III_toc.html)
 - [every country's most popular beer](https://vinepair.com/features/external/beer-world-map-3000-full-web.jpg)
 
+### Latex
+- [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
+- [LaTeX_on_AoPS](https://artofproblemsolving.com/wiki/index.php/LaTeX:LaTeX_on_AoPS)
+- [unicodeit.net](https://www.unicodeit.net/) - converts your latex to unicode
 
 ### Unicode; Fonts and Characters
 - [Text2ASCIIart](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
@@ -123,7 +127,6 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [unicode arrow symbols](https://unicode-table.com/en/sets/arrow-symbols/)
 - [Font Awesome](https://fontawesome.com/start)
 - [HTML5 entity ref](https://dev.w3.org/html5/html-author/charref)
-- [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
 - [Unicode ref page](http://www.unicode.org/charts/#symbols)
 - [weird letters](http://www.unicode.org/charts/PDF/U2100.pdf)
 - [arrows](http://www.unicode.org/charts/PDF/U2100.pdf)
@@ -134,7 +137,6 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [shapes](http://www.unicode.org/charts/PDF/U25A0.pdf)
 - [combined diacritical marks](http://www.unicode.org/charts/PDF/U0300.pdf)
 - [big collection of chars](http://rsiqueira.postbit.com/upload/2/posts/unicode.html)
-- [unicodeit.net](https://www.unicodeit.net/) - converts your latex to unicode
 
 
 ### DIY
