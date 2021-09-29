@@ -260,8 +260,10 @@ includes lambda and haskell
 - [Сидор Пидорович](https://docs.google.com/file/d/0B3sMJh4j1hOEa1hBREUyMk9hV0U/edit?resourcekey=0-R57VL8osbb8JAoR7D485IQ)
 - Дашевский [стихи](http://www.vavilon.ru/texts/prim/dashevsky1.html) (статьи](https://stengazeta.net/?author=100115)
 - [Слово о плъку Игоревѣ, Игоря сына Святъславля, внука Ольгова](https://dajbojic.livejournal.com/4207.html)
+- [Побег из Гулага](https://www.sakharov-center.ru/asfcd/auth/?t=book&num=880)
 
 ### Music
+- [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
 - [Beethoven, 32 sonatas, M.Grinberg](https://www.youtube.com/watch?v=-cwnJ4F8TtQ&list=PLnBPlUJ5Pxguho3aL_4tNxUB1-f4MhavP&index=32)
 
 #### Скрябин (со слов С.Виницкого)
