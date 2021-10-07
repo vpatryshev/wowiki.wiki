@@ -138,6 +138,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [shapes](http://www.unicode.org/charts/PDF/U25A0.pdf)
 - [combined diacritical marks](http://www.unicode.org/charts/PDF/U0300.pdf)
 - [big collection of chars](http://rsiqueira.postbit.com/upload/2/posts/unicode.html)
+- [Second Amendment professors brief in Supreme Court right to bear arms case](https://reason.com/volokh/2021/10/06/second-amendment-professors-brief-in-supreme-court-right-to-bear-arms-case/)
 
 
 ### DIY
