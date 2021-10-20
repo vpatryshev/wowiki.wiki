@@ -54,6 +54,7 @@
 - [How This Presentation (github)](https://github.com/markus1189/how-this-presentation)
 - [Stepanov, EOP](http://elementsofprogramming.com/eop.pdf)
 - [Categorical Databases](https://www.categoricaldata.net/)
+- [L.C.Paulson, Machine Logic](https://lawrencecpaulson.github.io/)
 
 
 ## General
