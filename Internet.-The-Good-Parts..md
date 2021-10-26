@@ -263,8 +263,8 @@ includes lambda and haskell
 - Дашевский [стихи](http://www.vavilon.ru/texts/prim/dashevsky1.html) (статьи](https://stengazeta.net/?author=100115)
 - [Слово о плъку Игоревѣ, Игоря сына Святъславля, внука Ольгова](https://dajbojic.livejournal.com/4207.html)
 - [Чернавин, Записки Вредителя](https://www.sakharov-center.ru/asfcd/auth/?t=book&num=600)
-- [Чернавина, Побег из ГУЛАГа](https://www.sakharov-center.ru/asfcd/auth/?t=book&num=880)
-- [Побег из Гулага](https://www.sakharov-center.ru/asfcd/auth/?t=book&num=880)
+- [Чернавина. Побег из Гулага](https://www.sakharov-center.ru/asfcd/auth/?t=book&num=880)
+- [Гершман. Приключения Американца в России](https://www.sakharov-center.ru/asfcd/auth/?t=book&num=1016)
 - [Соловки. Юрий Безсонов](http://www.solovki.ca/people_18/bezsonov.php)
 
 ### Music
