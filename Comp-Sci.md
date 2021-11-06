@@ -325,6 +325,7 @@
 - du | sort -n
 - nc
 - apropos
+- [scripts common](https://gitlab.com/bertrand-benoit/scripts-common)
 - [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
 - [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
