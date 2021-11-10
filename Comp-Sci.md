@@ -55,6 +55,7 @@
 - [Stepanov, EOP](http://elementsofprogramming.com/eop.pdf)
 - [Categorical Databases](https://www.categoricaldata.net/)
 - [L.C.Paulson, Machine Logic](https://lawrencecpaulson.github.io/)
+- [Conwaylife wiki](https://www.conwaylife.com/wiki/Main_Page)
 
 
 ## General
