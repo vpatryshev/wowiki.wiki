@@ -101,6 +101,9 @@
 - [GADTs, Functoriality, Parametricity: Pick Two - Patricia Johann, Enrico Ghiorzi, Daniel Jeffries](https://arxiv.org/abs/2105.03389)
 - [Simon Thompson, Type Theory & Functional Programming](https://www.cs.kent.ac.uk/people/staff/sjt/TTFP/ttfp.pdf)
 
+## Pi Calculus
+- [Odersky (ziplock)](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.1556&rep=rep1&type=pdf)
+
 ## FP
 - [De Goes, No More Transformers: High-Performance Effects in Scalaz 8](https://degoes.net/articles/effects-without-transformers)
 - [Yokota, Stacking Futures with Either](https://eed3si9n.com/herding-cats/stacking-future-and-either.html)
