@@ -103,6 +103,7 @@
 
 ## Pi Calculus
 - [Odersky (ziplock)](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.1556&rep=rep1&type=pdf)
+- [Uwe Nestmann, Benjamin C. Pierce, "Decoding Choice Encodings"](https://www.brics.dk/RS/99/42/BRICS-RS-99-42.pdf)
 
 ## FP
 - [De Goes, No More Transformers: High-Performance Effects in Scalaz 8](https://degoes.net/articles/effects-without-transformers)
