@@ -76,6 +76,10 @@
 - [James Ward](https://github.com/jamesward)
 - [FNV hash algorithm](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function)
 
+## You should behave
+- [Linux Kernel Code of Conduct](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8a104f8b5867c682d994ffa7a74093c54469c11f)
+- [Improving the Scala Community Through Personal Action](https://degoes.net/articles/big-tent)
+
 ## File Formats
 - [Matroska file format](https://en.wikipedia.org/wiki/Matroska)
 - [ASN.1](https://en.wikipedia.org/wiki/ASN.1)
