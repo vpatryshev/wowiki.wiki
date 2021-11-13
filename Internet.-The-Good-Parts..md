@@ -200,6 +200,12 @@ includes lambda and haskell
 ### [[Math, Logic]]
 
 - [Cambridge Notes](http://dec41.user.srcf.net/notes/)
+  There are currently
+
+    4266 pages of notes
+    204847 lines of source code
+    1610863 words in the source code
+
 
 ### [[Scala Links]]
 
