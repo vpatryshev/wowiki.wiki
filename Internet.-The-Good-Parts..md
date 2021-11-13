@@ -199,6 +199,8 @@ includes lambda and haskell
 
 ### [[Math, Logic]]
 
+- [Cambridge Notes](http://dec41.user.srcf.net/notes/)
+
 ### [[Scala Links]]
 
 ### Books, Art, Литература, искусство
