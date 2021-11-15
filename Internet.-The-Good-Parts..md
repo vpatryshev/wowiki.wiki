@@ -321,11 +321,15 @@ https://www.youtube.com/watch?v=B_CZhsTEj1o
 ### Social Networks and blogs
 - [plume, an aggregator](https://joinplu.me/)
 - [element](https://f-droid.org/en/packages/im.vector.app/)
-- mewe, parler, gab
+- [gab](https://gab.com/)
+- [mewe](https://mewe.com/myworld)
+- [minds](https://www.minds.com/newsfeed/subscriptions/latest)
+- [moera](moera.blog)
 - [Facebook latest](https://www.facebook.com/?sk=h_chr)
 - [Parler](https://parler.com/auth/logout)
 - [discord](https://discord.com/)
 - [mocum](https://mokum.place/)
+- [parler](https://parler.com/main.php)
 - [zulip (categories group)](https://categorytheory.zulipchat.com/login/#reload:267733478396) 
 - [scuttlebutt (decentralized platform)](https://scuttlebutt.nz/)
 - [Asphodel-Lee](https://asphodel-lee.blogspot.com/?fbclid=IwAR1bJzuIlubcC9aAUQjqG45TdE47XDJPzymd448OQtTs_eUQB4JqgESvSsI)
@@ -338,6 +342,7 @@ https://www.youtube.com/watch?v=B_CZhsTEj1o
 - [Fidonet History](http://www.olografix.org/gubi/estate/archivio/fido/fido.htm)
 - #### livejournal
   - [chaource](https://chaource.livejournal.com/)
+  - [grihanm](https://grihanm.livejournal.com/)
   - [Косилова](https://elenakosilova.livejournal.com/)
   - [Зема](https://zema52.livejournal.com/)
   - [Moskowitza](https://moskovitza.livejournal.com/?skip=100)
