@@ -191,6 +191,9 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [French level test](https://french.kwiziq.com/my-languages/french?fnStp=dshView)
 - [краткий курс корейского](https://thedeemon.dreamwidth.org/141772.html)
 
+### Philosophy etc
+- [Star, Sorting Things Out](https://mitpress.mit.edu/books/sorting-things-out)
+
 ### [[Comp Sci]]
 Computing: algorithms, data structures, languages, tools, git
 
