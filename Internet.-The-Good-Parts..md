@@ -281,6 +281,7 @@ includes lambda and haskell
 ### Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
 - [Beethoven, 32 sonatas, M.Grinberg](https://www.youtube.com/watch?v=-cwnJ4F8TtQ&list=PLnBPlUJ5Pxguho3aL_4tNxUB1-f4MhavP&index=32)
+- [3 hours of classical music](https://www.youtube.com/watch?v=-7jjo8UICjQ)
 
 #### Скрябин (со слов С.Виницкого)
 Есть два разныхъ Скрябина - раннiй и позднiй. Раннiй это такой шопено-образный романтикъ конца 19 вѣка. Первая, вторая симфонiи, фортепiанный концертъ, мазурки и этюды какъ у Шопена, и т.д.
@@ -320,6 +321,8 @@ https://www.youtube.com/watch?v=B_CZhsTEj1o
 - [my movies ratings](https://docs.google.com/spreadsheets/d/1Vg3BP2BQ9kMriBWbsrMqiPfGBfjdhye42kCZB1tgJN0/edit#gid=0)
 - [В круге первом](https://youtu.be/4W-uPWb-i7g)
 - [Eastern-European movies](https://easterneuropeanmovies.com/get-membership)
+- [IMDB's "director's list](Directors with at least four 8+/10)
+- [Bohemicus' list](https://bohemicus.livejournal.com/147117.html)
 
 ### Social Networks and blogs
 - [plume, an aggregator](https://joinplu.me/)
