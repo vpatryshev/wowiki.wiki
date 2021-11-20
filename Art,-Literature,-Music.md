@@ -66,7 +66,7 @@
 - [Гершман. Приключения Американца в России](https://www.sakharov-center.ru/asfcd/auth/?t=book&num=1016)
 - [Соловки. Юрий Безсонов](http://www.solovki.ca/people_18/bezsonov.php)
 
-### Music
+## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
 - [Beethoven, 32 sonatas, M.Grinberg](https://www.youtube.com/watch?v=-cwnJ4F8TtQ&list=PLnBPlUJ5Pxguho3aL_4tNxUB1-f4MhavP&index=32)
 - [3 hours of classical music](https://www.youtube.com/watch?v=-7jjo8UICjQ)
@@ -74,7 +74,7 @@
 - [Youtube music](https://music.youtube.com/tasteprofile)
 - [Sorabji, "Gulistan"](https://www.youtube.com/watch?v=gqjr5wgtztQ)
 
-#### Скрябин (со слов С.Виницкого)
+### Скрябин (со слов С.Виницкого)
 Есть два разныхъ Скрябина - раннiй и позднiй. Раннiй это такой шопено-образный романтикъ конца 19 вѣка. Первая, вторая симфонiи, фортепiанный концертъ, мазурки и этюды какъ у Шопена, и т.д.
 
 Линки на симфонии я уже давалъ, вотъ навскидку еще кое-что -
@@ -95,7 +95,7 @@ https://www.youtube.com/watch?v=xvOsH7jw8Zw
 https://www.youtube.com/watch?v=E_EYeRbVXBU
 https://www.youtube.com/watch?v=B_CZhsTEj1o
 
-### Movies
+## Movies
 - [30 great movies](https://www.vulture.com/2013/11/30-great-movies-you-probably-havent-seen.html)
 - [Кира Найтли, "Анна Каренина"](https://fenglish.ru/movie/anna-karenina/)
 - [The River of Love (Egyptian Anna Karenina)](https://www.youtube.com/watch?v=aeobF02KPeI&feature=youtu.be)
