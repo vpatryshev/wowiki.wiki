@@ -168,6 +168,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [weather.gov api](https://www.weather.gov/documentation/services-web-api)
 - [weathershare](https://oss.weathershare.org)
 - weather in terminal: `curl wttr.in`, [details](https://pc-freak.net/blog/check-weather-forecast-console-terminal-gnu-linux-freebsd-howto/)
+- [dark sky parks](https://www.darksky.org/our-work/conservation/idsp/parks/)
 
 #### Travel
 - [Round the world flights](https://en.wikivoyage.org/wiki/Round_the_world_flights)
