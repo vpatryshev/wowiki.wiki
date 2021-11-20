@@ -159,6 +159,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [wireless passwords from airports and lounges around the world](https://www.google.com/maps/d/u/0/viewer?mid=1Z1dI8hoBZSJNWFx2xr_MMxSxSxY&hl=en_US&ll=-3.81666561775622e-14%2C48.86813719999998&z=1)
 - [языковые семьи (language groups)[https://glav.dreamwidth.org/699206.html]
 - [Great Circle Mapper](http://www.gcmap.com)
+- [dark sky parks](https://www.darksky.org/our-work/conservation/idsp/parks/)
 
 #### Weather
 - [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
@@ -168,7 +169,6 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [weather.gov api](https://www.weather.gov/documentation/services-web-api)
 - [weathershare](https://oss.weathershare.org)
 - weather in terminal: `curl wttr.in`, [details](https://pc-freak.net/blog/check-weather-forecast-console-terminal-gnu-linux-freebsd-howto/)
-- [dark sky parks](https://www.darksky.org/our-work/conservation/idsp/parks/)
 
 #### Travel
 - [Round the world flights](https://en.wikivoyage.org/wiki/Round_the_world_flights)
