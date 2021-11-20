@@ -109,6 +109,6 @@ https://www.youtube.com/watch?v=B_CZhsTEj1o
 - [my movies ratings](https://docs.google.com/spreadsheets/d/1Vg3BP2BQ9kMriBWbsrMqiPfGBfjdhye42kCZB1tgJN0/edit#gid=0)
 - [В круге первом](https://youtu.be/4W-uPWb-i7g)
 - [Eastern-European movies](https://easterneuropeanmovies.com/get-membership)
-- [IMDB's "director's list](Directors with at least four 8+/10)
+- [IMDB's "director's list](https://www.imdb.com/list/ls084125490/?sort=list_order,asc&mode=detail&page=1&ref_=nmls_vm_dtl)
 - [Bohemicus' list](https://bohemicus.livejournal.com/147117.html)
 
