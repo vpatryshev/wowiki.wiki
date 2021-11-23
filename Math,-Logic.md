@@ -155,6 +155,8 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Flat tori in three-dimensional space and convex integration](https://www.pnas.org/content/109/19/7218)
 - [Rotations of the three-sphere and symmetry of the Clifford Torus](https://arxiv.org/pdf/math/9810023.pdf)
 - [И. М. Гельфанд, З. Я. Шапиро, Представления группы вращений трёхмерного пространства и их применения](http://www.mathnet.ru/links/d3717d926bfe5f88d6ce7c252c2464ea/rm8282.pdf)
+- [https://yigal-s.livejournal.com, 3d sections of a tesseract, video](https://yigal-s.livejournal.com/1591746.html)
+- [https://yigal-s.livejournal.com, 4d sections of a 5d hypercube](https://yigal-s.livejournal.com/1591118.html)
 
 ## Automata
   - [Krohn-Rhodes](https://en.wikipedia.org/wiki/Krohn%E2%80%93Rhodes_theory)
