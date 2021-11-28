@@ -154,11 +154,13 @@
 - [The DCI Architecture: A New Vision of Object-Oriented Programming by Trygve Reenskaug and James O. Coplien](https://www.artima.com/articles/dci_vision.html)
 - [Foundations of Probabilistic Programming](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/819623B1B5B33836476618AC0621F0EE/9781108488518AR.pdf/Foundations_of_Probabilistic_Programming.pdf?event-type=FTLA)
 
-## Repos
+## Git
 - [GITHUB personal access to](https://medium.com/@ginnyfahs/github-error-authentication-failed-from-command-line-3a545bfd0ca8)
 - [How to create a maven repository for your github project step by step](https://gist.github.com/fernandezpablo85/03cf8b0cd2e7d8527063)
 - [On Monolithic Repositories](https://gregoryszorc.com/blog/2014/09/09/on-monolithic-repositories/)
 - [git from bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
+- [Git from Inside Out](https://codewords.recurse.com/issues/two/git-from-the-inside-out)
+- [Git IRL (по-русски)](http://blog.regolit.com/2016/10/26/git-in-real-life)
 
 ## DB
 - [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
