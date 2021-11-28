@@ -56,6 +56,7 @@
 - [Categorical Databases](https://www.categoricaldata.net/)
 - [L.C.Paulson, Machine Logic](https://lawrencecpaulson.github.io/)
 - [Conwaylife wiki](https://www.conwaylife.com/wiki/Main_Page)
+- [Kuklin's rookie training](https://git.kuklin.eu/pub/rookie-training-course)
 
 
 ## General
