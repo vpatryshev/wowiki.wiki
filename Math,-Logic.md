@@ -135,8 +135,9 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 
 ## General Math
 - [Patryshev, brief course in modern math](https://gumroad.com/l/lcbk02)
-- [Leman, Leighton, Meyer, Mathematics for Computer Science (987 pages)](https://courses.csail.mit.edu/6.042/spring17/mcs.pdf)
-- [Mathematics for Computer Science](http://www.dave-reed.com/csc321.F13/LehmanLeightonMeyer.pdf)
+- [Lehman, Leighton, Meyer, Mathematics for Computer Science (987 pages)](https://courses.csail.mit.edu/6.042/spring17/mcs.pdf)
+- [ibid](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf)
+- [ibid](http://www.dave-reed.com/csc321.F13/LehmanLeightonMeyer.pdf)
 - [Math as hidden reality (video)[https://www.youtube.com/watch?v=YnqQ-BWMHrE]
 - [В. А. Рохлин, Преподавание математики нематематикам](http://www.mathsoc.spb.ru/pantheon/rokhlin/Rokhlin.pdf)
 - [Photos of Mathematicians](http://www.andrej.com/mathematicians/index.html)
