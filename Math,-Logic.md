@@ -146,18 +146,21 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [F Thomson Leighton, Albert R Meyer, Mathematics for Computer Science](https://courses.csail.mit.edu/6.042/spring17/mcs.pdf)
 - [Domain-Specific Languages of Mathematics: Presenting
 Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.09475.pdf)
-- [G.L.Litvinov, Tropical Mathematics, Idempotent Analysis, Classical Mechanics and Geometry](https://arxiv.org/pdf/1005.1247.pdf)
 - [большой список бесплатных книг](https://www.mccme.ru/free-books/)
-- [School level geometry problems](https://www.euclidea.xyz/)
 - [Paul Taylor, Practical Foundations of Mathematics](http://www.cs.man.ac.uk/~pt/Practical_Foundations/html/index.html)
 - [Linear Algebra Done Wrong](https://www.math.brown.edu/~treil/papers/LADW/LADW_2017-09-04.pdf)
 [Brett Wick, The Corona Problem](https://www.math.wustl.edu/~wick/talks/AMSSectional_2011.pdf)
 - [VOEVODSKY’S UNACHIEVED PROJECT](https://arxiv.org/pdf/2012.01150.pdf)
+
+## Geomertry
+- [Kissing problem in 4d solved (24)[https://combgeo.org/en/events/big-seminar/oleg-musin-sphere-packings/]
+- [G.L.Litvinov, Tropical Mathematics, Idempotent Analysis, Classical Mechanics and Geometry](https://arxiv.org/pdf/1005.1247.pdf)
+- [School level geometry problems](https://www.euclidea.xyz/)
+- [https://yigal-s.livejournal.com, 3d sections of a tesseract, video](https://yigal-s.livejournal.com/1591746.html)
+- [https://yigal-s.livejournal.com, 4d sections of a 5d hypercube](https://yigal-s.livejournal.com/1591118.html)
 - [Flat tori in three-dimensional space and convex integration](https://www.pnas.org/content/109/19/7218)
 - [Rotations of the three-sphere and symmetry of the Clifford Torus](https://arxiv.org/pdf/math/9810023.pdf)
 - [И. М. Гельфанд, З. Я. Шапиро, Представления группы вращений трёхмерного пространства и их применения](http://www.mathnet.ru/links/d3717d926bfe5f88d6ce7c252c2464ea/rm8282.pdf)
-- [https://yigal-s.livejournal.com, 3d sections of a tesseract, video](https://yigal-s.livejournal.com/1591746.html)
-- [https://yigal-s.livejournal.com, 4d sections of a 5d hypercube](https://yigal-s.livejournal.com/1591118.html)
 
 ## Automata
   - [Krohn-Rhodes](https://en.wikipedia.org/wiki/Krohn%E2%80%93Rhodes_theory)
