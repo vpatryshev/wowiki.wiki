@@ -152,8 +152,8 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 [Brett Wick, The Corona Problem](https://www.math.wustl.edu/~wick/talks/AMSSectional_2011.pdf)
 - [VOEVODSKY’S UNACHIEVED PROJECT](https://arxiv.org/pdf/2012.01150.pdf)
 
-## Geomertry
-- [Kissing problem in 4d solved (24)[https://combgeo.org/en/events/big-seminar/oleg-musin-sphere-packings/]
+## Geometry
+- [Kissing problem in 4d solved (24)](https://combgeo.org/en/events/big-seminar/oleg-musin-sphere-packings/)
 - [G.L.Litvinov, Tropical Mathematics, Idempotent Analysis, Classical Mechanics and Geometry](https://arxiv.org/pdf/1005.1247.pdf)
 - [School level geometry problems](https://www.euclidea.xyz/)
 - [https://yigal-s.livejournal.com, 3d sections of a tesseract, video](https://yigal-s.livejournal.com/1591746.html)
