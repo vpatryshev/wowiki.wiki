@@ -162,6 +162,7 @@
 - [git from bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
 - [Git from Inside Out](https://codewords.recurse.com/issues/two/git-from-the-inside-out)
 - [Git IRL (по-русски)](http://blog.regolit.com/2016/10/26/git-in-real-life)
+- [git from the inside out](https://maryrosecook.com/blog/post/git-from-the-inside-out)
 
 ## DB
 - [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
