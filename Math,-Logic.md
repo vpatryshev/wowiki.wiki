@@ -141,7 +141,6 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Photos of Mathematicians](http://www.andrej.com/mathematicians/index.html)
 - [New Foundations (wiki)](https://en.wikipedia.org/wiki/New_Foundations)
 - [Halmos on Applied Math](https://books.google.com/books?id=Xnv5fXu1vFoC&pg=PA17#v=onepage&q&f=false)
-- [F Thomson Leighton, Albert R Meyer, Mathematics for Computer Science](https://courses.csail.mit.edu/6.042/spring17/mcs.pdf)
 - [Domain-Specific Languages of Mathematics: Presenting
 Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.09475.pdf)
 - [большой список бесплатных книг](https://www.mccme.ru/free-books/)
