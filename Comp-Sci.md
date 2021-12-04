@@ -81,6 +81,7 @@
 - [Leinster, Where Do Monads Come From](https://golem.ph.utexas.edu/category/2012/09/where_do_monads_come_from.html#c042100)
 - [Tony Morris, Flip-Cons (youtube)](https://www.youtube.com/watch?v=GPwtT31zKRY)
 - [Tony Morris, Zippers](https://github.com/system-f/zippers)
+
 ## Misc
 - [Dahl, Dijkstra, Hoare, Structured Programming](https://dl.acm.org/doi/pdf/10.5555/1243380)
 - [using netcat and named pipes to build tcp proxy](https://notes.tweakblogs.net/blog/7955/using-netcat-to-build-a-simple-tcp-proxy-in-linux.html)
@@ -140,6 +141,7 @@
 - [L.C.Paulson, Machine Logic](https://lawrencecpaulson.github.io/)
 - [Conwaylife wiki](https://www.conwaylife.com/wiki/Main_Page)
 - [Kuklin's rookie training](https://git.kuklin.eu/pub/rookie-training-course)
+=- [Implementation of MIX in Scala](https://sciendo.com/article/10.1515/acss-2017-0017)
 
 
 ## Concurrency and parallelism
