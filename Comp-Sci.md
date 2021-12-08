@@ -49,6 +49,8 @@
 ## Pi Calculus
 - [Odersky (ziplock)](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.1556&rep=rep1&type=pdf)
 - [Uwe Nestmann, Benjamin C. Pierce, "Decoding Choice Encodings"](https://www.brics.dk/RS/99/42/BRICS-RS-99-42.pdf)
+- [Ian Stark, Free-Algebra Models for the π-Calculus](https://homepages.inf.ed.ac.uk/stark/freamp-qmul-slides.pdf)
+- [Xiaojuan Cai, Yuxi Fu, The λ-calculus in the π-calculus](http://basics.sjtu.edu.cn/~yuxi/papers/Lambda_in_Pi.pdf)
 
 ## FP
 - [De Goes, No More Transformers: High-Performance Effects in Scalaz 8](https://degoes.net/articles/effects-without-transformers)
