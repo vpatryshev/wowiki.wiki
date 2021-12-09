@@ -115,6 +115,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [every country's most popular beer](https://vinepair.com/features/external/beer-world-map-3000-full-web.jpg)
 - [CSS Art](https://yosracodes.hashnode.dev/how-i-make-css-art?utm_source=tldrnewsletter)
 - [Opensource Macos Apps](https://github.com/serhii-londar/open-source-mac-os-apps)
+- [David Lemire's science and technology links](https://lemire.me/blog/)
 
 ### Latex
 - [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
