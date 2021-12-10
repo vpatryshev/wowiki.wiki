@@ -131,6 +131,7 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [functional TV](https://www.youtube.com/user/FunctionalTV)
 - [S<sup>m</sup><sub>n</sub> theorem](https://en.wikipedia.org/wiki/Smn_theorem) (also called the translation lemma, parameter theorem, and the parameterization theorem) for a given programming language and positive integers m and n, there exists a particular algorithm that accepts as input the source code of a program with m + n free variables, together with m values. This algorithm generates source code that effectively substitutes the values for the first m free variables, leaving the rest of the variables free.
 - [Abstract Syntax and Variable Binding](http://homepages.inf.ed.ac.uk/gdp/publications/Abstract_Syn.pdf)
+- [APLicative Programming with Naperian Functors - Jeremy Gibbons (video)](https://www.youtube.com/watch?v=D1sT0xNrHIQ)
 
 
 
