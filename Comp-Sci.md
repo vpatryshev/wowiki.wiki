@@ -108,6 +108,7 @@
 - [Regex debugger](https://www.debuggex.com/)
 - [regex 101](regex101.com)
 - [rosie pattern language](https://gitlab.com/rosie-pattern-language/rosie)
+- [Parsing Expressions Grammar](https://en.wikipedia.org/wiki/Parsing_expression_grammar)
 - [Parboiled PEG parser](https://github.com/sirthias/parboiled2)
 - [orleanz, Livejournal IPS](https://github.com/orleanz/livejournal-ips)
 - [decompilers online](http://www.javadecompilers.com/)
