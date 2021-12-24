@@ -401,6 +401,7 @@
 - [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374)
 - [Jakob Hansen, Thomas Gebhart, Sheaf Neural Networks](https://arxiv.org/abs/2012.06333)
 - [Thomas Gebhart, Jakob Hansen, Paul Schrater, Knowledge Sheaves: A Sheaf-Theoretic Framework for Knowledge Graph Embedding](https://arxiv.org/abs/2110.03789)
+- [Jakob Hansen](http://jakobhansen.org/)
 
 ## Text
 ###  Latex
