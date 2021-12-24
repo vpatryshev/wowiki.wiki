@@ -399,6 +399,8 @@
 - [Optimal Brain Damage](https://proceedings.neurips.cc/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf)
 - [An Anatomy of Lie](https://jaytaylor.com/WWW19COMPANION-138--An_Anatomy_of_a_Lie-Discourse_Patterns_in_Customer_Complaints_Deception_Dataset.pdf)
 - [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374)
+- [Jakob Hansen, Thomas Gebhart, Sheaf Neural Networks](https://arxiv.org/abs/2012.06333)
+- [Thomas Gebhart, Jakob Hansen, Paul Schrater, Knowledge Sheaves: A Sheaf-Theoretic Framework for Knowledge Graph Embedding](https://arxiv.org/abs/2110.03789)
 
 ## Text
 ###  Latex
