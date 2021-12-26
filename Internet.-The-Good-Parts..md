@@ -59,6 +59,7 @@ Everything I want to keep is here.
 - [ublacklist - filters search outputs in your browser](https://github.com/iorate/uBlacklist)
 
 #### misc
+- [Where's Webb](https://jwst.nasa.gov/content/webbLaunch/whereIsWebb.html)
 - [list of lists of lists](https://en.wikipedia.org/wiki/List_of_lists_of_lists)
 - [wiki for arts, media and humanities](http://monoskop.org/Monoskop)
 - [Biochemical Pathways](http://biochemical-pathways.com/#/map/1)
