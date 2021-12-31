@@ -74,6 +74,7 @@
 - [WBJC station](https://www.wbjc.com/)
 - [Youtube music](https://music.youtube.com/tasteprofile)
 - [Sorabji, "Gulistan"](https://www.youtube.com/watch?v=gqjr5wgtztQ)
+- [Булгаков, Театральный Роман, читает Яковлев](https://www.youtube.com/watch?v=S5IiYdg221U)
 
 ### Скрябин (со слов С.Виницкого)
 Есть два разныхъ Скрябина - раннiй и позднiй. Раннiй это такой шопено-образный романтикъ конца 19 вѣка. Первая, вторая симфонiи, фортепiанный концертъ, мазурки и этюды какъ у Шопена, и т.д.
