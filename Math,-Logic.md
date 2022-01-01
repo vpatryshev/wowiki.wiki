@@ -201,6 +201,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Dmitri Pavlov](https://dmitripavlov.org/)
 - [M.Bukatin, Generalized Distances and Generalized Equalities](https://www.cs.brandeis.edu/~bukatin/distances_and_equalities.html)
 - [M.Bukatin, Partial Metrics and Quantale-valued Sets](https://www.cs.brandeis.edu/~bukatin/dist_eq_preprint.pdf)
+- [M.Bukatin, On Duality between Metric and Logical Viewpoints](https://www.cs.brandeis.edu/~bukatin/sumtopo2011.pdf)
 - [Quantale (nCatLab)](https://ncatlab.org/nlab/show/quantale)
 - [Guillaume Lample, François Charton, "Deep Learning for Symbolic Mathematics"](https://arxiv.org/abs/1912.01412)
 
