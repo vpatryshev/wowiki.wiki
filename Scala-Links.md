@@ -98,6 +98,8 @@
 # SBT
 - [project templates](https://www.scala-sbt.org/1.x/docs/sbt-new-and-Templates.html)
 
+# ML
+[DeepLearning.scala](https://github.com/ThoughtWorksInc/DeepLearning.scala)
 
 # Snippets
 ```
