@@ -66,6 +66,7 @@
 - [Чернавина. Побег из Гулага](https://www.sakharov-center.ru/asfcd/auth/?t=book&num=880)
 - [Гершман. Приключения Американца в России](https://www.sakharov-center.ru/asfcd/auth/?t=book&num=1016)
 - [Соловки. Юрий Безсонов](http://www.solovki.ca/people_18/bezsonov.php)
+- [Коллонтай А. Новая женщина](http://www.odinblago.ru/novaia_moral/1)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
