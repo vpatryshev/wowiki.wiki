@@ -118,6 +118,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [CSS Art](https://yosracodes.hashnode.dev/how-i-make-css-art?utm_source=tldrnewsletter)
 - [Opensource Macos Apps](https://github.com/serhii-londar/open-source-mac-os-apps)
 - [David Lemire's science and technology links](https://lemire.me/blog/)
+- [Enigma cracking, youtube](https://www.youtube.com/watch?v=qn_BBQEjCxI)
 
 ### Latex
 - [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
