@@ -171,6 +171,7 @@
 - [git from the inside out](https://maryrosecook.com/blog/post/git-from-the-inside-out)
 - [Git Toolbelt](https://github.com/nvie/git-toolbelt)
 - [Forgit](https://github.com/wfxr/forgit)
+- `brew install tig`
 
 ## DB
 - [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
