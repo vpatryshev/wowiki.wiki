@@ -196,6 +196,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [French level test](https://french.kwiziq.com/my-languages/french?fnStp=dshView)
 - [краткий курс корейского](https://thedeemon.dreamwidth.org/141772.html)
 - [talk to native speakers](italki.com)
+- [Уроки тибетского языка](https://disk.yandex.ru/d/FFW4nFjHGDOglA)
 
 ### Philosophy etc
 - [Star, Sorting Things Out](https://mitpress.mit.edu/books/sorting-things-out)
