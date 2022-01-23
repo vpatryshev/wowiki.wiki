@@ -164,6 +164,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [языковые семьи (language groups)[https://glav.dreamwidth.org/699206.html]
 - [Great Circle Mapper](http://www.gcmap.com)
 - [dark sky parks](https://www.darksky.org/our-work/conservation/idsp/parks/)
+- [world cellular coverage map](https://www.cellmapper.net/)
 
 #### Weather
 - [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
