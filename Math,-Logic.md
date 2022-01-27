@@ -135,6 +135,9 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Just Kidding: Understanding Identity Elimination in Homotopy Type Theory](https://homotopytypetheory.org/2011/04/10/just-kidding-understanding-identity-elimination-in-homotopy-type-theory/)
 - [Yuri Manin, Matilde Marcolli, Homotopy Theoretic and Categorical Models of Neural Information Networks](https://arxiv.org/abs/2006.15136)
 
+## Optics
+- [Profunctor optics, a categorical update, by Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Emily Pillmore, and Mario Rom´an](https://arxiv.org/pdf/2001.07488v1.pdf)
+
 ## General Math
 - [Patryshev, brief course in modern math](https://gumroad.com/l/lcbk02)
 - [Lehman, Leighton, Meyer, Mathematics for Computer Science (987 pages)](https://courses.csail.mit.edu/6.042/spring17/mcs.pdf), or [here](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), or [here](http://www.dave-reed.com/csc321.F13/LehmanLeightonMeyer.pdf)
