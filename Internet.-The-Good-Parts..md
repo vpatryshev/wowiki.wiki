@@ -59,6 +59,16 @@ Everything I want to keep is here.
 - [typeless numbers addition](https://i.pinimg.com/originals/50/bc/4b/50bc4b916b5ca39e01934f748d287879.jpg)
 - [ublacklist - filters search outputs in your browser](https://github.com/iorate/uBlacklist)
 
+#### search engines
+- [academic resources](www.refseek.com)
+- [20k world libraries](www.worldcat.org)
+- [springer, 10m scientific docs](https://link.springer.com)
+- [bioscience library](www.bioline.org.br)
+- [economics and related; 4m publications](http://repec.org)
+- [science.gov, 2200+ sites, 200m articles](www.science.gov)
+- [225m+ books in pdf](www.pdfdrive.com)
+- [100m science docs, 70% free](www.base-search.net)
+
 #### misc
 - [Where's Webb](https://jwst.nasa.gov/content/webbLaunch/whereIsWebb.html)
 - [Where's Tesla](https://www.whereisroadster.com/)
