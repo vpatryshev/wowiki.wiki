@@ -209,6 +209,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [M.Bukatin, On Duality between Metric and Logical Viewpoints](https://www.cs.brandeis.edu/~bukatin/sumtopo2011.pdf)
 - [Quantale (nCatLab)](https://ncatlab.org/nlab/show/quantale)
 - [Guillaume Lample, François Charton, "Deep Learning for Symbolic Mathematics"](https://arxiv.org/abs/1912.01412)
+- [Buzzard, The Future of Math](https://www.andrew.cmu.edu/user/avigad/meetings/fomm2020/slides/fomm_buzzard.pdf)
 
 
 ## Formal Methods
