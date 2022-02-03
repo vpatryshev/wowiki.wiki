@@ -132,6 +132,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [David Lemire's science and technology links](https://lemire.me/blog/)
 - [Enigma cracking, youtube](https://www.youtube.com/watch?v=qn_BBQEjCxI)
 - [Phone finder](https://www.gsmarena.com/search.php3?nThicknessMax=9&nWeightMax=170&nRamMin=4000&chkGPS=selected&s4Gs=2,5,12,13,14,17,30,66,71&s5Gs=71&sOSes=2&nOrder=2)
+- [Опись браузеров](http://freeadvice.ru/browsers.php)
 
 ### Latex
 - [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
