@@ -198,6 +198,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 ### Linguistics
 - [правильные ударения](http://ia100.mycdn.me/image?t=0&bid=804118005028&id=804118005028&plc=WEB&tkn=%2A3YzXZJlrnwb6yNYTJ4a4oK5PQ34)
+- [знаки препинания](https://www.facebook.com/alychagin/posts/5255294711168318)
 - [европейская система уровней владения языком](https://mipt.ru/education/chair/foreign_languages/articles/european_levels.php)
 - [dialang - language placement tests](https://dialangweb.lancaster.ac.uk/getals)
 - [languages: listening practice](http://www.listeningpractice.org/)
