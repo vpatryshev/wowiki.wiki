@@ -70,6 +70,7 @@ Concurrent Functional Programs)
 - [clintonmead/haskell_bits](https://github.com/clintonmead/haskell_bits)
 - [Milewski, Recursion Schemes for Higher Algebras](https://bartoszmilewski.com/2018/08/20/recursion-schemes-for-higher-algebras)
 - [Conal Elliott, Can functional programming be liberated from the von Neumann paradigm?](http://conal.net/blog/posts/can-functional-programming-be-liberated-from-the-von-neumann-paradigm)
+- [Haskell programmer evolution](http://www.willamette.edu/~fruehr/haskell/evolution.html)
 
 
 ### Coq
