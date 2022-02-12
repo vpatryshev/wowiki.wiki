@@ -36,7 +36,6 @@ Everything I want to keep is here.
 ### Internets
 #### Services
 - [Very inexpensive pharmacy](https://costplusdrugs.com/)
-- [World Search Engines, by country (sorry, in Russian)[http://search-world.ru/)
 - [Best free email service providers](https://www.briskbard.com/blog/?q=node/24)
 - [Meme creator](https://www.meme-arsenal.com/)
 - [Lucille Ball's gifs](https://tenor.com/search/lucille-ball-gifs)
@@ -67,6 +66,8 @@ Everything I want to keep is here.
 - [world population counter](https://population.io)
 
 #### search engines
+- [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html)
+- [World Search Engines, by country (sorry, in Russian)[http://search-world.ru/)
 - [academic resources](www.refseek.com)
 - [20k world libraries](www.worldcat.org)
 - [springer, 10m scientific docs](https://link.springer.com)
