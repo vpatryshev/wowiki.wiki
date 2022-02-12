@@ -66,7 +66,7 @@ Everything I want to keep is here.
 - [world population counter](https://population.io)
 
 #### search engines
-- [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html)
+- [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html) ([source](https://github.com/mosermichael/duckduckbang))
 - [World Search Engines, by country (sorry, in Russian)[http://search-world.ru/)
 - [academic resources](www.refseek.com)
 - [20k world libraries](www.worldcat.org)
