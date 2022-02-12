@@ -67,7 +67,7 @@ Everything I want to keep is here.
 
 #### search engines
 - [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html) ([source](https://github.com/mosermichael/duckduckbang))
-- [World Search Engines, by country (sorry, in Russian)[http://search-world.ru/)
+- [World Search Engines, by country (sorry, in Russian)](http://search-world.ru/)
 - [academic resources](www.refseek.com)
 - [20k world libraries](www.worldcat.org)
 - [springer, 10m scientific docs](https://link.springer.com)
