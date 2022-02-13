@@ -64,6 +64,7 @@ Everything I want to keep is here.
 - [people with the same last name](https://forebears.io)
 - [number of days you lived](https://www.yourmetricbirthday.com) 
 - [world population counter](https://population.io)
+- [Solar System Objects Positions](https://ssd.jpl.nasa.gov/)
 
 #### search engines
 - [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html) ([source](https://github.com/mosermichael/duckduckbang))
