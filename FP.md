@@ -1,9 +1,6 @@
 [FP Jargon Reference](https://github.com/hemanth/functional-programming-jargon)
 
 ## Misc+
-- [De Goes, No More Transformers: High-Performance Effects in Scalaz 8](https://degoes.net/articles/effects-without-transformers)
-- [Yokota, Stacking Futures with Either](https://eed3si9n.com/herding-cats/stacking-future-and-either.html)
-- [Yokota, Monad Transformers](https://eed3si9n.com/learning-scalaz/Monad+transformers.html)
 - [Morris, An Intuition for Optics](https://www.scalapeno2018.com/videos?pgid=jjnyrr8j-db1d4eae-840e-46ae-8fd5-066f5203d6c1)
 - [Szulc, "Let's write some FP code", youtube](https://www.scalapeno2018.com/videos?pgid=jjnyrr8j-db1d4eae-840e-46ae-8fd5-066f5203d6c1)
 - [Course of Advanced Functional Programming (youtube)](https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc)
@@ -13,11 +10,9 @@
 - [Kiselyov et al, Finally Tagless, Partially Evaluated](http://okmij.org/ftp/tagless-final/JFP.pdf)
 - [Kiselyov, Typed Tagless Final Interpreters](http://okmij.org/ftp/tagless-final/course/lecture.pdf)
 - [Bauer, Pretnar, Programming with Algebraic Effects and Handlers](http://math.andrej.com/wp-content/uploads/2012/03/eff.pdf)
-- [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
 - [Describing Data...with free applicative functors (and more)—Kris Nuttycombe](https://www.youtube.com/watch?v=oRLkb6mqvVM)
 - [Capriotti, Free Applicative Functors](https://arxiv.org/abs/1403.0749)
 - [Functional Design Patterns](https://www.slideshare.net/ScottWlaschin/fp-patterns-ndc-london2014)
-- [Lucius Gregory Meredith, Beyond the monadic API for delimited continuations](https://drive.google.com/file/d/0B5I9qM5f_1cfeGlMRUllMnRsZGc/view)
 - [VARMO VENE, CATEGORICAL PROGRAMMING WITH INDUCTIVE AND COINDUCTIVE TYPES](https://kodu.ut.ee/~varmo/papers/thesis.pdf)
 - [Data.Functor.Foldable](https://hackage.haskell.org/package/recursion-schemes-5.2.1/docs/Data-Functor-Foldable.html)
 - [Bird, Patterson, Generalised Folds for Nested Datatypes](http://citeseer.ist.psu.edu/viewdoc/download;jsessionid=19E9FE6EF8EE51EDD2D7959E6D8F2676?doi=10.1.1.42.1517&rep=rep1&type=pdf)
@@ -28,7 +23,6 @@
 - [Torre-Borre, Essence of Iterator Pattern](http://etorreborre.blogspot.com/2011/06/essence-of-iterator-pattern.html)
 - [Three Popular FP Myths](https://vpatryshev.wordpress.com/2017/01/07/three-popular-fp-myths)
 - [Neural Networks, Types, and Functional Programming](http://colah.github.io/posts/2015-09-NN-Types-FP/)
-- [Leinster, Where Do Monads Come From](https://golem.ph.utexas.edu/category/2012/09/where_do_monads_come_from.html#c042100)
 - [Tony Morris, Flip-Cons (youtube)](https://www.youtube.com/watch?v=GPwtT31zKRY)
 - [Tony Morris, Zippers](https://github.com/system-f/zippers)
 
@@ -131,6 +125,13 @@ Peter LeFanu Lumsdaine, A general definition of dependent type theories](https:/
 - [Tim Perrett, Understanding the State Monad](https://timperrett.com/2013/11/25/understanding-state-monad/)
 - [Simon PEYTON JONES, Tackling the Awkward Squad: monadic input/output, concurrency, exceptions, and foreign-language calls in Haskell](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/mark.pdf?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fsimonpj%2Fpapers%2Fmarktoberdorf%2Fmark.pdf)
 - [Greg Meredith, CtrlShift](https://drive.google.com/file/d/0B5I9qM5f_1cfeGlMRUllMnRsZGc/view)
+- [Монады и Аппликативы (monads and applicatives, in Russian](https://juan-gandhi.dreamwidth.org/1853116.html)
+- [De Goes, No More Transformers: High-Performance Effects in Scalaz 8](https://degoes.net/articles/effects-without-transformers)
+- [Yokota, Stacking Futures with Either](https://eed3si9n.com/herding-cats/stacking-future-and-either.html)
+- [Yokota, Monad Transformers](https://eed3si9n.com/learning-scalaz/Monad+transformers.html)
+- [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
+- [Lucius Gregory Meredith, Beyond the monadic API for delimited continuations(https://drive.google.com/file/d/0B5I9qM5f_1cfeGlMRUllMnRsZGc/view)
+- [Leinster, Where Do Monads Come From](https://golem.ph.utexas.edu/category/2012/09/where_do_monads_come_from.html#c042100)
 
 ## Other links
 - [Railway-oriented programming](https://fsharpforfunandprofit.com/posts/recipe-part2/)
