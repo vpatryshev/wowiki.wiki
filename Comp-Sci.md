@@ -222,7 +222,9 @@
 - [140 chars of javascript](https://www.dwitter.net/top)
 - [Selector level 3](https://www.w3.org/TR/selectors-3/)
 - [Selector level 4](https://drafts.csswg.org/selectors-4/)
-- [Volta, ani nstaller for JS apps, e.g. node](https://volta.sh)
+- [Volta, an installer for JS apps, e.g. node](https://volta.sh)
+- [How JavaScript Works behind the scenes?](https://blog.devgenius.io/how-javascript-works-behind-the-scenes-88c546173f32)
+- [Inside the JavaScript Engine](https://blog.devgenius.io/inside-the-javascript-engine-bb7b9f26e84b)
 - sounds of wind:
    ```
       var AMP = 0.5; // amplitude
