@@ -24,6 +24,7 @@
 
 ## zio
 - [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
+- [zio http on youtube](https://www.youtube.com/watch?v=If8_K_0rDnU)
 
 ## Fury
 - [github](https://github.com/propensive/fury)
