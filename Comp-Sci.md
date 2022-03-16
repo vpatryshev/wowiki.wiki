@@ -117,7 +117,8 @@
 - [L.C.Paulson, Machine Logic](https://lawrencecpaulson.github.io/)
 - [Conwaylife wiki](https://www.conwaylife.com/wiki/Main_Page)
 - [Kuklin's rookie training](https://git.kuklin.eu/pub/rookie-training-course)
-=- [Implementation of MIX in Scala](https://sciendo.com/article/10.1515/acss-2017-0017)
+- [Implementation of MIX in Scala](https://sciendo.com/article/10.1515/acss-2017-0017)
+- [Conway's life online](https://copy.sh/life/?gist=f3413564b1fa9c69f2bad4b0400b8090&step=512%C2%A0)
 
 
 ## Concurrency and parallelism
