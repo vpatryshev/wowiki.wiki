@@ -37,6 +37,7 @@
 - [Visualizing Lambda Calculus Reduction (paper)](http://www.itu.dk/people/sestoft/lamreduce/lamreduce1.pdf)
 - [lambda to combinators translator](http://ioccc.org/1998/fanf.hint)
 - [Typed Lambda Calculus with One Binder](https://www.cambridge.org/core/journals/journal-of-functional-programming/article/abs/typed-lambdacalculi-with-one-binder/4B1A0F23966F5E95A5D6658C176AFF99)
+- [Lambda Calculus in 383 Bytes](https://justine.lol/lambda/) - from [Justine Tunney's Web Page](https://justine.lol/)
 
 ## Types
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
