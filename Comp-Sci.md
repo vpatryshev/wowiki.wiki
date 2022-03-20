@@ -317,13 +317,14 @@
 - [Nix as a Homebrew replacement](https://www.youtube.com/watch?v=NYyImy-lqaA&t=1s)
 
 ### unix
-- ncdu
-- man ascii
-- cd -
-- python -m SimpleHTTPServer 8080 # servers current dir on http
-- du | sort -n
-- nc
-- apropos
+- `xattr -l (filepath) # will tell you where the file was downloaded from`
+- `ncdu`
+- `man ascii`
+- `cd -`
+- `python -m SimpleHTTPServer 8080 # servers current dir on http`
+- `du | sort -n`
+- `nc`
+- `apropos`
 - [scripts common](https://gitlab.com/bertrand-benoit/scripts-common)
 - [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
