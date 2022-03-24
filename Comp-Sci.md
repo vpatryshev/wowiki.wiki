@@ -325,6 +325,7 @@
 - `du | sort -n`
 - `nc`
 - `apropos`
+- [Wagner's ssh hints](https://www.wagner.pp.ru/fossil/advice/doc/trunk/ssh.md)
 - [scripts common](https://gitlab.com/bertrand-benoit/scripts-common)
 - [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
