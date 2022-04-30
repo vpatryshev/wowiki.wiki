@@ -142,6 +142,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Phone finder](https://www.gsmarena.com/search.php3?nThicknessMax=9&nWeightMax=170&nRamMin=4000&chkGPS=selected&s4Gs=2,5,12,13,14,17,30,66,71&s5Gs=71&sOSes=2&nOrder=2)
 - [Опись браузеров](http://freeadvice.ru/browsers.php)
 - [Core pathways of aging](https://www.lesswrong.com/posts/ui6mDLdqXkaXiDMJ5/core-pathways-of-aging)
+- [There's no such thing as legal name](https://hrlr.law.columbia.edu/files/2021/12/3_Baker-Green.pdf)
 
 ### Latex
 - [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
