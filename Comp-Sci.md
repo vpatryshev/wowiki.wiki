@@ -341,6 +341,7 @@
 - [Command Line Fu](https://www.commandlinefu.com/commands/browse)
 - [mcd, $_](https://vanja-y.dreamwidth.org/4779.html)
 - [fp in sh](https://quasimal.com/posts/2012-05-21-funsh.html)
+- [mdls all data from images and video](https://ss64.com/osx/mdls.html)
 - text to binary:
    ```
     $ echo 01234567 deadface | xxd -p -r > foo
