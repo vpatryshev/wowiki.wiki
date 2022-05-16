@@ -61,6 +61,7 @@ Everything I want to keep is here.
 - [typeless numbers addition](https://i.pinimg.com/originals/50/bc/4b/50bc4b916b5ca39e01934f748d287879.jpg)
 - [ublacklist - filters search outputs in your browser](https://github.com/iorate/uBlacklist)
 - [your profile in Google ads](https://adssettings.google.com/authenticated) 
+- [scripting Google docs](https://developers.google.com/apps-script/guides/docs)
 - [people with the same last name](https://forebears.io)
 - [number of days you lived](https://www.yourmetricbirthday.com) 
 - [world population counter](https://population.io)
