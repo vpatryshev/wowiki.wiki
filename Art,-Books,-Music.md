@@ -71,6 +71,7 @@
 - [Коллонтай А. Новая женщина](http://www.odinblago.ru/novaia_moral/1)
 - [The Dawn of Everything: A New History of Humanity](https://www.amazon.com/Dawn-Everything-New-History-Humanity/dp/0374157359)
 - [Maya Ahmed, Aspirations](https://maya.hmi-tech.in/aspirations/)
+- [audioboo.ru - tons of audiobooks, in Russian](https://audioboo.ru/)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
