@@ -1,4 +1,5 @@
 [FP Jargon Reference](https://github.com/hemanth/functional-programming-jargon)
+[all morphisms chart](https://twitter.com/bgavran3/status/1527420799950503971/photo/1)
 
 ## Misc+
 - [Morris, An Intuition for Optics](https://www.scalapeno2018.com/videos?pgid=jjnyrr8j-db1d4eae-840e-46ae-8fd5-066f5203d6c1)
