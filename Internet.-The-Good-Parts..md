@@ -180,6 +180,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 ### Maps and stats
 - [Мировой Атлас Данных](https://knoema.ru/atlas)
+- [animated globe of ancient Earth](https://dinosaurpictures.org/ancient-earth#240)
 - [Show My Street](http://showmystreet.com/)
 - [Tracking Coronavirus](https://bnonews.com/index.php/2020/04/the-latest-coronavirus-cases/)
 - [wordometer](https://www.worldometers.info/coronavirus/)
