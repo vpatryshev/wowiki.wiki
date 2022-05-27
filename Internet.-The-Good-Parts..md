@@ -66,6 +66,7 @@ Everything I want to keep is here.
 - [number of days you lived](https://www.yourmetricbirthday.com) 
 - [world population counter](https://population.io)
 - [Solar System Objects Positions](https://ssd.jpl.nasa.gov/)
+- [plain text UML tool](https://vak.dreamwidth.org/891889.html)
 
 #### search engines
 - [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html) ([source](https://github.com/mosermichael/duckduckbang))
