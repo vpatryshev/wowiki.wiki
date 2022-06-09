@@ -330,6 +330,7 @@
 - [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
 - [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
+- [Bash scripting cheatsheet](https://devhints.io/bash)
 - [J.Carlson, Embedded Linux](https://jaycarlson.net/embedded-linux/)
 - [habr, приемчики](https://habr.com/ru/post/221273/)
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
