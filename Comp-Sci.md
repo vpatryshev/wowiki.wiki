@@ -202,7 +202,7 @@
 - [Voigtländer, Asymptotic Improvement of Computations over Free Monads](https://www.janis-voigtlaender.eu/Voi08d.html)
 - [Monatron](https://www.fceia.unr.edu.ar/~mauro/monatron/index.html)
 - [Winitzki's explanations (in Russian)](https://juan-gandhi.dreamwidth.org/4962221.html?thread=133104813#cmt133104813)
-
+- [Haskell in Python, by Tony Morris](https://github.com/qfpl/hpython)
 ### Java
 - [online decompilers](http://www.javadecompilers.com/)
 - [good practices in Java 6 (my slides)](http://tinyurl.com/goodjava6)
