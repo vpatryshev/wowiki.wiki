@@ -2,6 +2,7 @@
 - [single command scala setup](https://alexarchambault.github.io/posts/2020-09-21-cs-setup.html)
 - [Mateusz Kubuszok, Things you need to know about JVM (that matter in Scala)](https://leanpub.com/jvm-scala-book)
 - [Parboiled PEG parser](https://github.com/sirthias/parboiled2)
+- [bloop](https://scalacenter.github.io/bloop/docs/what-is-bloop)
 
 ## optics
 - [Monocle 3 slides](https://blog.fp-tower.com/monocle-3-a-peek-into-the-future/#1)
