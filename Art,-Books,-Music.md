@@ -72,6 +72,7 @@
 - [The Dawn of Everything: A New History of Humanity](https://www.amazon.com/Dawn-Everything-New-History-Humanity/dp/0374157359)
 - [Maya Ahmed, Aspirations](https://maya.hmi-tech.in/aspirations/)
 - [audioboo.ru - tons of audiobooks, in Russian](https://audioboo.ru/)
+- [Хори Тацуо. Крепчает ветер](https://syg.ma/@shchshch/khori-tatsuo-kriepchaiet-vietier)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
