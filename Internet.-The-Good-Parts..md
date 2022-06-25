@@ -68,6 +68,7 @@ Everything I want to keep is here.
 - [Solar System Objects Positions](https://ssd.jpl.nasa.gov/)
 - [plain text UML tool](https://vak.dreamwidth.org/891889.html)
 - [color converter online](https://rgb.to/)
+- [graphs of functions builder](https://www.desmos.com/calculator/pf5aqfpxmz)
 
 #### search engines
 - [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html) ([source](https://github.com/mosermichael/duckduckbang))
