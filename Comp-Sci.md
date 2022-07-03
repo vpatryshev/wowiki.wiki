@@ -305,10 +305,6 @@
 - [Scala programmer's view of Rust](https://beachape.com/blog/2017/05/24/rust-from-scala/)
 - [Writing Compiler in Rust](https://thume.ca/2019/04/18/writing-a-compiler-in-rust/)
 
-### Salesforce Apex
-- [R library, strings](https://developer.salesforce.com/forums/?id=9060G0000005aQLQAY)
-- [Awesome Salesforce](https://github.com/mailtoharshit/awesome-salesforce)
-
 ## OS
 - [historical OS collection](https://winworldpc.com/library/operating-systems)
 - [retroBSD, github](https://github.com/RetroBSD/retrobsd-early)
@@ -317,6 +313,7 @@
 - [Nix as a Homebrew replacement](https://www.youtube.com/watch?v=NYyImy-lqaA&t=1s)
 
 ### unix
+- [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
 - `xattr -l (filepath) # will tell you where the file was downloaded from`
 - `ncdu`
 - `man ascii`
