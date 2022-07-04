@@ -389,7 +389,11 @@
 - [Pandoc github repo](https://github.com/jgm/pandoc/wiki/User-contributed-templates)
 - [math fonts, bbold](http://www.math.union.edu/~dpvc/jsmath/download/extra-fonts/bbold10/bbold10.html)
 - [Wandmalfarbe/pandoc-latex-template](https://github.com/Wandmalfarbe/pandoc-latex-template/blob/master/examples/custom-titlepage/custom-titlepage.md)
-###
+#### Tikz
+[tikz actions](https://tikz.dev/tikz-actions)
+[Zofia Walczak, Graphic in Latex using Tikz](https://tug.org/TUGboat/tb29-1/tb91walczak.pdf)
+
+### etc...
 - [Jekyll's md](https://www.markdownguide.org/tools/jekyll/)
 
 ## Graphics
