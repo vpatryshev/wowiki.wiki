@@ -152,6 +152,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 ### Latex
 - [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
+- [Latex arrows](https://garsia.math.yorku.ca/MPWP/LATEXmath/node9.html)
 - [LaTeX_on_AoPS](https://artofproblemsolving.com/wiki/index.php/LaTeX:LaTeX_on_AoPS)
 - [unicodeit.net](https://www.unicodeit.net/) - converts your latex to unicode
 
