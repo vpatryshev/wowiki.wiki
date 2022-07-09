@@ -198,6 +198,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [dark sky parks](https://www.darksky.org/our-work/conservation/idsp/parks/)
 - [world cellular coverage map](https://www.cellmapper.net/)
 - [flightradar](https://www.flightradar24.com/TCMFY/2ad3699a)
+- [thunderstorms](https://www.blitzortung.org/en/live_dynamic_maps3.php)
 
 #### Weather
 - [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
