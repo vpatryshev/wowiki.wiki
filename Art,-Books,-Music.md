@@ -1,6 +1,7 @@
 
 
 ## Books
+- [very short introductions](https://www.veryshortintroductions.com/)
 - [millions of books here](https://z-lib.org/)
 - [books on wiki](https://wikipedialibrary.wmflabs.org/users/my_library/)
 - [librivox: tons of audiobooks](https://librivox.org/)
