@@ -2,7 +2,6 @@
 [all morphisms chart](https://twitter.com/bgavran3/status/1527420799950503971/photo/1)
 
 ## Misc+
-- [Morris, An Intuition for Optics](https://www.scalapeno2018.com/videos?pgid=jjnyrr8j-db1d4eae-840e-46ae-8fd5-066f5203d6c1)
 - [Szulc, "Let's write some FP code", youtube](https://www.scalapeno2018.com/videos?pgid=jjnyrr8j-db1d4eae-840e-46ae-8fd5-066f5203d6c1)
 - [Course of Advanced Functional Programming (youtube)](https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc)
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
@@ -113,6 +112,9 @@ Peter LeFanu Lumsdaine, A general definition of dependent type theories](https:/
 ### Optics
 - [Optics by Example, book](https://leanpub.com/optics-by-example)
 - [An Intuition for Optics BY TONY MORRIS](https://about.chatroulette.com/posts/optics/)
+- [Morris, An Intuition for Optics](https://www.scalapeno2018.com/videos?pgid=jjnyrr8j-db1d4eae-840e-46ae-8fd5-066f5203d6c1)
+- [Keno Fischer, Terminology, autodifferentiation, optical functors, Julia](https://gist.github.com/Keno/4a6507b75288b1fe671e9d1cc683014f)
+
 
 ## Concurrency
 - [Non-blocking transaction atomicity](http://www.bailis.org/blog/non-blocking-transactional-atomicity/)
