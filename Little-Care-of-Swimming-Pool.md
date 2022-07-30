@@ -1,4 +1,4 @@
-# The Least You Can Do To Keep Your Salt Water Pool Ok
+# The Least You Can Do To Maintain Your Salt Water Pool
 
 When the system is configured properly, hardly anything should be done except cleaning the skimmer and the [pool cleaner](https://www.maytronics.com/en-us/) - I have [this one](https://www.wellbots.com/products/maytronics-dolphin-triton-with-powerstream?variant=23042538504240)
 
