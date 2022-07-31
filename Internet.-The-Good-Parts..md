@@ -230,6 +230,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [multikulti.ru][https://www.multikulti.ru/]
 - [letter case](https://en.wikipedia.org/wiki/Letter_case)
 - [French level test](https://french.kwiziq.com/my-languages/french?fnStp=dshView)
+- [pronunciation](https://forvo.com/word/je_dors_-_j%27adore/)
 - [краткий курс корейского](https://thedeemon.dreamwidth.org/141772.html)
 - [talk to native speakers](italki.com)
 - [Уроки тибетского языка](https://disk.yandex.ru/d/FFW4nFjHGDOglA)
