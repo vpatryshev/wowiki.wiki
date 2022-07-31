@@ -77,7 +77,9 @@ Water in the pool makes this cycle:
 - this water is pumped into two jets which are strategically placed to direct the surface flow towards the skimmer (leaving the bottom to the cleaner machine to work on).
 
 The pump controls the flow; normally, the whole volume of water should go through the system twice a day.
-The pump can control the flow by schedule. Since the chlorine is getting out of water when the sun shines, we need to run more water during the day, and less when the sun is down. I also have a break in the flow between 5:30 and 8:30 in the morning, so that the pool a) looks quiet and nice, and b) there's no smell of chlorine (to which I'm too sensitive). Chlorinator does not work when there's no flow.
+The pump can control the flow by schedule. Since the chlorine is getting out of water when the sun shines, we need to run more water during the day, and less when the sun is down. I also have a break in the flow between 5:30 and 8:30 in the morning, so that the pool a) looks quiet and nice, and b) there's no smell of chlorine (to which I'm too sensitive). The chlorinator does not work when there's no flow.
 
+The water level is never guaranteed. It's natural to expect that the level is high enough to make the surface water get easily into the skimmer. Having the level at the middle of the skimmer opening is considered normal; but of course you can have it a bit higher, or a bit lower.
 
+Water evaporates, it may also leak mysteriously. Rains adds water. But we have to add water; there's a hose with a valve that supplies additional water. In our case, the valve is controlled over the phone. We have to be careful: turning it for more than two hours may be bad for the well pump. Two hours of water coming from the hose raises about one inch of water level.
 
