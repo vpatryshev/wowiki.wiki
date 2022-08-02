@@ -12,7 +12,6 @@ Here's the pool cleaner:
 It is now open. It usually lives under water, and does his job once a day or two or three (see the controller below).
 Pull it out of water (by the cable, and when you see the handle, take the handle, and take it out of water; open the lid, take out its skimmer, and dump all those leaves and insects anywhere on the lawn).
 
-If you want to run the cleaner (make sure it's in the water), you can press the main button, see the picture: ![cleaner controller](https://github.com/vpatryshev/wowiki/blob/master/img/IMG_1371_400k.jpg?raw=true)
+Run the cleaner e.g. once a week. (make sure it's in the water). For that, on the cleaner power controller, press the main button, see the picture: ![cleaner controller](https://github.com/vpatryshev/wowiki/blob/master/img/IMG_1371_400k.jpg?raw=true)
 
-Or choose button 1 or 2 or 3, meaning "cleaning once a day", "once in two days", "once in three days"
-
+The machine will run for three hours. It's not recommended to go swimming while it's walking around, so it's better to start it after using the pool.
