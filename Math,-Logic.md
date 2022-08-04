@@ -170,6 +170,8 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
   - [Krohn-Rhodes](https://en.wikipedia.org/wiki/Krohn%E2%80%93Rhodes_theory)
 
 ## Misc
+### Lawvere
+- [Complete Lawvere Works](https://github.com/mattearnshaw/lawvere)
 ### Baez
   - [Baez, Stay, Rosetta Stone](https://math.ucr.edu/home/baez/rosetta.pdf)
   - [Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
