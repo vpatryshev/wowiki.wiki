@@ -1,5 +1,7 @@
 # The Least You Can Do To Maintain Your Salt Water Pool
 
+(See [this doc](https://github.com/vpatryshev/wowiki/wiki/Big-Care-of-Swimming-Pool) for a full descriptions of what should be done in the long run with your pool - all equipment, all chemicals etc. Except for winterizing.
+
 When the system is configured properly, hardly anything should be done except cleaning the skimmer and the [pool cleaner](https://www.maytronics.com/en-us/) - I have [this one](https://www.wellbots.com/products/maytronics-dolphin-triton-with-powerstream?variant=23042538504240)
 
 To clean the skimmer just take it out and dump all those dead leaves, mice, frogs, insects onto the laun. 
