@@ -149,6 +149,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [There's no such thing as legal name](https://hrlr.law.columbia.edu/files/2021/12/3_Baker-Green.pdf)
 - [dumb password rules](https://github.com/duffn/dumb-password-rules)
 - [buy bicycle in France](https://www.troc-velo.com/fr-fr/category/velos-complets/route)
+- [tmobile secret codes](https://www.ussdcode.in/ussd/t-mobile-secret-codes/)
 
 ### Latex
 - [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
