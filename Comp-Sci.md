@@ -391,6 +391,7 @@
 - [math fonts, bbold](http://www.math.union.edu/~dpvc/jsmath/download/extra-fonts/bbold10/bbold10.html)
 - [Wandmalfarbe/pandoc-latex-template](https://github.com/Wandmalfarbe/pandoc-latex-template/blob/master/examples/custom-titlepage/custom-titlepage.md)
 #### Tikz
+[full document, 300+pages](https://ctan.math.washington.edu/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf)
 [tikz actions](https://tikz.dev/tikz-actions)
 [Zofia Walczak, Graphic in Latex using Tikz](https://tug.org/TUGboat/tb29-1/tb91walczak.pdf)
 
