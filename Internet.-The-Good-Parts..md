@@ -306,6 +306,7 @@ safe=off&q=prius+software+hacks&oq=prius+software+hacks&gs_l=psy-ab.3..0.14132.2
 - [Radio 3 en RTVE](https://www.rtve.es/radio/radio3/)
 - [Mark Staley, Understanding Quaternions and the Dirac Belt Trick](https://arxiv.org/pdf/1001.1778.pdf) - that's about 4d and electron's spin 1/2
 - [Corded-Angle-Grinder](https://www.lowes.com/pd/DEWALT-4-5-in-7-5-Amp-Paddle-Switch-Corded-Angle-Grinder/50200183)
+- [Step-by-Step Massage Therapy Protocols for Common Conditions](https://www.amazon.com/gp/product/0781787157/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0)
 
 ### Pool care
 - [how-to-maintain-a-salt-water-pool-](https://poolcarespecialists.com/2020/04/02/how-to-maintain-a-salt-water-pool-a-complete-guide/)
