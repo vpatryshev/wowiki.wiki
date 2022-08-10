@@ -120,6 +120,7 @@
 - [Implementation of MIX in Scala](https://sciendo.com/article/10.1515/acss-2017-0017)
 - [Conway's life online](https://copy.sh/life/?gist=f3413564b1fa9c69f2bad4b0400b8090&step=512%C2%A0)
 - [10 useful Python scripts](https://vak.dreamwidth.org/908091.html)
+- [Konovalov](https://alexknvl.com/posts/)
 
 
 ## Concurrency and parallelism
