@@ -213,6 +213,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Quantale (nCatLab)](https://ncatlab.org/nlab/show/quantale)
 - [Guillaume Lample, François Charton, "Deep Learning for Symbolic Mathematics"](https://arxiv.org/abs/1912.01412)
 - [Buzzard, The Future of Math](https://www.andrew.cmu.edu/user/avigad/meetings/fomm2020/slides/fomm_buzzard.pdf)
+- [Counterexamples in Topology](https://en.wikipedia.org/wiki/Counterexamples_in_Topology)
 
 
 ## Formal Methods
