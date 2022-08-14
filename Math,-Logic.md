@@ -19,6 +19,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Kleene's T predicate](https://en.wikipedia.org/wiki/Kleene%27s_T_predicate) Informally, the T predicate tells whether a particular computer program will halt when run with a particular input, and the corresponding U function is used to obtain the results of the computation if the program does halt.
 - [Rice's theorem](https://en.wikipedia.org/wiki/Rice%27s_theorem) all non-trivial, semantic properties of programs are undecidable.
 - [Dana S. Scott, A Timeline for Logic, λ-Calculus, and Programming Language Theory](http://fm.csl.sri.com/SSFT15/Timeline.pages.pdf)
+- [An Interview with Dana Scott](https://cacm.acm.org/magazines/2022/8/262915-an-interview-with-dana-scott/fulltext)
 - [Tobias Ganzow and Lukasz Kaiser, New Algorithm for Weak Monadic Second-Order Logic on Inductive Structures](https://logic.rwth-aachen.de/~kaiser/weak_mso_composition.pdf)
 - [De Bruijn Monads](https://web.math.unifi.it/~maggesi/talks/2017-04-26-fpfm.pdf)
 - [The technical part of Godel’s proof](https://sbseminar.wordpress.com/2009/12/07/the-technical-part-of-godels-proof/)
