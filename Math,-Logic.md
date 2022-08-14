@@ -175,6 +175,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 ### Baez
   - [Baez, Stay, Rosetta Stone](https://math.ucr.edu/home/baez/rosetta.pdf)
   - [Mysteries of Counting](https://math.ucr.edu/home/baez/counting/counting.pdf)
+  - [Deep Learning for a Categorist (slides)](https://math.ucr.edu/home/baez/mathematical/ACTUCR/Master_Deep_Learning_for_the_Working_Category_Theorist.pdf)
 ### Bartosz
   - [Free Monoids, Functors, Categorically!](https://bartoszmilewski.com/2018/05/16/free-monoidal-functors-categorically/)
   - [Tambara Modules](https://bartoszmilewski.com/2016/01/21/tambara-modules/)
