@@ -26,6 +26,7 @@
 - [Tony Morris, Flip-Cons (youtube)](https://www.youtube.com/watch?v=GPwtT31zKRY)
 - [Tony Morris, Zippers](https://github.com/system-f/zippers)
 - [Altenkirch, Categories for the lazy functional programmer](https://www.cs.nott.ac.uk/~psztxa/mgs.2022/index.html)
+- [Stream Monad](https://juan-gandhi.dreamwidth.org/3653359.html)
 
 ## Lambda
 - [Federico Aschieri, Francesco A. Genco, ⅋ means Parallel: Multiplicative Linear Logic Proofs as
