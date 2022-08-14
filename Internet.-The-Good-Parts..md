@@ -81,6 +81,7 @@ Everything I want to keep is here.
 - [science.gov, 2200+ sites, 200m articles](www.science.gov)
 - [225m+ books in pdf](www.pdfdrive.com)
 - [100m science docs, 70% free](www.base-search.net)
+
 Also,
 [www.refseek.com](http://www.refseek.com/?fbclid=IwAR2wLRvgvdwnwe0FDcvHOGPCIWu3APyZObbBdMtcu9XjEzbjn1i5oSltzv8) – поисковик по академическим ресурсам. Более миллиарда источников: энциклопедии, монографии, журналы.
 [www.worldcat.org](https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.worldcat.org%2F%3Ffbclid%3DIwAR2dN1pe8aF4PABAf6Nbfsxu2aXEl_00Elw9lkJeodk-vXt3RagWM0-WvYQ&h=AT1PyP2BlFoXsSauXufpaRCNt9OhEcDqGinmTaqxrY-urZ-i3pV6O9S8O8IfOcZejCfbKfvMKvwMPTVZd-AIrg0WNcI7tN5vySqSgRwACqbmWnYxJdThsRe2DdLGosIYkQgXN0kTpdEgKHFlDw4pskI&__tn__=-UK-y-R&c[0]=AT2y0EwA2YRyxrKQlZvbOz9wXwoSSJJNNSXQVqz-J-HmoiSc0W6k8e062aoNGPtn9wu1V-Vwj_3IhZYCXlUZ0lpF9nrrNE79DDxiA9voHt5NV_SiqYtS9PNUl2LXUwYaMwqlz0BSBbTw0QavA952FxkhfpJCer326gze4H5WA_aBVP4tS0pgWLOGLR6ew1TzbKAyd9U2d-2YVg505w) – поиск по содержимому 20 тысяч мировых библиотек. Узнаете, где лежит ближайшая нужная вам редкая книга.
