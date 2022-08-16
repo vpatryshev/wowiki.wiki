@@ -74,6 +74,7 @@
 - [Maya Ahmed, Aspirations](https://maya.hmi-tech.in/aspirations/)
 - [audioboo.ru - tons of audiobooks, in Russian](https://audioboo.ru/)
 - [Хори Тацуо. Крепчает ветер](https://syg.ma/@shchshch/khori-tatsuo-kriepchaiet-vietier)
+- [Moser, Teach Your Children Well](https://github.com/MoserMichael/teach-your-children-well)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
