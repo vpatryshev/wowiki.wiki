@@ -271,6 +271,9 @@
       }
    ```
 
+### Lisp
+- [Loving Common Lisp, or the Savvy Programmer's Secret Weapon](https://leanpub.com/lovinglisp)
+
 ### Python
 - [collection of scripts](https://github.com/anhinga/2019-python-drafts)
 - [scalapy](github.com/shadaj/scalapy)
