@@ -193,6 +193,9 @@
 - [compiler exlorer (Godbolt)](https://godbolt.org/)
 - [Semi-Automated Reasoning About Non-Determinism in C Expressions](https://cs.ru.nl/~dfrumin/wpc/iris-c-monad.pdf)
 
+### Egison
+- [Egison Programming Language](https://www.egison.org/)
+
 ### Forth
 - [Sector Forth](https://github.com/cesarblum/sectorforth)
 - [MiniForth, arduino](https://github.com/ttsiodras/MiniForth/)
