@@ -95,7 +95,7 @@ Also,
 
 #### misc
 - [Where's Webb](https://jwst.nasa.gov/content/webbLaunch/whereIsWebb.html)
-- [Where's Tesla](https://www.whereisroadster.com/)
+\- [Where's Tesla](https://www.whereisroadster.com/)
 - [list of lists of lists](https://en.wikipedia.org/wiki/List_of_lists_of_lists)
 - [wiki for arts, media and humanities](http://monoskop.org/Monoskop)
 - [Biochemical Pathways](http://biochemical-pathways.com/#/map/1)
@@ -161,6 +161,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [dumb password rules](https://github.com/duffn/dumb-password-rules)
 - [buy bicycle in France](https://www.troc-velo.com/fr-fr/category/velos-complets/route)
 - [tmobile secret codes](https://www.ussdcode.in/ussd/t-mobile-secret-codes/)
+- [mushrooms detection](https://boletes.wpamushroomclub.org/)
 
 ### Latex
 - [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
