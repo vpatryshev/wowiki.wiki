@@ -27,6 +27,7 @@
 - [Tony Morris, Zippers](https://github.com/system-f/zippers)
 - [Altenkirch, Categories for the lazy functional programmer](https://www.cs.nott.ac.uk/~psztxa/mgs.2022/index.html)
 - [Stream Monad](https://juan-gandhi.dreamwidth.org/3653359.html)
+- [Erik Meijer on FP](http://queue.acm.org/detail.cfm?id=2611829)
 
 ## Lambda
 - [Federico Aschieri, Francesco A. Genco, ⅋ means Parallel: Multiplicative Linear Logic Proofs as
