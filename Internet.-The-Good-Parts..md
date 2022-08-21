@@ -71,6 +71,7 @@ Everything I want to keep is here.
 - [graphs of functions builder](https://www.desmos.com/calculator/pf5aqfpxmz)
 
 #### search engines
+- [brave.com](https://search.brave.com/)
 - [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html) ([source](https://github.com/mosermichael/duckduckbang))
 - [World Search Engines, by country (sorry, in Russian)](http://search-world.ru/)
 - [academic resources](www.refseek.com)
