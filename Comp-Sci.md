@@ -123,7 +123,7 @@
 - [Conway's life online](https://copy.sh/life/?gist=f3413564b1fa9c69f2bad4b0400b8090&step=512%C2%A0)
 - [10 useful Python scripts](https://vak.dreamwidth.org/908091.html)
 - [Konovalov](https://alexknvl.com/posts/)
-
+- [SOVIET COMPUTER SOFTWARE AND APPLICATIONS IN THE 1980 S](https://www.ucis.pitt.edu/nceeer/1989-801-5-2-Judy.pdf)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
@@ -399,10 +399,6 @@
 - [Pandoc github repo](https://github.com/jgm/pandoc/wiki/User-contributed-templates)
 - [math fonts, bbold](http://www.math.union.edu/~dpvc/jsmath/download/extra-fonts/bbold10/bbold10.html)
 - [Wandmalfarbe/pandoc-latex-template](https://github.com/Wandmalfarbe/pandoc-latex-template/blob/master/examples/custom-titlepage/custom-titlepage.md)
-#### Tikz
-[full document, 300+pages](https://ctan.math.washington.edu/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf)
-[tikz actions](https://tikz.dev/tikz-actions)
-[Zofia Walczak, Graphic in Latex using Tikz](https://tug.org/TUGboat/tb29-1/tb91walczak.pdf)
 
 ### etc...
 - [Jekyll's md](https://www.markdownguide.org/tools/jekyll/)
@@ -417,8 +413,11 @@
 ### XYPIC
 - [reference](http://texdoc.net/texmf-dist/doc/generic/xypic/xyrefer.pdf)
 ### Tikz
+- [full document, 300+pages](https://ctan.math.washington.edu/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf)
+- [tikz actions](https://tikz.dev/tikz-actions)
 - [diagrams](https://texample.net/tikz/examples/tag/diagrams/)
 - [graphs](https://texample.net/tikz/examples/graph/)
+- [Zofia Walczak, Graphic in Latex using Tikz](https://tug.org/TUGboat/tb29-1/tb91walczak.pdf)
 
 ### Hardware
 - [FPP ref sheet from Intel](https://software.intel.com/sites/default/files/managed/ae/01/floating-point-reference-sheet.pdf)
