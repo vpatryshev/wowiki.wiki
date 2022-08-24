@@ -61,7 +61,7 @@
 - [4. Z-Notation](https://tinyurl.com/coen385-4)
 - [5. Pi-Calculus](https://tinyurl.com/coen385-5)
 - [6. Introduction to Specification Language (TLA+)](https://tinyurl.com/coen385-6)
-- [7. ]Elements of Algebra(https://tinyurl.com/coen385-7)
+- [7. Elements of Algebra](https://tinyurl.com/coen385-7)
 - [8. Category Theory - 1](https://tinyurl.com/coen385-8)
 - [9. Category Theory - 2](https://tinyurl.com/coen385-9)
 
