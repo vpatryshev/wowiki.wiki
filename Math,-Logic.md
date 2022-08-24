@@ -28,6 +28,8 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [David Spivak - A summary of categorical structures in Poly](https://arxiv.org/abs/2202.00534)
 - [Gödel's proof of god's existence](https://page.mi.fu-berlin.de/cbenzmueller/papers/C40.pdf)
 
+- [automating mathematics](https://siddhartha-gadgil.github.io/automating-mathematics/)
+
 ## Toposes
 - [A.Joyal, Topos Theory, youtube](https://www.youtube.com/watch?v=Ro8KoFFdtS4&t=1631s)
 - [Topos Colloquium online](https://topos.site/topos-colloquium/)
