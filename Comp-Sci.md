@@ -137,6 +137,9 @@
 - [The DCI Architecture: A New Vision of Object-Oriented Programming by Trygve Reenskaug and James O. Coplien](https://www.artima.com/articles/dci_vision.html)
 - [Foundations of Probabilistic Programming](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/819623B1B5B33836476618AC0621F0EE/9781108488518AR.pdf/Foundations_of_Probabilistic_Programming.pdf?event-type=FTLA)
 - [Gemeny, Gemeny. Resurrecting Obsolete Computers](https://descanso.jpl.nasa.gov/RCSGSO/Paper/A0053Paper.pdf)
+- [Scuttlebutt: Decentralized Apps](https://vinsent-ru.dreamwidth.org/1015633.html)
+  - [https://ssbc.github.io/scuttlebutt-protocol-guide/](https://ssbc.github.io/scuttlebutt-protocol-guide/)
+  - [https://handbook.scuttlebutt.nz/](https://handbook.scuttlebutt.nz/)
 
 ## Git
 - [GITHUB personal access to](https://medium.com/@ginnyfahs/github-error-authentication-failed-from-command-line-3a545bfd0ca8)
