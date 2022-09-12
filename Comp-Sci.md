@@ -322,6 +322,9 @@
 - [historical OS collection](https://winworldpc.com/library/operating-systems)
 - [retroBSD, github](https://github.com/RetroBSD/retrobsd-early)
 
+### Mac Quirks
+- System Integrity Protection. Лечится через csrutil из recovery mode.
+
 ### NIX
 - [Nix as a Homebrew replacement](https://www.youtube.com/watch?v=NYyImy-lqaA&t=1s)
 
