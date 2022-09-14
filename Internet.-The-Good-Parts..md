@@ -249,6 +249,10 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [краткий курс корейского](https://thedeemon.dreamwidth.org/141772.html)
 - [talk to native speakers](italki.com)
 - [Уроки тибетского языка](https://disk.yandex.ru/d/FFW4nFjHGDOglA)
+#### Learning apps/sites
+- [lingodeer](https://www.lingodeer.com/)
+- [duolingo](https://www.duolingo.com/)
+- [mango languages](https://mangolanguages.com/)
 
 ### Philosophy etc
 - [Star, Sorting Things Out](https://mitpress.mit.edu/books/sorting-things-out)
