@@ -4,7 +4,6 @@
 - [Top 24 Programming Errors](https://www.sans.org/top25-software-errors/)
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
 - [sharpc. Теорминимум для программиста](https://sharpc.livejournal.com/67583.html)
-- [Панчул. От физики к программированию](https://panchul.livejournal.com/184647.html)
 - [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
 - [Null Island](https://en.wikipedia.org/wiki/Null_Island)
 - [Paul Graham, How to Think for Yourself](http://paulgraham.com/think.html)
@@ -317,6 +316,7 @@
 - [A Scala DSL for Rust code generation](https://chschulte.github.io/teaching/theses/TRITA-ICT-EX-2018:171.pdf)
 - [Scala programmer's view of Rust](https://beachape.com/blog/2017/05/24/rust-from-scala/)
 - [Writing Compiler in Rust](https://thume.ca/2019/04/18/writing-a-compiler-in-rust/)
+- [How to Learn Modern Rust (github)](https://github.com/joaocarvalhoopen/How_to_learn_modern_Rust?utm_source=tldrnewsletter)
 
 ## OS
 - [historical OS collection](https://winworldpc.com/library/operating-systems)
@@ -327,6 +327,8 @@
 
 ### NIX
 - [Nix as a Homebrew replacement](https://www.youtube.com/watch?v=NYyImy-lqaA&t=1s)
+- [slides](http://philandstuff.github.io/pf-deployment/#/)
+- [PhD Thesis](https://edolstra.github.io/pubs/phd-thesis.pdf)
 
 ### unix
 - [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
