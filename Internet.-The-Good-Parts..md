@@ -163,6 +163,12 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [buy bicycle in France](https://www.troc-velo.com/fr-fr/category/velos-complets/route)
 - [tmobile secret codes](https://www.ussdcode.in/ussd/t-mobile-secret-codes/)
 - [mushrooms detection](https://boletes.wpamushroomclub.org/)
+#### VPN
+- [how to create a free vpn on aws](https://towardsdatascience.com/how-to-create-a-free-vpn-server-on-aws-655ca3b3ff32)
+- [docker open vpn](https://github.com/kylemanna/docker-openvpn)
+- [outline vpn](https://t.me/OutlineVpnOfficial), [credentials](https://t.me/OutlineVpnOfficial)
+- multivadVPN, VeePN
+
 
 ### Latex
 - [Latex chars ref](http://tug.ctan.org/info/symbols/comprehensive/symbols-letter.pdf)
