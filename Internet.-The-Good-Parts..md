@@ -148,6 +148,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [коми кыв йылысь](https://kv.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B8_%D0%BA%D1%8B%D0%B2)
 - [Интервью с Керенским, ютьюб](https://www.youtube.com/watch?v=EDCT5BnJVzg)
 - [Tools store](https://www.harryepstein.com/)
+- [Bardeen - personal productivity, comp work automation with AI](https://www.bardeen.ai/personal-productivity)
 - [robots dancing](https://youtu.be/YmbyIqRjocY)
 - [Feynman's lectures on quantum physics](https://feynmanlectures.caltech.edu/III_toc.html)
 - [every country's most popular beer](https://vinepair.com/features/external/beer-world-map-3000-full-web.jpg)
