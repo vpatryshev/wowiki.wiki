@@ -75,6 +75,8 @@
 - [audioboo.ru - tons of audiobooks, in Russian](https://audioboo.ru/)
 - [Хори Тацуо. Крепчает ветер](https://syg.ma/@shchshch/khori-tatsuo-kriepchaiet-vietier)
 - [Moser, Teach Your Children Well](https://github.com/MoserMichael/teach-your-children-well)
+- Around the World on a Bicycle by Thomas Stevens [vol 1](https://gutenberg.org/ebooks/5136), [vol 2](https://gutenberg.org/ebooks/13749)
+- [Sailing Alone Around the World by Joshua Slocum](https://gutenberg.org/ebooks/6317)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
