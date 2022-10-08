@@ -69,6 +69,7 @@ Everything I want to keep is here.
 - [plain text UML tool](https://vak.dreamwidth.org/891889.html)
 - [color converter online](https://rgb.to/)
 - [graphs of functions builder](https://www.desmos.com/calculator/pf5aqfpxmz)
+- [Global Language Online Support System](https://gloss.dliflc.edu/)
 
 #### search engines
 - [brave.com](https://search.brave.com/)
