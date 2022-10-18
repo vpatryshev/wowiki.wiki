@@ -71,7 +71,7 @@ Everything I want to keep is here.
 - [graphs of functions builder](https://www.desmos.com/calculator/pf5aqfpxmz)
 - [Global Language Online Support System](https://gloss.dliflc.edu/)
 
-#### search engines
+#### search
 - [brave.com](https://search.brave.com/)
 - [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html) ([source](https://github.com/mosermichael/duckduckbang))
 - [World Search Engines, by country (sorry, in Russian)](http://search-world.ru/)
@@ -83,6 +83,7 @@ Everything I want to keep is here.
 - [science.gov, 2200+ sites, 200m articles](www.science.gov)
 - [225m+ books in pdf](www.pdfdrive.com)
 - [100m science docs, 70% free](www.base-search.net)
+- [twitter search codes](https://pbs.twimg.com/media/FfTrvh0XECY74Dk?format=jpg&name=4096x4096)
 
 Also,
 [www.refseek.com](http://www.refseek.com/?fbclid=IwAR2wLRvgvdwnwe0FDcvHOGPCIWu3APyZObbBdMtcu9XjEzbjn1i5oSltzv8) – поисковик по академическим ресурсам. Более миллиарда источников: энциклопедии, монографии, журналы.
