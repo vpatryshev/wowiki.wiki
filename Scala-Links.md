@@ -9,6 +9,9 @@
 - [Error Reporting in optics](https://blog.fp-tower.com/2020-01-27-introducing-error-reporting-in-optics/)
 - [Morris, Intuition for Optics](https://about.chatroulette.com/posts/optics/)
 
+## Training
+- [scala consultants repo](https://github.com/ScalaConsultants)
+
 ## Scala 3
 - [Annoying things in Scala 2 that’ll be (mostly) gone in Scala 3](https://blog.softwaremill.com/annoying-things-in-scala-2-thatll-be-mostly-gone-in-scala-3-e1479a6d855c)
 - [dotty docs](http://dotty.epfl.ch/docs/)
@@ -16,7 +19,7 @@
 - [Wampler, Exploring Inline](https://www.signifytechnology.com/blog/2021/08/exploring-inline-by-dean-wampler)
 
 ## akka
-- [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
+- [zio akka quickstart](https://github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 - [Ping pong in Akka](http://alvinalexander.com/scala/scala-akka-actors-ping-pong-simple-example/)
 - [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
 
@@ -24,7 +27,7 @@
 - [Functional Programming for Mortals with Scalaz](https://leanpub.com/fpmortals)
 
 ## zio
-- [zio akka quickstart](github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
+- [zio akka quickstart](https://github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 - [zio http on youtube](https://www.youtube.com/watch?v=If8_K_0rDnU)
 
 ## Fury
