@@ -28,6 +28,7 @@
 - [Altenkirch, Categories for the lazy functional programmer](https://www.cs.nott.ac.uk/~psztxa/mgs.2022/index.html)
 - [Stream Monad](https://juan-gandhi.dreamwidth.org/3653359.html)
 - [Erik Meijer on FP](http://queue.acm.org/detail.cfm?id=2611829)
+- [Winitzki, Science of Functional Programming](https://app.box.com/s/6ldj949a42fmt2uqcslfjjcugugxsiee)
 
 ## Lambda
 - [Federico Aschieri, Francesco A. Genco, ⅋ means Parallel: Multiplicative Linear Logic Proofs as
