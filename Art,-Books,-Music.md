@@ -78,6 +78,7 @@
 - Around the World on a Bicycle by Thomas Stevens [vol 1](https://gutenberg.org/ebooks/5136), [vol 2](https://gutenberg.org/ebooks/13749)
 - [Sailing Alone Around the World by Joshua Slocum](https://gutenberg.org/ebooks/6317)
 - [Timothy Snyder, Series of Lectures on War in Ukraine](https://youtu.be/bJczLlwp-d8)
+- [Хава Волович, Воспоминания](https://sites.google.com/site/havavolovich/)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
