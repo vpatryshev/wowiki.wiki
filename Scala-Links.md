@@ -11,6 +11,7 @@
 
 ## Training
 - [scala consultants repo](https://github.com/ScalaConsultants)
+- [ZIO on scala consultants](https://github.com/ScalaConsultants/zio-fundamentals)
 
 ## Scala 3
 - [Annoying things in Scala 2 that’ll be (mostly) gone in Scala 3](https://blog.softwaremill.com/annoying-things-in-scala-2-thatll-be-mostly-gone-in-scala-3-e1479a6d855c)
