@@ -17,6 +17,7 @@
 - [FNV hash algorithm](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function)
 - [super fast hash algorithm (github)](https://github.com/Cyan4973/xxHash)
 - [Wiki article re: file managers](https://en.wikipedia.org/wiki/File_manager)
+- [Knuth's A Potpourri of Puzzles](https://pub.sergev.org/doc/fasc9b-2020-10-31.pdf)
 
 ## You should behave
 - [Linux Kernel Code of Conduct](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8a104f8b5867c682d994ffa7a74093c54469c11f)
