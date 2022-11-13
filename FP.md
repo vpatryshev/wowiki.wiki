@@ -53,6 +53,7 @@ Concurrent Functional Programs)
 ## Languages
 ### Haskell
 - [Where did bind come from](https://stackoverflow.com/questions/21556158/where-did-bind-come-from/21556356#21556356)
+- [tio.run](https://tio.run/)
 - [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
 - [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
 - [Д.Шевченко, Хаскель](https://www.ohaskell.guide/) [pdf](https://www.ohaskell.guide/pdf/ohaskell.pdf)
