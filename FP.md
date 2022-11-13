@@ -29,6 +29,7 @@
 - [Stream Monad](https://juan-gandhi.dreamwidth.org/3653359.html)
 - [Erik Meijer on FP](http://queue.acm.org/detail.cfm?id=2611829)
 - [Winitzki, Science of Functional Programming](https://app.box.com/s/6ldj949a42fmt2uqcslfjjcugugxsiee)
+- [gist of applicative functor not a monad, in Scala](https://gist.github.com/vpatryshev/49fec9fc9a49fe45d36234db5af81a03)
 
 ## Lambda
 - [Federico Aschieri, Francesco A. Genco, ⅋ means Parallel: Multiplicative Linear Logic Proofs as
