@@ -49,6 +49,7 @@
 - [GADTs, Functoriality, Parametricity: Pick Two - Patricia Johann, Enrico Ghiorzi, Daniel Jeffries](https://arxiv.org/abs/2105.03389)
 - [Simon Thompson, Type Theory & Functional Programming](https://www.cs.kent.ac.uk/people/staff/sjt/TTFP/ttfp.pdf)
 - [Dan Piponi, Constraining Types with Regular Expressions](http://blog.sigfpe.com/2010/08/constraining-types-with-regular.html)
+- [The Gentle Art of Levitation](https://pureportal.strath.ac.uk/en/publications/the-gentle-art-of-levitation)
 
 ## Pi Calculus
 - [Odersky (ziplock)](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.1556&rep=rep1&type=pdf)
