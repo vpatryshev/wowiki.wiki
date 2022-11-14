@@ -97,6 +97,7 @@ Also,
 
 
 #### misc
+- [Layoffs around the world](https://layoffs.fyi/)
 - [book formats converters](https://vak.dreamwidth.org/933929.html)
 - [Where's Webb](https://jwst.nasa.gov/content/webbLaunch/whereIsWebb.html)
 \- [Where's Tesla](https://www.whereisroadster.com/)
