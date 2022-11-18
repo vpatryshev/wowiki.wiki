@@ -260,6 +260,8 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [краткий курс корейского](https://thedeemon.dreamwidth.org/141772.html)
 - [talk to native speakers](italki.com)
 - [Уроки тибетского языка](https://disk.yandex.ru/d/FFW4nFjHGDOglA)
+- [list of creole languages](https://en.wikipedia.org/wiki/List_of_creole_languages)
+- [Middle English creole hypothesis](https://en.wikipedia.org/wiki/Middle_English_creole_hypothesis)
 #### Learning apps/sites
 - [lingodeer](https://www.lingodeer.com/)
 - [duolingo](https://www.duolingo.com/)
