@@ -84,6 +84,7 @@
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
 - [Beethoven, 32 sonatas, M.Grinberg](https://www.youtube.com/watch?v=-cwnJ4F8TtQ&list=PLnBPlUJ5Pxguho3aL_4tNxUB1-f4MhavP&index=32)
 - [3 hours of classical music](https://www.youtube.com/watch?v=-7jjo8UICjQ)
+- [tons of all kinds of popular music](https://www.youtube.com/watch?v=NhyunNsNikE&list=RDMM)
 - [WBJC station](https://www.wbjc.com/)
 - [Youtube music](https://music.youtube.com/tasteprofile)
 - [Sorabji, "Gulistan"](https://www.youtube.com/watch?v=gqjr5wgtztQ)
