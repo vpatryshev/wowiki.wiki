@@ -36,6 +36,7 @@ Everything I want to keep is here.
 ### Internets
 #### Services
 - [Very inexpensive pharmacy](https://costplusdrugs.com/)
+- [cheat.sh - all cheetsheets](https://github.com/chubin/cheat.sh)
 - [Best free email service providers](https://www.briskbard.com/blog/?q=node/24)
 - [Meme creator](https://www.meme-arsenal.com/)
 - [Lucille Ball's gifs](https://tenor.com/search/lucille-ball-gifs)
