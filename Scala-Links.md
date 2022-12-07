@@ -28,6 +28,7 @@
 - [Functional Programming for Mortals with Scalaz](https://leanpub.com/fpmortals)
 
 ## zio
+- [docs for version 2.x](https://zio.dev/overview/)
 - [zio akka quickstart](https://github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 - [zio http on youtube](https://www.youtube.com/watch?v=If8_K_0rDnU)
 
@@ -100,6 +101,9 @@
 - [Aux Pattern Evolution](http://www.vlachjosef.com/aux-pattern-evolution/)
 - [the evolution of a scala programmer](https://medium.com/@olxc)
 - [Fun(c) 2018.6: Bartosz Milewski - Free Monoidal Functors](https://www.youtube.com/watch?v=lIWCxRBaQG8)
+- http://www.slideshare.net/rssh1/scala-gopher2014?utm_source=slideshow&utm_medium=ssemail&utm_campaign=upload_digest
+- http://www.slideshare.net/tsarevoleg/scidb-42136034?utm_source=slideshow&utm_medium=ssemail&utm_campaign=upload_digest
+- http://www.slideshare.net/ScottWlaschin/fp-patterns-ndc-london2014
 
 
 # SBT
