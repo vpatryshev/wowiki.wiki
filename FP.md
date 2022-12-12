@@ -80,6 +80,7 @@ Concurrent Functional Programs)
 - [Eta - modern Haskell for JVM](https://github.com/typelead/eta)
 - [Gherkin, a dialect of Lisp](https://github.com/alandipert/gherkin)
 - [F* language](https://www.fstar-lang.org/#introduction)
+- [Verse (SPJ)](https://simon.peytonjones.org/assets/pdfs/haskell-exchange-22.pdf)
 
 ## Types
 - [Inheritance is not Subtyping](http://www.cs.utexas.edu/~wcook/papers/InheritanceSubtyping90/CookPOPL90.pdf)
