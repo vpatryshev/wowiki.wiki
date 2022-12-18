@@ -80,6 +80,7 @@
 - [Timothy Snyder, Series of Lectures on War in Ukraine](https://youtu.be/bJczLlwp-d8)
 - [Хава Волович, Воспоминания](https://sites.google.com/site/havavolovich/)
 - [Война в цитатах (Часовщик)](https://z-quotes.chasovschik.com/)
+- [Разложение Армии в 1917-м году](https://www.prlib.ru/item/361669)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
