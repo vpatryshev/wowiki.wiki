@@ -81,6 +81,7 @@
 - [Хава Волович, Воспоминания](https://sites.google.com/site/havavolovich/)
 - [Война в цитатах (Часовщик)](https://z-quotes.chasovschik.com/)
 - [Разложение Армии в 1917-м году](https://www.prlib.ru/item/361669)
+- [Дневники Башкирцевой](http://www.gutenberg.org/files/13916/13916-h/13916-h.htm)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
