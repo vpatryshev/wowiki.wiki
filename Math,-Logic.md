@@ -139,6 +139,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Course of HOTT](http://www.cs.cmu.edu/~rwh/courses/hott/)
 - [Just Kidding: Understanding Identity Elimination in Homotopy Type Theory](https://homotopytypetheory.org/2011/04/10/just-kidding-understanding-identity-elimination-in-homotopy-type-theory/)
 - [Yuri Manin, Matilde Marcolli, Homotopy Theoretic and Categorical Models of Neural Information Networks](https://arxiv.org/abs/2006.15136)
+- [Introduction to HoTT](https://arxiv.org/abs/2212.11082)
 
 ## Optics
 - [Profunctor optics, a categorical update, by Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Emily Pillmore, and Mario Rom´an](https://arxiv.org/pdf/2001.07488v1.pdf)
