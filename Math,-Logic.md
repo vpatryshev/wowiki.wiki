@@ -27,6 +27,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Jacobs, Categorical Logic and Type Theory (pdf)](https://people.mpi-sws.org/~dreyer/courses/catlogic/jacobs.pdf), [also](https://pages.jh.edu/rrynasi1/NewFoundations4Math/Literature/Logic/Jacobs1999CategoricalLogic+TypeTheory.pdf]
 - [David Spivak - A summary of categorical structures in Poly](https://arxiv.org/abs/2202.00534)
 - [Gödel's proof of god's existence](https://page.mi.fu-berlin.de/cbenzmueller/papers/C40.pdf)
+- [A Formal Logic for Formal Category Theory](https://arxiv.org/abs/2210.08663)
 
 - [automating mathematics](https://siddhartha-gadgil.github.io/automating-mathematics/)
 
