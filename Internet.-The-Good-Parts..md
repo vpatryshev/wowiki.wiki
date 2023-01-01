@@ -17,7 +17,7 @@ Everything I want to keep is here.
 | *Ελληνικα* | ΑΒΓΔΕΖΗΙΘΚΛΜΝΗΞΟΠΡΣΤΥΦΧΨΩ αβγδεζηιθκλμνξοπρσςτυφχψω | 
 |  *wide ones* | 𝟘𝟙𝟚𝟛𝟜𝟝𝟞𝟟𝟠𝟡 𝔸𝔹ℂ𝔻𝔼𝔽𝔾ℍ𝕀𝕁𝕂𝕃𝕄ℕ𝕆ℙℚℝ𝕊𝕋𝕌𝕍𝕎𝕏𝕐ℤ | 
 | script | 𝓐𝓑𝓒𝓓𝓔𝓕𝓖𝓗𝓘𝓙𝓚𝓛𝓜𝓝𝓞𝓟𝓠𝓡𝓢𝓣𝓤𝓥𝓦𝓧𝓨𝓩 |
-|  *other languages* | ѢѣёЎў ¿¡ א | 
+|  *other languages* | ѢѣёЎўѢѣ ¿¡ א | 
 |  *numbers and measures* | ¼½ ∞ ° | 
 |  *logic* | ⊤⊥ ⊣⊢⊨ — ∀∃ ∧∨→ ¬ ≡ ≅ | 
 |  *arrows* | ↣ ↠ ↔ ⇸ ↠ ⇻ ⇒ ↦ ⇔ → ⇁ ← ↔ ↖ ↗ ↘ ↙ ↓ ↑ ⇑  [more](http://xahlee.info/comp/unicode_arrows.html) [official](https://unicode-table.com/en/sets/arrows-symbols/) |
