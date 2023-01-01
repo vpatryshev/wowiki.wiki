@@ -221,7 +221,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Guillaume Lample, François Charton, "Deep Learning for Symbolic Mathematics"](https://arxiv.org/abs/1912.01412)
 - [Buzzard, The Future of Math](https://www.andrew.cmu.edu/user/avigad/meetings/fomm2020/slides/fomm_buzzard.pdf)
 - [Counterexamples in Topology](https://en.wikipedia.org/wiki/Counterexamples_in_Topology)
-
+- [А.Ю. Пирковский, Спектральная теория и функциональные исчисления для линейных операторов](https://www.mccme.ru/free-books/pirkovsky/pirkovsky-spectral.pdf)
 
 ## Formal Methods
 - [Formal Methods -- Course Notes](https://www.academia.edu/1733551/CE304_Formal_Methods_Course_Notes#2)
