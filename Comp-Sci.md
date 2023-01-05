@@ -221,6 +221,7 @@
 - [online decompilers](http://www.javadecompilers.com/)
 - [good practices in Java 6 (my slides)](http://tinyurl.com/goodjava6)
 - [skija graphics](https://github.com/jetbrains/skija)
+- [the ownership monad](https://ir.library.oregonstate.edu/downloads/g732dg05w)
 
 ### Javascript
 - [Unix and C++ in your browser](https://browsix.org/)
