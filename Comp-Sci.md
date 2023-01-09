@@ -6,6 +6,7 @@
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
 - [sharpc. Теорминимум для программиста](https://sharpc.livejournal.com/67583.html)
 - [Report on Post-Quantum Cryptography](https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf)
+- [Rieffel, Quantum Computing](http://csis.pace.edu/ctappert/cs837-19spring/Rieffel-Quantum%20Computing.pdf)
 - [Null Island](https://en.wikipedia.org/wiki/Null_Island)
 - [Paul Graham, How to Think for Yourself](http://paulgraham.com/think.html)
 - [What Happens When the Board Begins to Panic](http://www.smashcompany.com/business/what-happens-when-the-board-of-directors-begins-to-panic)
