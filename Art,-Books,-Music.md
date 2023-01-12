@@ -82,6 +82,7 @@
 - [Война в цитатах (Часовщик)](https://z-quotes.chasovschik.com/)
 - [Разложение Армии в 1917-м году](https://www.prlib.ru/item/361669)
 - [Дневники Башкирцевой](http://www.gutenberg.org/files/13916/13916-h/13916-h.htm)
+- [50 Great Myths of Popular Psychology](https://scottlilienfeld.com/wp-content/uploads/2021/01/50-Great-Myths-of-Popular-Psychology-Shattering-Widespread-Misconceptions-about-Human-Behavior-by-Scott-O.-Lilienfeld-Steven-Jay-Lynn-John-Ruscio-Barry-L.-Beyerstein-z-lib.org_.pdf)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
