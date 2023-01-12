@@ -17,6 +17,7 @@
 - [James Ward](https://github.com/jamesward)
 - [Wiki article re: file managers](https://en.wikipedia.org/wiki/File_manager)
 - [Knuth's A Potpourri of Puzzles](https://pub.sergev.org/doc/fasc9b-2020-10-31.pdf)
+- [Naur, Programming as Theory Building](https://pablo.rauzy.name/dev/naur1985programming.pdf)
 
 ## You should behave
 - [Linux Kernel Code of Conduct](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8a104f8b5867c682d994ffa7a74093c54469c11f)
