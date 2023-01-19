@@ -71,6 +71,7 @@ Everything I want to keep is here.
 - [color converter online](https://rgb.to/)
 - [graphs of functions builder](https://www.desmos.com/calculator/pf5aqfpxmz)
 - [Global Language Online Support System](https://gloss.dliflc.edu/)
+- [Writes email for you](https://www.deepl.com/write)
 
 #### search
 - [brave.com](https://search.brave.com/)
