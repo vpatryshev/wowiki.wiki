@@ -94,6 +94,7 @@
 - [Automatic Ethics: The Effects of Implicit Assumptions and Contextual Cues on Moral Behavior](https://www-2.rotman.utoronto.ca/facbios/file/Reynolds%20Leavitt%20DeCelles%20JAP%202010.pdf)
 - [download videos from youtube](https://github.com/ytdl-org/youtube-dl)
 - [How to make your HTML responsive by adding a single line of CSS](https://medium.freecodecamp.org/how-to-make-your-html-responsive-by-adding-a-single-line-of-css-2a62de81e431)
+- [CSS animation (in Russian, habr)](https://habr.com/ru/post/247731/)
 - [https://nponeccop.livejournal.com/](https://nponeccop.livejournal.com/)
 - [Hidden Features](http://beerpla.net/2009/06/21/hidden-features-of-perl-php-javascript-c-c-c-java-ruby-python-and-others-collection-of-incredibly-useful-lists/)
 - [L.Paulson, lecture notes on Z and Formal Methods](https://www.cl.cam.ac.uk/~lp15/papers/Notes/SE-I.pdf)
