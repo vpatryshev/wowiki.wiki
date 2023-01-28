@@ -190,6 +190,7 @@
 - [Categorical semantics of a differential programming language](http://www.reluctantm.com/gcruttw/publications/rdrc-act-extended-abstract.pdf)
 - [Categorical programming language with effects (github)](https://github.com/jameshaydon/lawvere)
 - [R.Harper, Practical Foundations for Programming Languages](http://www.cs.cmu.edu/~rwh/pfpl/)
+- [Programming Language Foundations in Agda](https://plfa.github.io/)
 
 ### Agda
 - [рекурсия (статья на хабре)](https://habr.com/ru/post/521100/)
