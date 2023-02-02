@@ -1,6 +1,7 @@
 
 ## General
 - [math cheat sheet](https://www.tug.org/texshowcase/cheat.pdf)
+- [IEEE bits for "real" numbers](https://www.h-schmidt.net/FloatConverter/IEEE754.html)
 - [Sourcegraph, search through code](sourcegraph.com)
 - [Top 24 Programming Errors](https://www.sans.org/top25-software-errors/)
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
