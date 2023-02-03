@@ -75,6 +75,7 @@ Everything I want to keep is here.
 - [high short interest](https://www.highshortinterest.com/)
 
 #### search
+- [explain like I am five](https://eli5.gg)
 - [brave.com](https://search.brave.com/)
 - [catalog of specialized search engines](https://mosermichael.github.io/duckduckbang/html/main.html) ([source](https://github.com/mosermichael/duckduckbang))
 - [World Search Engines, by country (sorry, in Russian)](http://search-world.ru/)
