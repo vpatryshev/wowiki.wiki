@@ -343,6 +343,7 @@
 - [PhD Thesis](https://edolstra.github.io/pubs/phd-thesis.pdf)
 
 ### unix
+- [cosh ](https://github.com/tomhrr/cosh)
 - [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
 - [the art of command line](https://github.com/jlevy/the-art-of-command-line?utm_source=tldrnewsletter)
 - `xattr -l (filepath) # will tell you where the file was downloaded from`
