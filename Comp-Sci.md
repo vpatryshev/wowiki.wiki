@@ -57,6 +57,7 @@
 - [Uwe Nestmann, Benjamin C. Pierce, "Decoding Choice Encodings"](https://www.brics.dk/RS/99/42/BRICS-RS-99-42.pdf)
 - [Ian Stark, Free-Algebra Models for the π-Calculus](https://homepages.inf.ed.ac.uk/stark/freamp-qmul-slides.pdf)
 - [Xiaojuan Cai, Yuxi Fu, The λ-calculus in the π-calculus](http://basics.sjtu.edu.cn/~yuxi/papers/Lambda_in_Pi.pdf)
+- [A 2-categorical Approach to Pi Calculus](https://golem.ph.utexas.edu/category/2015/05/a_2categorical_approach_to_the.html)
 
 ## FP
 - see [this chapter](https://github.com/vpatryshev/wowiki/wiki/FP)
