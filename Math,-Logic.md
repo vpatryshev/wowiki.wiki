@@ -18,8 +18,6 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Michael Stay, L.G. Meredith, Logic as a distributive law](https://arxiv.org/pdf/1610.02247.pdf)
 - [Kleene's T predicate](https://en.wikipedia.org/wiki/Kleene%27s_T_predicate) Informally, the T predicate tells whether a particular computer program will halt when run with a particular input, and the corresponding U function is used to obtain the results of the computation if the program does halt.
 - [Rice's theorem](https://en.wikipedia.org/wiki/Rice%27s_theorem) all non-trivial, semantic properties of programs are undecidable.
-- [Dana S. Scott, A Timeline for Logic, λ-Calculus, and Programming Language Theory](http://fm.csl.sri.com/SSFT15/Timeline.pages.pdf)
-- [An Interview with Dana Scott](https://cacm.acm.org/magazines/2022/8/262915-an-interview-with-dana-scott/fulltext)
 - [Tobias Ganzow and Lukasz Kaiser, New Algorithm for Weak Monadic Second-Order Logic on Inductive Structures](https://logic.rwth-aachen.de/~kaiser/weak_mso_composition.pdf)
 - [De Bruijn Monads](https://web.math.unifi.it/~maggesi/talks/2017-04-26-fpfm.pdf)
 - [The technical part of Godel’s proof](https://sbseminar.wordpress.com/2009/12/07/the-technical-part-of-godels-proof/)
@@ -42,6 +40,12 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [locales](https://ncatlab.org/nlab/show/locale)
 - [Adamek, Locally Presentable and Accessible Categories](https://ncatlab.org/nlab/show/Locally+Presentable+and+Accessible+Categories)
 
+## D.Scott
+- [selected papers on github](https://github.com/CMU-HoTT/scott)
+- [Dana S. Scott, A Timeline for Logic, λ-Calculus, and Programming Language Theory](http://fm.csl.sri.com/SSFT15/Timeline.pages.pdf)
+- [An Interview with Dana Scott](https://cacm.acm.org/magazines/2022/8/262915-an-interview-with-dana-scott/fulltext)
+- [D.Scott, Domains for Denotational Semantics](https://www.researchgate.net/publication/220897586_Domains_for_Denotational_Semantics)
+
 ## Model theory
 - [Britannica article](https://www.britannica.com/topic/metalogic/Elementary-logic)
 - [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
@@ -59,7 +63,6 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Finite Model Theory and its Applications](http://homepages.inf.ed.ac.uk/libkin/papers/philly.pdf)
 - [D B MacQueen, G D Plotkin, R Sethi, An ideal model for recursive polymorphic types](https://www.sciencedirect.com/science/article/pii/S0019995886800195)
 - [Nortström, Petersson, Smith, Programming in Martin-Löf's Type Theory](https://intuitionistic.files.wordpress.com/2010/07/nordstrom-et-al-programming.pdf)
-- [D.Scott, Domains for Denotational Semantics](https://www.researchgate.net/publication/220897586_Domains_for_Denotational_Semantics)
 - [Is there a known natural model of Peano Arithmetic where Goodstein's theorem fails?](https://mathoverflow.net/questions/37329/is-there-a-known-natural-model-of-peano-arithmetic-where-goodsteins-theorem-fai)
 - [Geometric Model Theory](http://www.emis.de/journals/DMJDMV/xvol-icm/00/Hrushovski.MAN.ps.gz)
 - [Model Theory and Category Theory](https://dialinf.wordpress.com/2008/07/29/model-theory-and-category-theory/)
