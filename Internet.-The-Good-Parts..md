@@ -270,6 +270,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [lingodeer](https://www.lingodeer.com/)
 - [duolingo](https://www.duolingo.com/)
 - [mango languages](https://mangolanguages.com/)
+- [language guide](https://www.languageguide.org/)
 
 ### Philosophy etc
 - [Star, Sorting Things Out](https://mitpress.mit.edu/books/sorting-things-out)
