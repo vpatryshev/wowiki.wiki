@@ -11,7 +11,6 @@
 
 ## Training
 - [scala consultants repo](https://github.com/ScalaConsultants)
-- [ZIO on scala consultants](https://github.com/ScalaConsultants/zio-fundamentals)
 
 ## Testing
 - [Munit - Scala testing library](https://scalameta.org/munit/)
@@ -23,7 +22,6 @@
 - [Wampler, Exploring Inline](https://www.signifytechnology.com/blog/2021/08/exploring-inline-by-dean-wampler)
 
 ## akka
-- [zio akka quickstart](https://github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 - [Ping pong in Akka](http://alvinalexander.com/scala/scala-akka-actors-ping-pong-simple-example/)
 - [akka https server support](https://doc.akka.io/docs/akka-http/10.0.2/scala/http/server-side-https-support.html)
 
@@ -34,6 +32,10 @@
 - [docs for version 2.x](https://zio.dev/overview/)
 - [zio akka quickstart](https://github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
 - [zio http on youtube](https://www.youtube.com/watch?v=If8_K_0rDnU)
+- [ZIO HTTP, Tushar's talk](https://www.youtube.com/watch?v=If8_K_0rDnU)
+- [zio akka quickstart](https://github.com/ScalaConsultants/zio-akka-quickstart.g8.git)
+- [ZIO on scala consultants](https://github.com/ScalaConsultants/zio-fundamentals)
+
 
 ## Fury
 - [github](https://github.com/propensive/fury)
