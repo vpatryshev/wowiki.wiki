@@ -84,6 +84,7 @@
 - [Дневники Башкирцевой](http://www.gutenberg.org/files/13916/13916-h/13916-h.htm)
 - [50 Great Myths of Popular Psychology](https://scottlilienfeld.com/wp-content/uploads/2021/01/50-Great-Myths-of-Popular-Psychology-Shattering-Widespread-Misconceptions-about-Human-Behavior-by-Scott-O.-Lilienfeld-Steven-Jay-Lynn-John-Ruscio-Barry-L.-Beyerstein-z-lib.org_.pdf)
 - [Интервью с Седаковой](https://www.pravmir.ru/olga-sedakova-iz-pristupa-nebyivaloy-svobodyi/)
+- [Маканин](http://www.lib.ru/PROZA/MAKANIN/underground.txt_with-big-pictures.html)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
