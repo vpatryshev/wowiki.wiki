@@ -85,6 +85,7 @@
 - [50 Great Myths of Popular Psychology](https://scottlilienfeld.com/wp-content/uploads/2021/01/50-Great-Myths-of-Popular-Psychology-Shattering-Widespread-Misconceptions-about-Human-Behavior-by-Scott-O.-Lilienfeld-Steven-Jay-Lynn-John-Ruscio-Barry-L.-Beyerstein-z-lib.org_.pdf)
 - [Интервью с Седаковой](https://www.pravmir.ru/olga-sedakova-iz-pristupa-nebyivaloy-svobodyi/)
 - [Маканин](http://www.lib.ru/PROZA/MAKANIN/underground.txt_with-big-pictures.html)
+- [Rejewski, how we hacked the Germans](https://drive.google.com/file/d/0BwRrcixvqFQgVnYxSjZtdnJDcm8/view?usp=sharing)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
