@@ -172,6 +172,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [buy bicycle in France](https://www.troc-velo.com/fr-fr/category/velos-complets/route)
 - [tmobile secret codes](https://www.ussdcode.in/ussd/t-mobile-secret-codes/)
 - [mushrooms detection](https://boletes.wpamushroomclub.org/)
+- [whole food plant-based diet](https://www.healthline.com/nutrition/plant-based-diet-guide#foods-to-eat)
 #### VPN
 - [how to create a free vpn on aws](https://towardsdatascience.com/how-to-create-a-free-vpn-server-on-aws-655ca3b3ff32)
 - [docker open vpn](https://github.com/kylemanna/docker-openvpn)
