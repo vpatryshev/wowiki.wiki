@@ -44,6 +44,7 @@ Concurrent Functional Programs)
 - [Linear Lambda Calculus](http://oleg.fi/gists/posts/2019-06-26-linear-church-encodings.html)
 - [Mogensen-Scott encoding](https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding)
 - [A Theory of Changes for Higher-Order Languages - Incrementalizing λ-Calculi by Static Differentiation](https://arxiv.org/abs/1312.0658)
+- [Fokkinga, Data Type Laws without Signatures](https://maartenfokkinga.github.io/utwente/mmf91h.pdf)
 
 ### Some Combinators
 - <code>ι = λf.((fS)K)</code>
