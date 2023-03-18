@@ -231,6 +231,7 @@
 - [the ownership monad](https://ir.library.oregonstate.edu/downloads/g732dg05w)
 
 ### Javascript
+- [htmlx: no JavaScript required](https://htmx.org/)
 - [Unix and C++ in your browser](https://browsix.org/)
 - [SICP JS](https://source-academy.github.io/sicp/)
 - [JavaScript Promises: An introduction](https://web.dev/promises/)
