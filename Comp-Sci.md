@@ -20,6 +20,10 @@
 - [Knuth's A Potpourri of Puzzles](https://pub.sergev.org/doc/fasc9b-2020-10-31.pdf)
 - [Naur, Programming as Theory Building](https://pablo.rauzy.name/dev/naur1985programming.pdf)
 
+## Copilots
+[vscode-chatgpt](https://github.com/gencay/vscode-chatgpt)
+[chatgpt-vscode](https://github.com/mpociot/chatgpt-vscode)
+
 ## You should behave
 - [Linux Kernel Code of Conduct](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8a104f8b5867c682d994ffa7a74093c54469c11f)
 - [Improving the Scala Community Through Personal Action](https://degoes.net/articles/big-tent)
