@@ -179,6 +179,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [docker open vpn](https://github.com/kylemanna/docker-openvpn)
 - [outline vpn](https://t.me/OutlineVpnOfficial), [credentials](https://t.me/OutlineVpnOfficial)
 - multivadVPN, VeePN
+- [майонез за 30 секунд](https://www.youtube.com/watch?v=OcPrfIjmluw&t=1s)
 
 ### AI
 - [Bardeen - personal productivity, comp work automation with AI](https://www.bardeen.ai/personal-productivity)
