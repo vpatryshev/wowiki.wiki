@@ -13,7 +13,6 @@
 - [Scala Kittens](https://docs.google.com/presentation/d/1rt151Ry2ww45ImJrdhA3EBjCzLkvA2G2ya4lWy4mTAg/edit#slide=id.i0)
 - [Handling Errors Better](http://tinyurl.com/resultscala)
 - [Properties Are Flat](http://tinyurl.com/flatprops)
-- [Classical Category Theory In Plain Scala](https://tinyurl.com/classicalct-scala)
 - [Type Classes Demystified](http://tinyurl.com/typeclassesscala) [short document](https://docs.google.com/document/d/17RS6qGsTdi4acrro8RbceM8LFGHVNliaZ-8h7UeeQIU/edit#heading=h.6rlgevt4tlfd)
 - [Applicative Programming](http://tinyurl.com/applicativescala)
 - [Functors, Monads, etc in Scala](http://tinyurl.com/functorsinscala)
@@ -25,17 +24,23 @@
 - [Untangle Your Threads](https://docs.google.com/presentation/d/1iYatilXRoWaRrda7rtuYSF7GMkDdpG26eG9C91D7Y4c/edit#slide=id.i0)
 
 ## Scale by the Bay
-- [2018. Functional Linear Algebra in Scala](http://tinyurl.com/lafunctional)
-- [2020. Finger Trees in JS](https://observablehq.com/@vpatryshev/finger-trees-in-js), [youtube](https://www.youtube.com/watch?v=r2a_VjJtQbY)
-- [2021. Algebraic Data Types, Categorically](https://tinyurl.com/adtincat)
+| Title | slides | youtube |
+|:------|:-------:|:-------|
+| 2016 Functor, Monad, Applicative, in plain words | http://tinyurl.com/functorsinscala | https://www.youtube.com/watch?v=eF4Viw_Qc6o |
+| 2017. Functional Linear Algebra in Scala | http://tinyurl.com/lafunctional | https://www.youtube.com/watch?v=qe8AVC5WgVo |
+| 2018 Classical Category Theory In Plain Scala | https://tinyurl.com/classicalct-scala | https://www.youtube.com/watch?v=lcWUlBUBQbM&t=13s | 2020. Finger Trees in JS | https://observablehq.com/@vpatryshev/finger-trees-in-js | https://www.youtube.com/watch?v=r2a_VjJtQbY |
+| 2021. Algebraic Data Types, Categorically | https://tinyurl.com/adtincat | https://www.youtube.com/watch?v=XIg-H54eSqE |
 
 ## LambdaConf
-- [2015. Introduction to Intuitionistic Type Theory](http://tinyurl.com/lambda15itt)
-- [2016. Intuitionistic Logic of Database Schema](http://tinyurl.com/lambda16il)
-- [2017. Intuitionistic Logic III Subschemas and Topologies](http://tinyurl.com/lambda17il)
-- [2018. On Theories and Models](http://tinyurl.com/lambda18tm)
-- [2019. Calculating Intuitionistic Logic in Scala](https://tinyurl.com/lambda19cils)
-- [2020. Topologies in Intuitionistic Logic](https://tinyurl.com/lambda20topologies)
+| Title | slides | youtube |
+|:------|:-------:|:-------|
+| 2015. Introduction to Intuitionistic Type Theory      | http://tinyurl.com/lambda15itt | https://www.youtube.com/watch?v=7gtSGxJ6Lm8   |
+| 2016. Intuitionistic Logic of Database Schema         | http://tinyurl.com/lambda16il  | https://www.youtube.com/watch?v=E2C9O5WL5zQ   |
+| 2017. Intuitionistic Logic: Subschemas and Topologies | http://tinyurl.com/lambda17il  | https://www.youtube.com/watch?v=BFkl8g8whEI   |
+| 2018. On Theories and Models                          | http://tinyurl.com/lambda18tm  | https://www.youtube.com/watch?v=xNJHw8E_36g   |
+| 2019. Calculating Intuitionistic Logic in Scala       | https://tinyurl.com/lambda19cils | https://www.youtube.com/watch?v=liUPAaAnDLI |
+| 2020. Topologies in Intuitionistic Logic              | https://tinyurl.com/lambda20topologies | (not found) |
+
 
 # Santa Clara University
 ## Logic (COEN 260)
