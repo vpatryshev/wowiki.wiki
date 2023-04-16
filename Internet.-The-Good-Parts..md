@@ -308,7 +308,6 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Your location history](https://maps.google.com/locationhistory/b/0)
 - [Strava, global heat](https://www.strava.com/heatmap#13.58/-121.76727/37.22365/hot/all)
 - [wireless passwords from airports and lounges around the world](https://www.google.com/maps/d/u/0/viewer?mid=1Z1dI8hoBZSJNWFx2xr_MMxSxSxY&hl=en_US&ll=-3.81666561775622e-14%2C48.86813719999998&z=1)
-- [языковые семьи (language groups)[https://glav.dreamwidth.org/699206.html]
 - [Great Circle Mapper](http://www.gcmap.com)
 - [dark sky parks](https://www.darksky.org/our-work/conservation/idsp/parks/)
 - [world cellular coverage map](https://www.cellmapper.net/)
@@ -352,12 +351,15 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Уроки тибетского языка](https://disk.yandex.ru/d/FFW4nFjHGDOglA)
 - [list of creole languages](https://en.wikipedia.org/wiki/List_of_creole_languages)
 - [Middle English creole hypothesis](https://en.wikipedia.org/wiki/Middle_English_creole_hypothesis)
+- [Slavica Svetlanica Язык и картина мира](https://inslav.ru/sites/default/files/editions/2013_slavica_svetlanica.pdf)](https://inslav.ru/sites/default/files/editions/2013_slavica_svetlanica.pdf)
+- [языковые семьи (language groups)[https://glav.dreamwidth.org/699206.html]
+
 #### Learning apps/sites
 - [lingodeer](https://www.lingodeer.com/)
 - [duolingo](https://www.duolingo.com/)
 - [mango languages](https://mangolanguages.com/)
 - [language guide](https://www.languageguide.org/)
-- [lavica Svetlanica Язык и картина мира](https://inslav.ru/sites/default/files/editions/2013_slavica_svetlanica.pdf)](https://inslav.ru/sites/default/files/editions/2013_slavica_svetlanica.pdf)
+
 
 ### Philosophy etc
 - [Star, Sorting Things Out](https://mitpress.mit.edu/books/sorting-things-out)
