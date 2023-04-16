@@ -357,6 +357,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [duolingo](https://www.duolingo.com/)
 - [mango languages](https://mangolanguages.com/)
 - [language guide](https://www.languageguide.org/)
+- [lavica Svetlanica Язык и картина мира](https://inslav.ru/sites/default/files/editions/2013_slavica_svetlanica.pdf)](https://inslav.ru/sites/default/files/editions/2013_slavica_svetlanica.pdf)
 
 ### Philosophy etc
 - [Star, Sorting Things Out](https://mitpress.mit.edu/books/sorting-things-out)
