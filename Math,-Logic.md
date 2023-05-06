@@ -26,6 +26,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [David Spivak - A summary of categorical structures in Poly](https://arxiv.org/abs/2202.00534)
 - [Gödel's proof of god's existence](https://page.mi.fu-berlin.de/cbenzmueller/papers/C40.pdf)
 - [A Formal Logic for Formal Category Theory](https://arxiv.org/abs/2210.08663)
+- [Polynomials for Enumerable Sets... and Turing machines](https://t.co/cyp1S4vl9p)
 
 - [automating mathematics](https://siddhartha-gadgil.github.io/automating-mathematics/)
 
