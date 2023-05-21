@@ -20,7 +20,7 @@ Everything I want to keep is here.
 |  *other languages* | ѢѣёЎўѢѣ ¿¡ א | 
 |  *numbers and measures* | ¼½ ∞ ° | 
 |  *logic* | ⊤⊥ ⊣⊢⊨ — ∀∃ ∧∨→ ¬ ≡ ≅ | 
-|  *arrows* | ↣ ↠ ↔ ⇸ ↠ ⇻ ⇒ ↦ ⇔ → ⇁ ← ↔ ↖ ↗ ↘ ↙ ↓ ↑ ⇑  [more](http://xahlee.info/comp/unicode_arrows.html) [official](https://unicode-table.com/en/sets/arrows-symbols/) |
+|  *arrows* | ↣ ↠ ↔ ⇸ ↠ ⇻ ⇒ ↦ ⇔ → ⇁ ← ↔ ↖ ↗ ↘ ↙ ↓ ↑ ⇑ ‖ ⇓ [more](http://xahlee.info/comp/unicode_arrows.html) [official](https://unicode-table.com/en/sets/arrows-symbols/) |
 |  *sets and functions* | ∅⊆⊂∉∈∘×∩∪ | 
 |  *relations* | ≡≠≺↔≅ | 
 |  *Z-notation* | ▷ ◁ ⩤ ⩥ ≥ ≤  ≘   ⟨⟩ ◠ •  · ⨁ | 
