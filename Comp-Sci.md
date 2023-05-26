@@ -236,7 +236,7 @@
 - [skija graphics](https://github.com/jetbrains/skija)
 - [the ownership monad](https://ir.library.oregonstate.edu/downloads/g732dg05w)
 
-### Javascript
+### JavaScript
 - [htmlx: no JavaScript required](https://htmx.org/)
 - [Unix and C++ in your browser](https://browsix.org/)
 - [SICP JS](https://source-academy.github.io/sicp/)
@@ -439,6 +439,9 @@
 - [https://css-tricks.com/css-animation-tricks/](https://css-tricks.com/css-animation-tricks/)
 - [https://css-tricks.com/animate-svg-path-changes-in-css/](https://css-tricks.com/animate-svg-path-changes-in-css/ )
 - [CSS/SVG animation examples](https://freefrontend.com/css-animation-examples/)
+- [skija graphics](https://github.com/jetbrains/skija)
+- [vega - nice graphics tool](https://vega.github.io/vega-lite/examples/)
+
  
 ### XYPIC
 - [reference](http://texdoc.net/texmf-dist/doc/generic/xypic/xyrefer.pdf)
