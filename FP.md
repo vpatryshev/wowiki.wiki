@@ -6,6 +6,7 @@
 - [Course of Advanced Functional Programming (youtube)](https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc)
 - [Functional Programming Jargon](https://functional.works-hub.com/learn/Functional-Programming-Jargon)
 - [J. de Goes, Glossary of FP](https://degoes.net/articles/fp-glossary)
+- [All Kiselyov's stuff](https://okmij.org/ftp/)
 - [Kiselyov etc, Extended Effects](https://legacy.cs.indiana.edu/~sabry/papers/exteff.pdf)
 - [Kiselyov et al, Finally Tagless, Partially Evaluated](http://okmij.org/ftp/tagless-final/JFP.pdf)
 - [Kiselyov, Typed Tagless Final Interpreters](http://okmij.org/ftp/tagless-final/course/lecture.pdf)
