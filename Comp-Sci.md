@@ -134,6 +134,7 @@
 - [10 useful Python scripts](https://vak.dreamwidth.org/908091.html)
 - [Konovalov](https://alexknvl.com/posts/)
 - [SOVIET COMPUTER SOFTWARE AND APPLICATIONS IN THE 1980 S](https://www.ucis.pitt.edu/nceeer/1989-801-5-2-Judy.pdf)
+- [Learn x86-64 assembly by writing a GUI from scratch](https://gaultier.github.io/blog/x11_x64.html)
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
