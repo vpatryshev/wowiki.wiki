@@ -313,6 +313,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [world cellular coverage map](https://www.cellmapper.net/)
 - [flightradar](https://www.flightradar24.com/TCMFY/2ad3699a)
 - [thunderstorms](https://www.blitzortung.org/en/live_dynamic_maps3.php)
+- [world covid stats](https://ourworldindata.org/covid-deaths)
 
 #### Weather
 - [Purple Air](https://www.purpleair.com/map?opt=1/lt/mAQI/a0/cC0#11.71/37.2109/-121.8285)
