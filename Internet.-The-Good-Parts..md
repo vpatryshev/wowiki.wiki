@@ -181,6 +181,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [outline vpn](https://t.me/OutlineVpnOfficial), [credentials](https://t.me/OutlineVpnOfficial)
 - multivadVPN, VeePN
 - [майонез за 30 секунд](https://www.youtube.com/watch?v=OcPrfIjmluw&t=1s)
+- [Le dessous des images](https://www.arte.tv/fr/videos/RC-023176/le-dessous-des-images/)
 
 ### AI
 - [Bardeen - personal productivity, comp work automation with AI](https://www.bardeen.ai/personal-productivity)
