@@ -24,6 +24,7 @@
 ## Copilots
 [vscode-chatgpt](https://github.com/gencay/vscode-chatgpt)
 [chatgpt-vscode](https://github.com/mpociot/chatgpt-vscode)
+[gtp engineer](https://github.com/AntonOsika/gpt-engineer?utm_source=tldrnewsletter)
 
 ## You should behave
 - [Linux Kernel Code of Conduct](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8a104f8b5867c682d994ffa7a74093c54469c11f)
