@@ -4,6 +4,7 @@
 
 In [this short doc](https://github.com/vpatryshev/wowiki/wiki/Little-Care-of-Swimming-Pool) I listed the actions needed to maintain a pool for a short period. Just remove the trash. Here all the necessary actions are listed to make sure your pool is in a good condition.
 Currently only summer actions are listed; what to do in winter, I'll add in winter.
+See also [www.troublefreepool.com](https://www.troublefreepool.com/blog/what-are-my-ideal-pool-levels/)
 
 ## Components of a Pool Life
 
