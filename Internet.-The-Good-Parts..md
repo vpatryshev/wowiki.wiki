@@ -366,9 +366,7 @@ sudo chmod a+rx /usr/local/bin/youtube-dl`
 ### Philosophy etc
 - [Star, Sorting Things Out](https://mitpress.mit.edu/books/sorting-things-out)
 - [Ефим Либерман, Хаиматика](http://www.efim.liberman.ru/)
-
-### [[Comp Sci]]
-Computing: algorithms, data structures, languages, tools, git
+- [Gita Supersite](https://www.gitasupersite.iitk.ac.in/)
 
 ### [[FP]]
 includes lambda and haskell
