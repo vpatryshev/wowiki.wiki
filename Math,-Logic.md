@@ -29,6 +29,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Polynomials for Enumerable Sets... and Turing machines](https://t.co/cyp1S4vl9p)
 - [automating mathematics](https://siddhartha-gadgil.github.io/automating-mathematics/)
 - [Wolfram, Where Did Combinators Come From? Hunting the Story of Moses Schönfinkel](https://writings.stephenwolfram.com/2020/12/where-did-combinators-come-from-hunting-the-story-of-moses-schonfinkel/)
+- [Probability Theory as Extended Logic](https://bayes.wustl.edu/)
 
 ## Toposes
 - [A.Joyal, Topos Theory, youtube](https://www.youtube.com/watch?v=Ro8KoFFdtS4&t=1631s)
