@@ -75,6 +75,7 @@ Everything I want to keep is here.
 - [Writes email for you](https://www.deepl.com/write)
 - [high short interest](https://www.highshortinterest.com/)
 - [огромный список нейросеток](https://skysnail.dreamwidth.org/1073392.html)
+- [morse decoder](https://morsedecoder.com/)
 
 #### search
 - [explain like I am five](https://eli5.gg)
