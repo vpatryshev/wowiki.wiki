@@ -357,6 +357,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 
 ### unix
 - [cosh ](https://github.com/tomhrr/cosh)
+- [devops bash scripts](https://github.com/HariSekhon/DevOps-Bash-tools)
 - [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
 - [the art of command line](https://github.com/jlevy/the-art-of-command-line?utm_source=tldrnewsletter)
 - `xattr -l (filepath) # will tell you where the file was downloaded from`
