@@ -48,7 +48,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [An Interview with Dana Scott](https://cacm.acm.org/magazines/2022/8/262915-an-interview-with-dana-scott/fulltext)
 - [D.Scott, Domains for Denotational Semantics](https://www.researchgate.net/publication/220897586_Domains_for_Denotational_Semantics)
 
-## Model theory
+## Model Theory
 - [Britannica article](https://www.britannica.com/topic/metalogic/Elementary-logic)
 - [Barr, Wells, "Toposes, Triples and Theories"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [list of first order theories](https://en.wikipedia.org/wiki/List_of_first-order_theories#Set_theories)
@@ -68,6 +68,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Is there a known natural model of Peano Arithmetic where Goodstein's theorem fails?](https://mathoverflow.net/questions/37329/is-there-a-known-natural-model-of-peano-arithmetic-where-goodsteins-theorem-fai)
 - [Geometric Model Theory](http://www.emis.de/journals/DMJDMV/xvol-icm/00/Hrushovski.MAN.ps.gz)
 - [Model Theory and Category Theory](https://dialinf.wordpress.com/2008/07/29/model-theory-and-category-theory/)
+- [Theory of Objects](https://ncatlab.org/nlab/show/theory+of+objects)
 
 ## Sets
 - [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
