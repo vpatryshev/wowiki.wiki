@@ -134,5 +134,6 @@ https://www.youtube.com/watch?v=B_CZhsTEj1o
 - [Eastern-European movies](https://easterneuropeanmovies.com/get-membership)
 - [IMDB's "director's list](https://www.imdb.com/list/ls084125490/?sort=list_order,asc&mode=detail&page=1&ref_=nmls_vm_dtl)
 - [Bohemicus' list](https://bohemicus.livejournal.com/147117.html)
-- [yggtorrent.wtf](yggtorrent.wtf)
 
+- [yggtorrent.wtf](yggtorrent.wtf)
+- [rezka.ag](https://rezka.ag/)
