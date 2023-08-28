@@ -138,5 +138,8 @@ https://www.youtube.com/watch?v=B_CZhsTEj1o
 - [yggtorrent.wtf](yggtorrent.wtf)
 - [rezka.ag](https://rezka.ag/)
 - [rutracker.org](https://rutracker.org/forum/index.php)
-- [rutor.info/kino](http://rutor.info/kino)
+- [rutor.info/kino](http://rutor.info/kino))
+- [https://filmix.ac](https://filmix.ac)
+- [https://kinoflux.org](https://kinoflux.org/)
+
 
