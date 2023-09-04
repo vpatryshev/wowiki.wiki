@@ -84,3 +84,5 @@ The water level is never guaranteed. It's natural to expect that the level is hi
 
 Water evaporates, it may also leak mysteriously. Rains adds water. But we have to add water; there's a hose with a valve that supplies additional water. In our case, the valve is controlled over the phone. We have to be careful: turning it for more than two hours may be bad for the well pump. Two hours of water coming from the hose raises about one inch of water level.
 
+## Replacing the bulb in pool light
+[video](https://www.youtube.com/watch?v=lwontvkxz2c&t=560s)
