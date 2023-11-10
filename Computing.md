@@ -360,6 +360,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [devops bash scripts](https://github.com/HariSekhon/DevOps-Bash-tools)
 - [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
 - [the art of command line](https://github.com/jlevy/the-art-of-command-line?utm_source=tldrnewsletter)
+- [command line interface guidelines](https://clig.dev/?utm_source=tldrnewsletter) (source: tldr)
 - `xattr -l (filepath) # will tell you where the file was downloaded from`
 - `ncdu`
 - `man ascii`
