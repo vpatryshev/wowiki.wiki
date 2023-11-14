@@ -29,7 +29,9 @@
 |:------|:-------:|:-------|
 | 2016 Functor, Monad, Applicative, in plain words | http://tinyurl.com/functorsinscala | https://www.youtube.com/watch?v=eF4Viw_Qc6o |
 | 2017. Functional Linear Algebra in Scala | http://tinyurl.com/lafunctional | https://www.youtube.com/watch?v=qe8AVC5WgVo |
-| 2018. Classical Category Theory In Plain Scala | https://tinyurl.com/classicalct-scala | https://www.youtube.com/watch?v=lcWUlBUBQbM&t=13s | | 2020. Finger Trees in JS | https://observablehq.com/@vpatryshev/finger-trees-in-js | https://www.youtube.com/watch?v=r2a_VjJtQbY |
+| 2018. Classical Category Theory In Plain Scala | https://tinyurl.com/classicalct-scala | https://www.youtube.com/watch?v=lcWUlBUBQbM&t=13s 
+| 2020. X | y |
+| 2020. Finger Trees in JS | https://observablehq.com/@vpatryshev/finger-trees-in-js | https://www.youtube.com/watch?v=r2a_VjJtQbY |
 | 2021. Algebraic Data Types, Categorically | https://tinyurl.com/adtincat | https://www.youtube.com/watch?v=XIg-H54eSqE |
 
 ## LambdaConf
