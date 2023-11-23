@@ -356,6 +356,11 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [slides](http://philandstuff.github.io/pf-deployment/#/)
 - [PhD Thesis](https://edolstra.github.io/pubs/phd-thesis.pdf)
 
+### Shells
+- [functional shell](https://asciinema.org/a/148289)
+- [Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
+- [shell-functools](https://github.com/sharkdp/shell-functools)
+
 ### unix
 - [cosh ](https://github.com/tomhrr/cosh)
 - [devops bash scripts](https://github.com/HariSekhon/DevOps-Bash-tools)
@@ -380,9 +385,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [habr, приемчики](https://habr.com/ru/post/221273/)
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
 - [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
-- [Secure Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
 - [JSLinux: linux in your browser](https://bellard.org/jslinux/)
-- [shell-functools](https://github.com/sharkdp/shell-functools)
 - [bash cheat sheet](https://devhints.io/bash)
 - [Command Line Fu](https://www.commandlinefu.com/commands/browse)
 - [mcd, $_](https://vanja-y.dreamwidth.org/4779.html)
