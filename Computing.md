@@ -166,6 +166,7 @@
 - [Git Toolbelt](https://github.com/nvie/git-toolbelt)
 - [Forgit](https://github.com/wfxr/forgit)
 - `brew install tig`
+- [https://blog.regolit.com/2016/10/26/git-in-real-life](https://blog.regolit.com/2016/10/26/git-in-real-life)
 
 ## DB
 - [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
