@@ -22,6 +22,9 @@
 - [Virtual Digital Technology Archive](http://vtda.org/)
 - [Вакуленко, вкратце про GPG и SSH keys](https://vak.dreamwidth.org/1122445.html)
 - [LE text editor](https://github.com/lavv17/le)
+- [mininotes editor (rust)](https://github.com/Dimev/mininotes)
+- [kibi editor (rust)](https://github.com/ilai-deutel/kibi)
+- [pepper editor (rust)](https://git.sr.ht/~lessa/pepper)
 
 ## Copilots
 [vscode-chatgpt](https://github.com/gencay/vscode-chatgpt)
