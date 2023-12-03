@@ -21,6 +21,7 @@
 - [Naur, Programming as Theory Building](https://pablo.rauzy.name/dev/naur1985programming.pdf)
 - [Virtual Digital Technology Archive](http://vtda.org/)
 - [Вакуленко, вкратце про GPG и SSH keys](https://vak.dreamwidth.org/1122445.html)
+- [LE text editor](https://github.com/lavv17/le)
 
 ## Copilots
 [vscode-chatgpt](https://github.com/gencay/vscode-chatgpt)
