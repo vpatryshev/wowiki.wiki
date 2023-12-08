@@ -438,6 +438,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [Jakob Hansen, Thomas Gebhart, Sheaf Neural Networks](https://arxiv.org/abs/2012.06333)
 - [Thomas Gebhart, Jakob Hansen, Paul Schrater, Knowledge Sheaves: A Sheaf-Theoretic Framework for Knowledge Graph Embedding](https://arxiv.org/abs/2110.03789)
 - [Jakob Hansen](http://jakobhansen.org/)
+- [Cody, search in your codebase](https://sourcegraph.com/cody)
 
 ## Text
 ###  Latex
