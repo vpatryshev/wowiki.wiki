@@ -2,7 +2,7 @@
 ## General
 - [math cheat sheet](https://www.tug.org/texshowcase/cheat.pdf)
 - [IEEE bits for "real" numbers](https://www.h-schmidt.net/FloatConverter/IEEE754.html)
-- [Sourcegraph, search through code](sourcegraph.com)
+- [Sourcegraph, search through code](sourcegraph.com)xfcli
 - [Top 24 Programming Errors](https://www.sans.org/top25-software-errors/)
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
 - [sharpc. Теорминимум для программиста](https://sharpc.livejournal.com/67583.html)
@@ -369,11 +369,12 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [scsh](https://scsh.net/)
 
 ### unix
-- [cosh ](https://github.com/tomhrr/cosh)
+- [cosh](https://github.com/tomhrr/cosh)
 - [devops bash scripts](https://github.com/HariSekhon/DevOps-Bash-tools)
 - [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
 - [the art of command line](https://github.com/jlevy/the-art-of-command-line?utm_source=tldrnewsletter)
 - [command line interface guidelines](https://clig.dev/?utm_source=tldrnewsletter) (source: tldr)
+- [neofetch - all about your computer](rew install neofetch)
 - `xattr -l (filepath) # will tell you where the file was downloaded from`
 - `ncdu`
 - `man ascii`
