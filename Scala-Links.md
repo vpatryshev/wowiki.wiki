@@ -3,7 +3,8 @@
 - [Mateusz Kubuszok, Things you need to know about JVM (that matter in Scala)](https://leanpub.com/jvm-scala-book)
 - [Parboiled PEG parser](https://github.com/sirthias/parboiled2)
 - [bloop](https://scalacenter.github.io/bloop/docs/what-is-bloop)
-- [scala toolkit](https://docs.scala-lang.org/toolkit/introduction.html)
+- [Scala toolkit](https://docs.scala-lang.org/toolkit/introduction.html)
+- [Scala CLI slides](https://docs.google.com/presentation/d/1g_g7BAVXY7uBPqsLezt94CEcqB6nuJLr7dXtoJONiok/edit#slide=id.g19a9535b582_0_11)
 
 ## optics
 - [Monocle 3 slides](https://blog.fp-tower.com/monocle-3-a-peek-into-the-future/#1)
