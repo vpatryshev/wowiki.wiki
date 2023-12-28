@@ -25,6 +25,7 @@
 - [mininotes editor (rust)](https://github.com/Dimev/mininotes)
 - [kibi editor (rust)](https://github.com/ilai-deutel/kibi)
 - [pepper editor (rust)](https://git.sr.ht/~lessa/pepper)
+- [side project guide](https://sideproject.guide/en)
 
 ## Copilots
 [vscode-chatgpt](https://github.com/gencay/vscode-chatgpt)
