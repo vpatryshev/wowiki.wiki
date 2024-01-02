@@ -230,6 +230,7 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Counterexamples in Topology](https://en.wikipedia.org/wiki/Counterexamples_in_Topology)
 - [А.Ю. Пирковский, Спектральная теория и функциональные исчисления для линейных операторов](https://www.mccme.ru/free-books/pirkovsky/pirkovsky-spectral.pdf)
 - [Seven Trees in One](https://arxiv.org/abs/math/9405205)
+- [My adventures with categories](http://vpatryshev.blogspot.com/2011/01/notes-on-my-relations-with-ct.html)
 
 ## Formal Methods
 - [Formal Methods -- Course Notes](https://www.academia.edu/1733551/CE304_Formal_Methods_Course_Notes#2)
