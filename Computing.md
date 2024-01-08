@@ -382,6 +382,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - `ncdu`
 - `man ascii`
 - `cd -`
+- [ncat - Concatenate and redirect sockets](https://man7.org/linux/man-pages/man1/ncat.1.html)
 - `python -m SimpleHTTPServer 8080 # servers current dir on http`
 - `du | sort -n`
 - `nc`
