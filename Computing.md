@@ -444,6 +444,11 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [Thomas Gebhart, Jakob Hansen, Paul Schrater, Knowledge Sheaves: A Sheaf-Theoretic Framework for Knowledge Graph Embedding](https://arxiv.org/abs/2110.03789)
 - [Jakob Hansen](http://jakobhansen.org/)
 - [Cody, search in your codebase](https://sourcegraph.com/cody)
+### Datasets
+- [ROPES, reasoning](https://huggingface.co/datasets/ropes] [aka](https://t.co/y2AIAwS4Nc))
+- [Goodwiki, WikiText but better](https://huggingface.co/datasets/euirim/goodwiki)
+- [MiniPile, small-scale pretraining](https://huggingface.co/datasets/JeanKaddour/minipile)
+- [Refinedweb, large-scale pretraining](https://huggingface.co/datasets/tiiuae/falcon-refinedweb)
 
 ## Text
 ###  Latex
