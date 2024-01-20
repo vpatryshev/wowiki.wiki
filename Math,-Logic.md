@@ -10,7 +10,6 @@ Concurrent Functional Programs
 - [Paul Downen and Zena. M. Ariola, "A Tutorial on Computational Classical Logic and
 the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-intro.pdf)
 - [Anel, "Ambiguity in Math" (video)](https://www.youtube.com/watch?v=MTG2CGJMvaU)
-- [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
 - [John Alan Robinson, Computational Logic: Memories of the Past and Challenges for the Future](http://www.computational-logic.org/iccl/downloads/Robinson-CL2000.pdf#!)
 - [principle of equivalence (nlab)](https://ncatlab.org/nlab/show/principle+of+equivalence)
 - [P.N. Benton G.M. Biermany V.C.V. de Paiva, Computational Types from a Logical Perspective I](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.36.5778&rep=rep1&type=pdf)
@@ -40,6 +39,8 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Olivia Caramello, Topos-theoretic background](http://www.oliviacaramello.com/Unification/ToposTheoreticPreliminariesOliviaCaramello.pdf)
 - [locales](https://ncatlab.org/nlab/show/locale)
 - [Adamek, Locally Presentable and Accessible Categories](https://ncatlab.org/nlab/show/Locally+Presentable+and+Accessible+Categories)
+- [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
+- [Laurent Lafforgue](https://www.laurentlafforgue.org/)
 
 ## D.Scott
 - [selected papers on github](https://github.com/CMU-HoTT/scott)
