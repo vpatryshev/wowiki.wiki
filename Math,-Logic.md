@@ -139,6 +139,8 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Applied Category Theory](http://www.appliedcategorytheory.org/)
 - [Yuri I. Manin, FORGOTTEN MOTIVES: THE VARIETIES OF SCIENTIFIC EXPERIENCE](https://arxiv.org/pdf/1402.2155.pdf)
 - [Riehl, Categories in Context](https://math.jhu.edu/~eriehl/context.pdf)
+- [Paranatural Category Theory](https://arxiv.org/pdf/2307.09289.pdf)
+- [Fixpoint in Computer Science (including Uustalo's paper on fixpoints and Yoneda Lemma for dinaturals](https://hal.science/hal-00512377/document)
 
 ## Type Theory
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
