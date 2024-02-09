@@ -4,6 +4,7 @@
 - [very short introductions](https://www.veryshortintroductions.com/)
 - [millions of books here](https://z-lib.org/)
 - [books on wiki](https://wikipedialibrary.wmflabs.org/users/my_library/)
+- [z-library](https://z-lib.id/)
 - [librivox: tons of audiobooks](https://librivox.org/)
 - [search in books](https://b-ok.cc/fulltext/)
 - [bookfi, the largest book library](http://en.bookfi.net/)
