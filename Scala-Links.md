@@ -111,6 +111,7 @@
 - http://www.slideshare.net/rssh1/scala-gopher2014?utm_source=slideshow&utm_medium=ssemail&utm_campaign=upload_digest
 - http://www.slideshare.net/tsarevoleg/scidb-42136034?utm_source=slideshow&utm_medium=ssemail&utm_campaign=upload_digest
 - http://www.slideshare.net/ScottWlaschin/fp-patterns-ndc-london2014
+- [Kit Langdon's Macros book](https://macros.kitlangton.com/)
 
 
 # SBT
