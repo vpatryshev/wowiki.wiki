@@ -69,6 +69,8 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Geometric Model Theory](http://www.emis.de/journals/DMJDMV/xvol-icm/00/Hrushovski.MAN.ps.gz)
 - [Model Theory and Category Theory](https://dialinf.wordpress.com/2008/07/29/model-theory-and-category-theory/)
 - [Theory of Objects](https://ncatlab.org/nlab/show/theory+of+objects)
+[Geometric Model Theory](http://www.emis.de/journals/DMJDMV/xvol-icm/00/Hrushovski.MAN.ps.gz) - hard reading, manifolds, algebraic geometry
+[Model Theory and Category Theory](https://dialinf.wordpress.com/2008/07/29/model-theory-and-category-theory/) - high level, but easy reading
 
 ## Sets
 - [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
