@@ -53,6 +53,9 @@
 - [Typed Lambda Calculus with One Binder](https://www.cambridge.org/core/journals/journal-of-functional-programming/article/abs/typed-lambdacalculi-with-one-binder/4B1A0F23966F5E95A5D6658C176AFF99)
 - [Lambda Calculus in 383 Bytes](https://justine.lol/lambda/) - from [Justine Tunney's Web Page](https://justine.lol/)
 - [U combinator](http://www.ucombinator.org/)
+- [Solving the mystery behind Abstract Algorithm’s magical optimizations](https://medium.com/@maiavictor/solving-the-mystery-behind-abstract-algorithms-magical-optimizations-144225164b07) - here the author implements, in lambda, algorithms with unusually fast performance. 
+- [link to the author's github project](https://github.com/maiavictor/abstract-algorithm)
+
 
 ## Types
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
