@@ -80,6 +80,7 @@
 - see [this chapter](https://github.com/vpatryshev/wowiki/wiki/FP)
 
 ## Misc
+- [my ip]($ curl [https://ifconfig.me/ip](https://ifconfig.me/ip))
 - [structure your components in git](https://github.com/goldbergyoni/nodebestpractices/blob/master/sections/projectstructre/breakintcomponents.md)
 - [Dahl, Dijkstra, Hoare, Structured Programming](https://dl.acm.org/doi/pdf/10.5555/1243380)
 - [using netcat and named pipes to build tcp proxy](https://notes.tweakblogs.net/blog/7955/using-netcat-to-build-a-simple-tcp-proxy-in-linux.html)
