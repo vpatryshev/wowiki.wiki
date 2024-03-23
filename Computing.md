@@ -374,6 +374,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
 - [shell-functools](https://github.com/sharkdp/shell-functools)
 - [scsh](https://scsh.net/)
+- [shellcheck.net](https://www.shellcheck.net/)
 
 ### unix
 - [cosh](https://github.com/tomhrr/cosh)
