@@ -368,18 +368,23 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [slides](http://philandstuff.github.io/pf-deployment/#/)
 - [PhD Thesis](https://edolstra.github.io/pubs/phd-thesis.pdf)
 
-### Shells
+### unix
+
+#### Shells
 - [functional shell](https://asciinema.org/a/148289)
 - [fish](https://fishshell.com/)
 - [Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
 - [shell-functools](https://github.com/sharkdp/shell-functools)
 - [scsh](https://scsh.net/)
 - [shellcheck.net](https://www.shellcheck.net/)
+- [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
+- [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
+- [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
+- [Bash scripting cheatsheet](https://devhints.io/bash)
+- [scripts common](https://gitlab.com/bertrand-benoit/scripts-common)
 
-### unix
 - [cosh](https://github.com/tomhrr/cosh)
 - [devops bash scripts](https://github.com/HariSekhon/DevOps-Bash-tools)
-- [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
 - [the art of command line](https://github.com/jlevy/the-art-of-command-line?utm_source=tldrnewsletter)
 - [command line interface guidelines](https://clig.dev/?utm_source=tldrnewsletter) (source: tldr)
 - [neofetch - all about your computer](rew install neofetch)
@@ -395,17 +400,12 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - `nc`
 - `apropos`
 - [Wagner's ssh hints](https://www.wagner.pp.ru/fossil/advice/doc/trunk/ssh.md)
-- [scripts common](https://gitlab.com/bertrand-benoit/scripts-common)
 - [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
-- [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
-- [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
-- [Bash scripting cheatsheet](https://devhints.io/bash)
 - [J.Carlson, Embedded Linux](https://jaycarlson.net/embedded-linux/)
 - [habr, приемчики](https://habr.com/ru/post/221273/)
 - [eight osx terminal utilities](http://www.mitchchn.me/2014/os-x-terminal/)
 - [Cheplyaka, XMonad](https://ro-che.info/docs/xmonad/)
 - [JSLinux: linux in your browser](https://bellard.org/jslinux/)
-- [bash cheat sheet](https://devhints.io/bash)
 - [Command Line Fu](https://www.commandlinefu.com/commands/browse)
 - [mcd, $_](https://vanja-y.dreamwidth.org/4779.html)
 - [fp in sh](https://quasimal.com/posts/2012-05-21-funsh.html)
