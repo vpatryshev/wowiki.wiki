@@ -359,6 +359,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 ## OS
 - [historical OS collection](https://winworldpc.com/library/operating-systems)
 - [retroBSD, github](https://github.com/RetroBSD/retrobsd-early)
+- [ThreadX: RTOS](https://github.com/eclipse-threadx/rtos-docs)
 
 ### Mac Quirks
 - System Integrity Protection. Лечится через csrutil из recovery mode.
