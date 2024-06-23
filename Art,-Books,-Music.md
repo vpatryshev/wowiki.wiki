@@ -2,6 +2,7 @@
 
 ## Books
 - [very short introductions](https://www.veryshortintroductions.com/)
+- [polka.academy](https://polka.academy/) - Polina Barskova, lots of references
 - [millions of books here](https://z-lib.org/)
 - [books on wiki](https://wikipedialibrary.wmflabs.org/users/my_library/)
 - [z-library](https://z-lib.id/)
