@@ -54,7 +54,7 @@
 - [Lambda Calculus in 383 Bytes](https://justine.lol/lambda/) - from [Justine Tunney's Web Page](https://justine.lol/)
 - [U combinator](http://www.ucombinator.org/)
 - [Solving the mystery behind Abstract Algorithm’s magical optimizations](https://medium.com/@maiavictor/solving-the-mystery-behind-abstract-algorithms-magical-optimizations-144225164b07) - here the author implements, in lambda, algorithms with unusually fast performance. 
-- [link to the author's github project](https://github.com/maiavictor/abstract-algorithm)
+- [An optimal evaluator for the λ-calculus](https://github.com/maiavictor/abstract-algorithm)
 
 
 ## Types
