@@ -2,6 +2,7 @@
 
 ## Books
 - [very short introductions](https://www.veryshortintroductions.com/)
+- [Grady Booch's fav books on librarything.com](https://www.librarything.com/catalog.php?view=gbooch&collection=786803&shelf=list&sort=title)
 - [polka.academy](https://polka.academy/) - Polina Barskova, lots of references
 - [millions of books here](https://z-lib.org/)
 - [books on wiki](https://wikipedialibrary.wmflabs.org/users/my_library/)
