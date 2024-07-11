@@ -5,6 +5,7 @@
 - [bloop](https://scalacenter.github.io/bloop/docs/what-is-bloop)
 - [Scala toolkit](https://docs.scala-lang.org/toolkit/introduction.html)
 - [Scala CLI slides](https://docs.google.com/presentation/d/1g_g7BAVXY7uBPqsLezt94CEcqB6nuJLr7dXtoJONiok/edit#slide=id.g19a9535b582_0_11)
+- [Scalag, a GPU library](https://github.com/scalag/scalag)
 
 ## optics
 - [Monocle 3 slides](https://blog.fp-tower.com/monocle-3-a-peek-into-the-future/#1)
@@ -60,6 +61,7 @@
 - [Builder Pattern in Scala with Phantom Types](https://medium.com/@maximilianofelice/builder-pattern-in-scala-with-phantom-types-3e29a167e863)
 - [Cache is a product of stream and time](https://juan-gandhi.dreamwidth.org/3537900.html)
 - [Opaque Types to Infinity](http://is.gd/OpaqueTypesInfinity)
+- [Kit Langton, Neotype](https://github.com/kitlangton/neotype)
 
 ## cats
 - [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
