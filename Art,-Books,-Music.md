@@ -89,6 +89,7 @@
 - [Интервью с Седаковой](https://www.pravmir.ru/olga-sedakova-iz-pristupa-nebyivaloy-svobodyi/)
 - [Маканин](http://www.lib.ru/PROZA/MAKANIN/underground.txt_with-big-pictures.html)
 - [Rejewski, how we hacked the Germans](https://drive.google.com/file/d/0BwRrcixvqFQgVnYxSjZtdnJDcm8/view?usp=sharing)
+- [Жак Росси, Справочник по Гулагу](https://antisoviet.narod.ru/rossi_gulag.pdf)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
