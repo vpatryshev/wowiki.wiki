@@ -28,6 +28,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [automating mathematics](https://siddhartha-gadgil.github.io/automating-mathematics/)
 - [Wolfram, Where Did Combinators Come From? Hunting the Story of Moses Schönfinkel](https://writings.stephenwolfram.com/2020/12/where-did-combinators-come-from-hunting-the-story-of-moses-schonfinkel/)
 - [Probability Theory as Extended Logic](https://bayes.wustl.edu/)
+- [José Alonzo, Cuaderno de Investigación en Lógica Computacional](https://jaalonso.github.io/vestigium/posts/2024/07/29-lecturas_compartidas_el_28-jul-24/)
 
 ## Toposes
 - [A.Joyal, Topos Theory, youtube](https://www.youtube.com/watch?v=Ro8KoFFdtS4&t=1631s)
