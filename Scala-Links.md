@@ -40,7 +40,7 @@
 - [ZIO on scala consultants](https://github.com/ScalaConsultants/zio-fundamentals)
 
 
-## Jon Prtty
+## Jon Pretty
 - [blog](https://invariant.blog/)
 - [github](https://github.com/propensive/fury)
 - [Jon talk at ScalaBay](https://www.youtube.com/embed/o_8uw6BCliU)
