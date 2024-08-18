@@ -154,6 +154,11 @@
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
 - [Beating the CAP Theorem Checklist](https://ferd.ca/beating-the-cap-theorem-checklist.html)
 
+## Files
+- [croc: copy files between computers](https://github.com/schollz/croc)
+- rg - better than grep
+- ar - even better than grep
+
 ## Architecture
 - [The architecture of open-source applications](http://aosabook.org/en/index.html)
 - [Software architecture book](https://www.softwarearchitecturebook.com/) [slides](http://www.softwarearchitecturebook.com/svn/main/slides/ppt/)
