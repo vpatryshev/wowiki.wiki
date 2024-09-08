@@ -1,3 +1,11 @@
+## References
+- Papers We Love is a [repository](https://github.com/papers-we-love/papers-we-love) of academic computer science papers and a [community](https://github.com/papers-we-love/papers-we-love/wiki/Creating-a-PWL-chapter) who loves reading them.
+- [mcy's syllabus](https://mcyoung.xyz/syllabus) - compilers, concurrency, crypto, security, data structures, optimization, runtimes, math, etc
+- [Aaron Eline's readings](https://aaronjeline.github.io/readings.html) - languages, compilers, design, security, formal methods, etc
+- [Phil Eaton's favorite technical blogs](https://eatonphil.com/blogs.html)
+- [lobste.rs](https://lobste.rs/)
+- [Professional Programming[https://github.com/charlax/professional-programming) - tons of links
+- [plenty of troves](https://troves.plentyof.site/c/databases-and-data-mining?page=1) - links about databases, mostly
 
 ## General
 - [math cheat sheet](https://www.tug.org/texshowcase/cheat.pdf)
@@ -26,6 +34,12 @@
 - [kibi editor (rust)](https://github.com/ilai-deutel/kibi)
 - [pepper editor (rust)](https://git.sr.ht/~lessa/pepper)
 - [side project guide](https://sideproject.guide/en)
+# Popularity charts
+- [Github's Octoverse](https://github.blog/news-insights/research/the-state-of-open-source-and-ai/)
+- [PYPL PopularitY of Programming Language](https://pypl.github.io/PYPL.html)
+- [TIOBE](https://www.tiobe.com/tiobe-index/)
+- [Stackoverflow index](https://survey.stackoverflow.co/2023/#most-popular-technologies-language-prof)
+- [IEEE index](https://spectrum.ieee.org/top-programming-languages-2024)
 
 ## Copilots
 [vscode-chatgpt](https://github.com/gencay/vscode-chatgpt)
