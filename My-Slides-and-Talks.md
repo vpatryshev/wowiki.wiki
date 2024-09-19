@@ -43,6 +43,12 @@
 | 2019. Calculating Intuitionistic Logic in Scala       | https://tinyurl.com/lambda19cils | https://www.youtube.com/watch?v=liUPAaAnDLI |
 | 2020. Topologies in Intuitionistic Logic              | https://tinyurl.com/lambda20topologies | (not found) |
 
+## Carolina Code Conference
+| Title | slides | youtube |
+|:------|:-------:|:-------|
+| 2024. Explaining 
+Lambda Calculus through Plain JavaScript | https://tinyurl.com/lambda-js | https://www.youtube.com/watch?v=7gtSGxJ6Lm8   |
+
 
 # Santa Clara University
 ## Logic (COEN 260)
