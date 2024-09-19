@@ -46,8 +46,7 @@
 ## Carolina Code Conference
 | Title | slides | youtube |
 |:------|:-------:|:-------|
-| 2024. Explaining 
-Lambda Calculus through Plain JavaScript | https://tinyurl.com/lambda-js | https://www.youtube.com/watch?v=7gtSGxJ6Lm8   |
+| 2024. Explaining Lambda Calculus through Plain JavaScript | https://tinyurl.com/lambda-js | https://www.youtube.com/watch?v=7gtSGxJ6Lm8 |
 
 
 # Santa Clara University
