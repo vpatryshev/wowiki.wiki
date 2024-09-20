@@ -402,7 +402,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
 - [Bash scripting cheatsheet](https://devhints.io/bash)
 - [scripts common](https://gitlab.com/bertrand-benoit/scripts-common)
-
+- [secrets of TTY](https://www.linusakesson.net/programming/tty/index.php)
 - [cosh](https://github.com/tomhrr/cosh)
 - [devops bash scripts](https://github.com/HariSekhon/DevOps-Bash-tools)
 - [the art of command line](https://github.com/jlevy/the-art-of-command-line?utm_source=tldrnewsletter)
