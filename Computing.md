@@ -35,7 +35,9 @@
 - [pepper editor (rust)](https://git.sr.ht/~lessa/pepper)
 - [side project guide](https://sideproject.guide/en)
 - [youtube-dl](https://github.com/ytdl-org/youtube-dl); `sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl sudo chmod a+rx /usr/local/bin/youtube-dl`
-# Popularity charts
+- [download videos from youtube](https://github.com/ytdl-org/youtube-dl)
+
+## Popularity charts
 - [Github's Octoverse](https://github.blog/news-insights/research/the-state-of-open-source-and-ai/)
 - [PYPL PopularitY of Programming Language](https://pypl.github.io/PYPL.html)
 - [TIOBE](https://www.tiobe.com/tiobe-index/)
@@ -56,7 +58,6 @@
 - [Matroska file format](https://en.wikipedia.org/wiki/Matroska)
 - [ASN.1](https://en.wikipedia.org/wiki/ASN.1)
 - [EBML](https://en.wikipedia.org/wiki/Extensible_Binary_Meta_Language)
-
 
 ## Http, Html
 - [Http 700 RFC](https://github.com/joho/7XX-rfc)
@@ -129,7 +130,6 @@
 - [TFS - file system](https://github.com/redox-os/tfs/blob/master/README.rst)
 - [Building account systems](https://blog.plan99.net/building-account-systems-f790bf5fdbe0)
 - [Automatic Ethics: The Effects of Implicit Assumptions and Contextual Cues on Moral Behavior](https://www-2.rotman.utoronto.ca/facbios/file/Reynolds%20Leavitt%20DeCelles%20JAP%202010.pdf)
-- [download videos from youtube](https://github.com/ytdl-org/youtube-dl)
 - [How to make your HTML responsive by adding a single line of CSS](https://medium.freecodecamp.org/how-to-make-your-html-responsive-by-adding-a-single-line-of-css-2a62de81e431)
 - [CSS animation (in Russian, habr)](https://habr.com/ru/post/247731/)
 - [https://nponeccop.livejournal.com/](https://nponeccop.livejournal.com/)
