@@ -34,8 +34,7 @@
 - [kibi editor (rust)](https://github.com/ilai-deutel/kibi)
 - [pepper editor (rust)](https://git.sr.ht/~lessa/pepper)
 - [side project guide](https://sideproject.guide/en)
-- [youtube-dl](https://github.com/ytdl-org/youtube-dl); `sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl sudo chmod a+rx /usr/local/bin/youtube-dl`
-- [download videos from youtube](https://github.com/ytdl-org/youtube-dl)
+- [download videos from youtube](https://github.com/ytdl-org/youtube-dl); `sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 ## Popularity charts
 - [Github's Octoverse](https://github.blog/news-insights/research/the-state-of-open-source-and-ai/)
