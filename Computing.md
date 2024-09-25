@@ -49,6 +49,7 @@
 ## You should behave
 - [Linux Kernel Code of Conduct](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8a104f8b5867c682d994ffa7a74093c54469c11f)
 - [Improving the Scala Community Through Personal Action](https://degoes.net/articles/big-tent)
+- [Valve Sofware Rules of Conduct](http://media.steampowered.com/apps/valve/Valve_Handbook_LowRes.pdf)
 
 ## File Formats
 - [Matroska file format](https://en.wikipedia.org/wiki/Matroska)
