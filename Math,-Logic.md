@@ -43,6 +43,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Adamek, Locally Presentable and Accessible Categories](https://ncatlab.org/nlab/show/Locally+Presentable+and+Accessible+Categories)
 - [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
 - [Laurent Lafforgue](https://www.laurentlafforgue.org/)
+- [Johnstone, Notes on Logic and Set Theory](https://archive.org/details/notesonlogicsett0000john/page/n5/mode/2up)
 
 ## D.Scott
 - [selected papers on github](https://github.com/CMU-HoTT/scott)
