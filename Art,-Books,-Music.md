@@ -90,6 +90,7 @@
 - [Маканин](http://www.lib.ru/PROZA/MAKANIN/underground.txt_with-big-pictures.html)
 - [Rejewski, how we hacked the Germans](https://drive.google.com/file/d/0BwRrcixvqFQgVnYxSjZtdnJDcm8/view?usp=sharing)
 - [Жак Росси, Справочник по Гулагу](https://antisoviet.narod.ru/rossi_gulag.pdf)
+- [Arendt, “What is Authority?”](https://www.pevpat-ugent.be/wp-content/uploads/2016/09/H-Arendt-what-is-authority.pdf)
 
 ## Music
 - [Andrey Gavrilov's channel on Youtube](https://www.youtube.com/c/ANDREIGAVRILOVCULTURECHANNEL)
