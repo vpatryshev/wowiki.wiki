@@ -85,6 +85,7 @@
 - [Dan Piponi, Constraining Types with Regular Expressions](http://blog.sigfpe.com/2010/08/constraining-types-with-regular.html)
 - [The Gentle Art of Levitation](https://pureportal.strath.ac.uk/en/publications/the-gentle-art-of-levitation)
 - [Москвин. Системы Типизации лямбда-исчисления](https://www.lektorium.tv/lecture/13181)
+- [Trevor Jim, "What are principal typings and what are they good for?"](https://github.com/vpatryshev/wowiki/blob/master/principal-typings.pdf)
 
 ## Pi Calculus
 - [Odersky (ziplock)](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.1556&rep=rep1&type=pdf)
