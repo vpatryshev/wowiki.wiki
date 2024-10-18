@@ -380,6 +380,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [How to Learn Modern Rust (github)](https://github.com/joaocarvalhoopen/How_to_learn_modern_Rust?utm_source=tldrnewsletter)
 
 ## OS
+- [OSDev wiki page(s)](https://wiki.osdev.org/Expanded_Main_Page)
 - [historical OS collection](https://winworldpc.com/library/operating-systems)
 - [retroBSD, github](https://github.com/RetroBSD/retrobsd-early)
 - [ThreadX: RTOS](https://github.com/eclipse-threadx/rtos-docs)
