@@ -250,3 +250,16 @@ Mathematical Analysis Using Functional Programming](https://arxiv.org/pdf/1611.0
 - [Z book](http://www.zuser.org/zbook), [alt](http://images4.wikia.nocookie.net/formalmethods/images/4/4e/Zbook.pdf)
 - [Use of Formal Methods at Amazon Web Services](http://lamport.azurewebsites.net/tla/formal-methods-amazon.pdf)
 
+## Extra stuff, temporary
+
+https://wiki.nikiv.dev/
+https://wiki.nikiv.dev/macOS/apps/karabiner/
+
+[MSPG](https://msp.cis.strath.ac.uk/msp101.html)
+[Gavrilov](https://mega.nz/folder/xeZFkCKL#AP3zWno3Qg7K4mlXunjmBQ)
+
+https://en.wikipedia.org/wiki/%C5%81ukasiewicz_logic
+https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence
+https://en.wikipedia.org/wiki/Hilbert_system
+
+
