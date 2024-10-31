@@ -72,7 +72,7 @@
 - [U combinator](http://www.ucombinator.org/)
 - [Solving the mystery behind Abstract Algorithm’s magical optimizations](https://medium.com/@maiavictor/solving-the-mystery-behind-abstract-algorithms-magical-optimizations-144225164b07) - here the author implements, in lambda, algorithms with unusually fast performance. 
 - [An optimal evaluator for the λ-calculus](https://github.com/maiavictor/abstract-algorithm)
-
+- [Uvarin's lambda interpreter](https://github.com/dallaylaen/ski-interpreter)
 
 ## Types
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
