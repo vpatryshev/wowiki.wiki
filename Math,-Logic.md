@@ -41,7 +41,6 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Olivia Caramello, Topos-theoretic background](http://www.oliviacaramello.com/Unification/ToposTheoreticPreliminariesOliviaCaramello.pdf)
 - [locales](https://ncatlab.org/nlab/show/locale)
 - [Adamek, Locally Presentable and Accessible Categories](https://ncatlab.org/nlab/show/Locally+Presentable+and+Accessible+Categories)
-- [Topos Semantics for Higher-Order Modal Logic](https://arxiv.org/abs/1403.0020)
 - [Laurent Lafforgue](https://www.laurentlafforgue.org/)
 - [Johnstone, Notes on Logic and Set Theory](https://archive.org/details/notesonlogicsett0000john/page/n5/mode/2up), see it also on [z-library](https://z-library.sk/book/919824/6851c0/notes-on-logic-and-set-theory.html?ts=1657) and [Anna's archive](https://annas-archive.li/md5/72ce6e393a7edd83f90179b696a80a33)
 
