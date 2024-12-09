@@ -31,12 +31,10 @@
 - [Virtual Digital Technology Archive](http://vtda.org/)
 - [Вакуленко, вкратце про GPG и SSH keys](https://vak.dreamwidth.org/1122445.html)
 - [LE text editor](https://github.com/lavv17/le)
-- [mininotes editor (rust)](https://github.com/Dimev/mininotes)
-- [kibi editor (rust)](https://github.com/ilai-deutel/kibi)
-- [pepper editor (rust)](https://git.sr.ht/~lessa/pepper)
 - [side project guide](https://sideproject.guide/en)
 - [download videos from youtube](https://github.com/ytdl-org/youtube-dl); `sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Eaton Phil's 'consensus resources'](https://eatonphil.com/consensus.html)
+- [From Continuation Passing Style to Krivine’s Abstract Machine](https://www.mscs.dal.ca/~selinger/papers/krivine.pdf)
 
 ## Popularity charts
 - [Github's Octoverse](https://github.blog/news-insights/research/the-state-of-open-source-and-ai/)
@@ -74,6 +72,7 @@
 - [Solving the mystery behind Abstract Algorithm’s magical optimizations](https://medium.com/@maiavictor/solving-the-mystery-behind-abstract-algorithms-magical-optimizations-144225164b07) - here the author implements, in lambda, algorithms with unusually fast performance. 
 - [An optimal evaluator for the λ-calculus](https://github.com/maiavictor/abstract-algorithm)
 - [Uvarin's lambda interpreter](https://github.com/dallaylaen/ski-interpreter)
+- [λ-Calculus, Combinatory Logic and Cartesian Closed Categories](https://thma.github.io/posts/2021-04-04-Lambda-Calculus-Combinatory-Logic-and-Cartesian-Closed-Categories.html)
 
 ## Types
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
@@ -342,6 +341,9 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 ### Lisp
 - [Loving Common Lisp, or the Savvy Programmer's Secret Weapon](https://leanpub.com/lovinglisp)
 
+### OCaml
+- [Writing an Interpreter in OCaml - Lexical Analysis](https://nthomas.org/2019-08-19-writing-an-interpreter-in-go-ocaml/)
+
 ### Python
 - [collection of scripts](https://github.com/anhinga/2019-python-drafts)
 - [scalapy](github.com/shadaj/scalapy)
@@ -383,6 +385,11 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [Scala programmer's view of Rust](https://beachape.com/blog/2017/05/24/rust-from-scala/)
 - [Writing Compiler in Rust](https://thume.ca/2019/04/18/writing-a-compiler-in-rust/)
 - [How to Learn Modern Rust (github)](https://github.com/joaocarvalhoopen/How_to_learn_modern_Rust?utm_source=tldrnewsletter)
+- [Learning Rust in 2024](https://github.com/pretzelhammer/rust-blog/blob/master/posts/learning-rust-in-2024.md)
+- [mininotes editor (rust)](https://github.com/Dimev/mininotes)
+- [kibi editor (rust)](https://github.com/ilai-deutel/kibi)
+- [pepper editor (rust)](https://git.sr.ht/~lessa/pepper)
+
 
 ## OS
 - [OSDev wiki page(s)](https://wiki.osdev.org/Expanded_Main_Page)
@@ -498,6 +505,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 
 ### etc...
 - [Jekyll's md](https://www.markdownguide.org/tools/jekyll/)
+- [lowdown — simple markdown translator](https://kristaps.bsd.lv/lowdown/)
 
 ## Graphics
 - [SVG](https://www.w3.org/TR/SVG/)
