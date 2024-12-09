@@ -6,6 +6,7 @@
 - [lobste.rs](https://lobste.rs/)
 - [Professional Programming[https://github.com/charlax/professional-programming) - tons of links
 - [plenty of troves](https://troves.plentyof.site/c/databases-and-data-mining?page=1) - links about databases, mostly
+- [Ben Lynn](https://crypto.stanford.edu/~blynn/) - a bunch of information and language tools <image src="https://crypto.stanford.edu/~blynn/profile.jpg" width="100"/>
 
 ## General
 - [math cheat sheet](https://www.tug.org/texshowcase/cheat.pdf)
@@ -251,6 +252,10 @@
 - [cpp.sh](cpp.sh)
 - [compiler exlorer (Godbolt)](https://godbolt.org/)
 - [Semi-Automated Reasoning About Non-Determinism in C Expressions](https://cs.ru.nl/~dfrumin/wpc/iris-c-monad.pdf)
+
+### Dhall (aka System F)
+- [dhall-lang.org](https://dhall-lang.org/)
+- [system F evaluator](https://crypto.stanford.edu/~blynn/lambda/systemf.html)
 
 ### Egison
 - [Egison Programming Language](https://www.egison.org/)
