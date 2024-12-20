@@ -447,6 +447,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [mcd, $_](https://vanja-y.dreamwidth.org/4779.html)
 - [fp in sh](https://quasimal.com/posts/2012-05-21-funsh.html)
 - [mdls all data from images and video](https://ss64.com/osx/mdls.html)
+- [ag: a silver searcher](https://github.com/ggreer/the_silver_searcher)
 - text to binary:
    ```
     $ echo 01234567 deadface | xxd -p -r > foo
