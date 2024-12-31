@@ -84,6 +84,7 @@
 
 ## misc
 - [Scala Matters](https://www.scalamatters.io/)
+- [rocktheJVM](https://rockthejvm.com/about) by Daniel Ciocîrlan
 - [simplify via implicits, my gist](https://gist.github.com/vpatryshev/dfdee1b6b0813c8bed5b0917df732e8c)
 - [InnerProduct.com](https://www.inner-product.com/posts/)
 - [Essential Effects book](https://essentialeffects.dev)
