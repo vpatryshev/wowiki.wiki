@@ -64,6 +64,7 @@
 - [Cache is a product of stream and time](https://juan-gandhi.dreamwidth.org/3537900.html)
 - [Opaque Types to Infinity](http://is.gd/OpaqueTypesInfinity)
 - [Kit Langton, Neotype](https://github.com/kitlangton/neotype)
+- [Dependent Types at Work](https://www.cse.chalmers.se/~peterd/papers/DependentTypesAtWork.pdf)
 
 ## cats
 - [D. Spiewak, Cats Effects](https://www.twitch.tv/videos/650856525)
