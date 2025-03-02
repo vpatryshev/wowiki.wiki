@@ -99,7 +99,6 @@
 
 ## Misc
 - [my ip]($ curl [https://ifconfig.me/ip](https://ifconfig.me/ip))
-- [structure your components in git](https://github.com/goldbergyoni/nodebestpractices/blob/master/sections/projectstructre/breakintcomponents.md)
 - [Dahl, Dijkstra, Hoare, Structured Programming](https://dl.acm.org/doi/pdf/10.5555/1243380)
 - [using netcat and named pipes to build tcp proxy](https://notes.tweakblogs.net/blog/7955/using-netcat-to-build-a-simple-tcp-proxy-in-linux.html)
 - [vit-r. Язык Agile](https://vit-r.dreamwidth.org/1119501.html)https://www.cl.cam.ac.uk/~lp15/papers/Notes/SE-I.pdf
@@ -140,7 +139,6 @@
 - [Papers We Love, videos](https://www.youtube.com/c/PapersWeLove/videos)
 - [Slack Remote Terminal](https://github.com/agasy18/slack-remote-terminal)
 - [setting up deep learning machine](https://github.com/floydhub/dl-setup)
-- [GitTorrent](https://blog.printf.net/articles/2015/05/29/announcing-gittorrent-a-decentralized-github/)
 - [Practical Functional Programming](https://hackernoon.com/practical-functional-programming-6d7932abc58b)
 - [A.Rosien, What Is An Effect](https://www.inner-product.com/posts/what-is-an-effect/)
 - [mrparker, kinds of office activities](https://mcparker.livejournal.com/434739.html)
@@ -201,6 +199,11 @@
 - [Forgit](https://github.com/wfxr/forgit)
 - `brew install tig`
 - [https://blog.regolit.com/2016/10/26/git-in-real-life](https://blog.regolit.com/2016/10/26/git-in-real-life)
+- [Johnson, Boost Your Git DX](https://adamchainz.gumroad.com/l/bygdx)
+- [How Core Git Developers Configure Git](https://blog.gitbutler.com/how-git-core-devs-configure-git/?utm_source=tldrnewsletter)
+- [structure your components in git](https://github.com/goldbergyoni/nodebestpractices/blob/master/sections/projectstructre/breakintcomponents.md)
+- [GitTorrent](https://blog.printf.net/articles/2015/05/29/announcing-gittorrent-a-decentralized-github/)
+
 
 ## DB
 - [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
