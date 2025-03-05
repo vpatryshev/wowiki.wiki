@@ -7,6 +7,7 @@
 - [Professional Programming[https://github.com/charlax/professional-programming) - tons of links
 - [plenty of troves](https://troves.plentyof.site/c/databases-and-data-mining?page=1) - links about databases, mostly
 - [Ben Lynn](https://crypto.stanford.edu/~blynn/) - a bunch of information and language tools <image src="https://crypto.stanford.edu/~blynn/profile.jpg" width="100"/>
+- [Alexandru Nedelcu's bookmarklets](https://alexn.org/wiki/bookmarklets/)
 
 ## General
 - [math cheat sheet](https://www.tug.org/texshowcase/cheat.pdf)
