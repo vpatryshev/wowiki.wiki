@@ -118,7 +118,6 @@
 - [httpbin](http://httpbin.org/)
 - [Falsehoods Programmers Believe About Names](https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/)
 - [100 ideas for computing](https://github.com/samsquire/ideas)
-- [Generator of random entities](https://www.fakenamegenerator.com/order.php)
 - [Regex debugger](https://www.debuggex.com/)
 - [regex 101](regex101.com)
 - [rosie pattern language](https://gitlab.com/rosie-pattern-language/rosie)
@@ -165,6 +164,47 @@
 - [Learn x86-64 assembly by writing a GUI from scratch](https://gaultier.github.io/blog/x11_x64.html)
 - [QSV - cli for CSV](https://github.com/jqnatividad/qsv?utm_source=tldrnewsletter)
 - [fast data compression library](https://github.com/facebook/zstd)
+
+## Randomness
+- [perchance, random stuff generator](https://perchance.org/welcome)
+- [Generator of random entities](https://www.fakenamegenerator.com/order.php)
+- [donjon, random stuff generator](http://donjon.bin.sh/)
+- sounds of wind:
+   ```
+      var AMP = 0.5; // amplitude
+      var len = 10; // seconds
+      e = new webkitAudioContext();
+      var source = e.createBufferSource();
+      var SR = e.sampleRate;
+      source.buffer = e.createBuffer(1, len * SR, SR);
+      var dat = source.buffer.getChannelData(0);
+      for (var i = 0; i < len * SR; i++) {
+        dat[i] = AMP * (Math.random() * 2 - 1);
+      }
+
+      var MOD_FREQ = 0.2; // modulation frequency
+      var Q = 0.1; // resonance quality (unitless)
+
+      dat[0] = 0;
+      dat[1] = 0;
+      for (var i = 2; i < len * SR; i++) {
+        // resonant frequency
+        var res = 1000 + 3000 * (1 - Math.cos(MOD_FREQ * 2 * Math.PI * i / SR)) / 2;
+        // normalizing factor
+        var norm = 1 / (SR * SR + SR * res / Q + res * res);
+        dat[i] = norm * (res * res * dat[i]
+	      	   + (res / Q + 2 * SR) * SR * dat[i-1]
+	      	   - SR * SR * dat[i-2]);
+      }
+
+      source.connect(e.destination);
+      source.loop = true;
+      source.start(0);
+
+      document.onmousedown = function() {
+        source.disconnect(0);
+      }
+   ```
 
 ## Concurrency and parallelism
 - [Reasoning about Consistency Choices in Distributed Systems](http://software.imdea.org/~gotsman/papers/logic-popl16-ext.pdf)
@@ -219,7 +259,6 @@
 - [FNV hash algorithm](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function)
 - [super fast hash algorithm (github)](https://github.com/Cyan4973/xxHash)
 - [Computational Geometry Algorithms Library](https://www.cgal.org/)
-- [donjon, random stuff generator](http://donjon.bin.sh/)
 - [Advanced Algorithm course, video, Russian](https://www.advancedalgorithms.com/ru_prelim)
 - [Savich' theorem (space complexity, DS vs NDS)](https://en.wikipedia.org/wiki/Savitch%27s_theorem)
 - [How to choose colour](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
@@ -304,42 +343,6 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [Volta, an installer for JS apps, e.g. node](https://volta.sh)
 - [How JavaScript Works behind the scenes?](https://blog.devgenius.io/how-javascript-works-behind-the-scenes-88c546173f32)
 - [Inside the JavaScript Engine](https://blog.devgenius.io/inside-the-javascript-engine-bb7b9f26e84b)
-- sounds of wind:
-   ```
-      var AMP = 0.5; // amplitude
-      var len = 10; // seconds
-      e = new webkitAudioContext();
-      var source = e.createBufferSource();
-      var SR = e.sampleRate;
-      source.buffer = e.createBuffer(1, len * SR, SR);
-      var dat = source.buffer.getChannelData(0);
-      for (var i = 0; i < len * SR; i++) {
-        dat[i] = AMP * (Math.random() * 2 - 1);
-      }
-
-      var MOD_FREQ = 0.2; // modulation frequency
-      var Q = 0.1; // resonance quality (unitless)
-
-      dat[0] = 0;
-      dat[1] = 0;
-      for (var i = 2; i < len * SR; i++) {
-        // resonant frequency
-        var res = 1000 + 3000 * (1 - Math.cos(MOD_FREQ * 2 * Math.PI * i / SR)) / 2;
-        // normalizing factor
-        var norm = 1 / (SR * SR + SR * res / Q + res * res);
-        dat[i] = norm * (res * res * dat[i]
-	      	   + (res / Q + 2 * SR) * SR * dat[i-1]
-	      	   - SR * SR * dat[i-2]);
-      }
-
-      source.connect(e.destination);
-      source.loop = true;
-      source.start(0);
-
-      document.onmousedown = function() {
-        source.disconnect(0);
-      }
-   ```
 
 ### Lisp
 - [Loving Common Lisp, or the Savvy Programmer's Secret Weapon](https://leanpub.com/lovinglisp)
