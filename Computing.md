@@ -101,7 +101,6 @@
 ## Misc
 - [my ip]($ curl [https://ifconfig.me/ip](https://ifconfig.me/ip))
 - [Dahl, Dijkstra, Hoare, Structured Programming](https://dl.acm.org/doi/pdf/10.5555/1243380)
-- [using netcat and named pipes to build tcp proxy](https://notes.tweakblogs.net/blog/7955/using-netcat-to-build-a-simple-tcp-proxy-in-linux.html)
 - [vit-r. Язык Agile](https://vit-r.dreamwidth.org/1119501.html)https://www.cl.cam.ac.uk/~lp15/papers/Notes/SE-I.pdf
 - [радикальный перфекционизм в коде](https://habr.com/ru/post/543490/)
 - [basecamp shape up](https://basecamp.com/shapeup)
@@ -165,6 +164,10 @@
 - [Learn x86-64 assembly by writing a GUI from scratch](https://gaultier.github.io/blog/x11_x64.html)
 - [QSV - cli for CSV](https://github.com/jqnatividad/qsv?utm_source=tldrnewsletter)
 - [fast data compression library](https://github.com/facebook/zstd)
+
+## internets
+- [Privaxy is a MITM HTTP(s) proxy](https://github.com/Barre/privaxy)
+- [using netcat and named pipes to build tcp proxy](https://notes.tweakblogs.net/blog/7955/using-netcat-to-build-a-simple-tcp-proxy-in-linux.html)
 
 ## Randomness
 - [perchance, random stuff generator](https://perchance.org/welcome)
