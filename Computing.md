@@ -5,7 +5,6 @@
 - [Phil Eaton's favorite technical blogs](https://eatonphil.com/blogs.html)
 - [lobste.rs](https://lobste.rs/)
 - [Professional Programming[https://github.com/charlax/professional-programming) - tons of links
-- [plenty of troves](https://troves.plentyof.site/c/databases-and-data-mining?page=1) - links about databases, mostly
 - [Ben Lynn](https://crypto.stanford.edu/~blynn/) - a bunch of information and language tools <image src="https://crypto.stanford.edu/~blynn/profile.jpg" width="100"/>
 - [Alexandru Nedelcu's bookmarklets](https://alexn.org/wiki/bookmarklets/)
 
@@ -152,7 +151,6 @@
 - [DAML: Build full-stack, distributed applications for DLT, Blockchain, or databases in days.](https://daml.com/)
 - [How This Presentation (github)](https://github.com/markus1189/how-this-presentation)
 - [Stepanov, EOP](http://elementsofprogramming.com/eop.pdf)
-- [Categorical Databases](https://www.categoricaldata.net/)
 - [L.C.Paulson, Machine Logic](https://lawrencecpaulson.github.io/)
 - [Conwaylife wiki](https://www.conwaylife.com/wiki/Main_Page)
 - [Kuklin's rookie training](https://git.kuklin.eu/pub/rookie-training-course)
@@ -252,8 +250,11 @@
 ## DB
 - [Hasura: GraphQL to Postgres compiler](https://hasura.io/)
 - [Hidden features of Postgres](https://stackoverflow.com/questions/761327/hidden-features-of-postgresql)
-- [Modern SQL](https://www.slideshare.net/MarkusWinand/modern-sql)- [Prius hacks](https://www.google.com/search?
+- [Modern SQL](https://www.slideshare.net/MarkusWinand/modern-sql)
 - [SQL antipatterns strike back](https://www.slideshare.net/billkarwin/sql-antipatterns-strike-back)
+- [SQL visualizer](https://sqlflow.gudusoft.com/#/)
+- [Categorical Databases](https://www.categoricaldata.net/)
+- [plenty of troves](https://troves.plentyof.site/c/databases-and-data-mining?page=1) - links about databases, mostly
 
 ## Algorithms
 - [Ukkonen](https://www.cs.helsinki.fi/u/ukkonen/SuffixT1withFigs.pdf)
