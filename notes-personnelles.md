@@ -7,7 +7,7 @@ Elle doit être hybride.
 Bref, c'est une Toyota, sois Prius, sois Yaris.
 Les Toyotas ne perdent pas leur valeur.
 
-## Une histoire de notre piscine
+## L'histoire de notre piscine
 
 Nous avons acheté notre maison aux États Uns il y a quelques années.
 Il ya une piscine, mais elle était trop vieille, avec des problèmes de fuite 
