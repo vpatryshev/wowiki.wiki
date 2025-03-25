@@ -1,3 +1,6 @@
+## Progrress
+- [Evolving Scala (24 March 2025)](https://www.scala-lang.org/blog/2025/03/24/evolving-scala.html)
+
 ## tools, env
 - [single command scala setup](https://alexarchambault.github.io/posts/2020-09-21-cs-setup.html)
 - [Mateusz Kubuszok, Things you need to know about JVM (that matter in Scala)](https://leanpub.com/jvm-scala-book)
