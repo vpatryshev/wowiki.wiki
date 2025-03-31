@@ -366,6 +366,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [fast interpreter in 90 lines](https://thedeemon.dreamwidth.org/141859.html)
 
 ### Rust
+- Language Specs [1](https://rustfoundation.org/media/ferrous-systems-donates-ferrocene-language-specification-to-rust-project/) [2](https://spec.ferrocene.dev/index.html)
 - [The Rust Programming Language](https://doc.rust-lang.org/book/)
 - [The little book of rust macros](https://danielkeep.github.io/tlborm/book/index.html)
 - [Macros, Internal Rules](https://danielkeep.github.io/tlborm/book/pat-internal-rules.html)
