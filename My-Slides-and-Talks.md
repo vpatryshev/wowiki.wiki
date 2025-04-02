@@ -1,3 +1,6 @@
+# General
+- [2019, Cleaner Code (minimize complexity)](http://tinyurl.com/cleanercode)
+
 # Math
 - [2017. Category Theory for (Scala) Programmers](http://tinyurl.com/ct4scala)
 - [2017. Monoids and Map/Reduce](http://tinyurl.com/mrmonoids)
