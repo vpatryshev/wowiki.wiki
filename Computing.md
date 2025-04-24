@@ -58,6 +58,13 @@
 - [ASN.1](https://en.wikipedia.org/wiki/ASN.1)
 - [EBML](https://en.wikipedia.org/wiki/Extensible_Binary_Meta_Language)
 
+## Linux
+- [Linux System Call Table](https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/)
+- [Linux kernel syscall tables](https://syscalls.mebeim.net/?table=x86/64/x64/latest)
+- [jslinux](https://bellard.org/jslinux/)
+- [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
+- [secrets of TTY](https://www.linusakesson.net/programming/tty/index.php)
+
 ## Http, Html
 - [Http 700 RFC](https://github.com/joho/7XX-rfc)
 
@@ -426,12 +433,12 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [shell-functools](https://github.com/sharkdp/shell-functools)
 - [scsh](https://scsh.net/)
 - [shellcheck.net](https://www.shellcheck.net/)
-- [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
 - [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
+- [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
+- [secrets of TTY](https://www.linusakesson.net/programming/tty/index.php)
 - [Bash scripting cheatsheet](https://devhints.io/bash)
 - [scripts common](https://gitlab.com/bertrand-benoit/scripts-common)
-- [secrets of TTY](https://www.linusakesson.net/programming/tty/index.php)
 - [cosh](https://github.com/tomhrr/cosh)
 - [devops bash scripts](https://github.com/HariSekhon/DevOps-Bash-tools)
 - [the art of command line](https://github.com/jlevy/the-art-of-command-line?utm_source=tldrnewsletter)
