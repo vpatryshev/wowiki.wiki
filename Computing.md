@@ -169,6 +169,7 @@
 - [Learn x86-64 assembly by writing a GUI from scratch](https://gaultier.github.io/blog/x11_x64.html)
 - [QSV - cli for CSV](https://github.com/jqnatividad/qsv?utm_source=tldrnewsletter)
 - [fast data compression library](https://github.com/facebook/zstd)
+- [Coded Character Sets, History and Development](https://archive.org/details/mackenzie-coded-char-sets/mode/2up)
 
 ## internets
 - [Privaxy is a MITM HTTP(s) proxy](https://github.com/Barre/privaxy)
