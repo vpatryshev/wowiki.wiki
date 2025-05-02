@@ -510,6 +510,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [Jakob Hansen](http://jakobhansen.org/)
 - [Cody, search in your codebase](https://sourcegraph.com/cody)
 - [It talks in the tone you want: https://www.openai.fm/](https://www.openai.fm/)
+- [Notebook LM from Google](https://notebooklm.google.com/)
 ### Datasets
 - [ROPES, reasoning](https://huggingface.co/datasets/ropes] [aka](https://t.co/y2AIAwS4Nc))
 - [Goodwiki, WikiText but better](https://huggingface.co/datasets/euirim/goodwiki)
