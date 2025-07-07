@@ -129,7 +129,7 @@ Peter LeFanu Lumsdaine, A general definition of dependent type theories](https:/
 - [Non-blocking transaction atomicity](http://www.bailis.org/blog/non-blocking-transactional-atomicity/)
 - [Existential Type Blog](https://existentialtype.wordpress.com/), [Parallelism is not Concurrerncy](https://existentialtype.wordpress.com/2011/03/17/parallelism-is-not-concurrency/)
 
-## Monads and Applicatives
+## Monads, Comonads, Applicatives
 - [Roman Cheplyaka, Flavors of Applicative Functors](https://ro-che.info/articles/2013-03-31-flavours-of-free-applicative-functors)
 - [gist of applicative functor not a monad, in Scala](https://gist.github.com/vpatryshev/49fec9fc9a49fe45d36234db5af81a03)
 - [Stream Monad](https://juan-gandhi.dreamwidth.org/3653359.html)
@@ -149,6 +149,7 @@ Peter LeFanu Lumsdaine, A general definition of dependent type theories](https:/
 - [Oleksandr Manzyuk, Calculating monad transformers with category theory](https://oleksandrmanzyuk.files.wordpress.com/2012/02/calc-mts-with-cat-th1.pdf)
 - [Lucius Gregory Meredith, Beyond the monadic API for delimited continuations(https://drive.google.com/file/d/0B5I9qM5f_1cfeGlMRUllMnRsZGc/view)
 - [Leinster, Where Do Monads Come From](https://golem.ph.utexas.edu/category/2012/09/where_do_monads_come_from.html#c042100)
+- [A Comonad of Graph Decomposition](https://blog.higher-order.com/)
 
 ## Other links
 - [Railway-oriented programming](https://fsharpforfunandprofit.com/posts/recipe-part2/)
