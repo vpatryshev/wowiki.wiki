@@ -27,12 +27,10 @@
 - [Tony Morris, Flip-Cons (youtube)](https://www.youtube.com/watch?v=GPwtT31zKRY)
 - [Tony Morris, Zippers](https://github.com/system-f/zippers)
 - [Altenkirch, Categories for the lazy functional programmer](https://www.cs.nott.ac.uk/~psztxa/mgs.2022/index.html)
-- [Stream Monad](https://juan-gandhi.dreamwidth.org/3653359.html)
 - [Erik Meijer on FP](http://queue.acm.org/detail.cfm?id=2611829)
 - [Winitzki, Science of Functional Programming](https://app.box.com/s/6ldj949a42fmt2uqcslfjjcugugxsiee)
-- [gist of applicative functor not a monad, in Scala](https://gist.github.com/vpatryshev/49fec9fc9a49fe45d36234db5af81a03)
 - [Chris Penner, Optics by Example](https://leanpub.com/optics-by-example)
-
+i
 ## Lambda
 - [Federico Aschieri, Francesco A. Genco, ⅋ means Parallel: Multiplicative Linear Logic Proofs as
 Concurrent Functional Programs)
@@ -59,13 +57,11 @@ Concurrent Functional Programs)
 - [Where did bind come from](https://stackoverflow.com/questions/21556158/where-did-bind-come-from/21556356#21556356)
 - [tio.run](https://tio.run/)
 - [Adventures in Classical-Land, by Dan Piponi](https://wiki.haskell.org/wikiupload/1/14/TMR-Issue6.pdf)
-- [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
 - [Д.Шевченко, Хаскель](https://www.ohaskell.guide/) [pdf](https://www.ohaskell.guide/pdf/ohaskell.pdf)
 - [Макеев, Haskell](http://greg.southural.ru/science/MakeevGA-Haskell.pdf)
 - [djinn: Generate Haskell code from a type](https://hackage.haskell.org/package/djinn)
 - [nponeccop/haskell-exercises](https://github.com/nponeccop/haskell-exercises)
 - [Write you a Haskell](http://dev.stephendiehl.com/fun/)
-- [A Haskell monad for infinite search in finite time](http://math.andrej.com/2008/11/21/a-haskell-monad-for-infinite-search-in-finite-time/)
 - [Set in Haskell](http://hackage.haskell.org/package/containers-0.6.0.1/docs/src/Data.Set.Internal.html#Set)
 - [Higher-order Type-level Programming in Haskell](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/ho-haskell.pdf)
 - [Kowalnik](https://github.com/kowainik)
@@ -74,6 +70,10 @@ Concurrent Functional Programs)
 - [Milewski, Recursion Schemes for Higher Algebras](https://bartoszmilewski.com/2018/08/20/recursion-schemes-for-higher-algebras)
 - [Conal Elliott, Can functional programming be liberated from the von Neumann paradigm?](http://conal.net/blog/posts/can-functional-programming-be-liberated-from-the-von-neumann-paradigm)
 - [Haskell programmer evolution](http://www.willamette.edu/~fruehr/haskell/evolution.html)
+#### Monads
+- [A Haskell monad for infinite search in finite time](http://math.andrej.com/2008/11/21/a-haskell-monad-for-infinite-search-in-finite-time/)
+- [The Mother of All Monads](http://blog.sigfpe.com/2008/12/mother-of-all-monads.html)
+
 
 
 ### Coq
@@ -129,7 +129,11 @@ Peter LeFanu Lumsdaine, A general definition of dependent type theories](https:/
 - [Non-blocking transaction atomicity](http://www.bailis.org/blog/non-blocking-transactional-atomicity/)
 - [Existential Type Blog](https://existentialtype.wordpress.com/), [Parallelism is not Concurrerncy](https://existentialtype.wordpress.com/2011/03/17/parallelism-is-not-concurrency/)
 
-## Monadic
+## Monads and Applicatives
+- [Roman Cheplyaka, Flavors of Applicative Functors](https://ro-che.info/articles/2013-03-31-flavours-of-free-applicative-functors)
+- [gist of applicative functor not a monad, in Scala](https://gist.github.com/vpatryshev/49fec9fc9a49fe45d36234db5af81a03)
+- [Stream Monad](https://juan-gandhi.dreamwidth.org/3653359.html)
+- [From monoids to near-semirings: the essence of MonadPlus and Alternative](https://legacy.cs.indiana.edu/~rrnewton/papers/icfp15_adaptive_data.pdf)
 - [Okmij, Continuations and Delimited Control](http://okmij.org/ftp/continuations/)
 - [Partiality is an effect](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/22/slides/tarmo.pdf) (they discovered Kleisli?)
 - [The Continuation Passing Transform and the Yoneda Embedding](https://golem.ph.utexas.edu/category/2008/01/the_continuation_passing_trans.html)
@@ -164,7 +168,6 @@ Designing Scalable Software for Multicore Processors](http://www.read.seas.harva
 - [Theory of concatenative combinators](http://tunes.org/~iepos/joy.html)
 - [Partial Evaluation and Automatic Program Generation](http://www.itu.dk/people/sestoft/pebook/jonesgomardsestoft-a4.pdf)
 - [adaptive lock-free maps](https://legacy.cs.indiana.edu/~rrnewton/papers/icfp15_adaptive_data.pdf)
-- [From monoids to near-semirings: the essence of MonadPlus and Alternative](https://legacy.cs.indiana.edu/~rrnewton/papers/icfp15_adaptive_data.pdf)
 - [Fun with semirings: a functional pearl on the abuse of linear algebra](https://www.semanticscholar.org/paper/Fun-with-semirings%3A-a-functional-pearl-on-the-abuse-Dolan/2e43477e26a54b2d1a046c214055faee7ebc3544?p2df)
 - [Ralf Hinze, Lifting Operators and Laws](http://www.cs.ox.ac.uk/ralf.hinze/Lifting.pdf)
 - [Extensibility for the Masses. Practical Extensibility with Object Algebras](https://www.cs.utexas.edu/~wcook/Drafts/2012/ecoop2012.pdf)
