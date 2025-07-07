@@ -429,19 +429,14 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 
 #### Shells
 - [functional shell](https://asciinema.org/a/148289)
-- [fish](https://fishshell.com/)
 - [Secure Shell](https://stribika.github.io/2015/01/04/secure-secure-shell.html)
 - [shell-functools](https://github.com/sharkdp/shell-functools)
 - [scsh](https://scsh.net/)
 - [shellcheck.net](https://www.shellcheck.net/)
-- [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
-- [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
 - [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
 - [secrets of TTY](https://www.linusakesson.net/programming/tty/index.php)
-- [Bash scripting cheatsheet](https://devhints.io/bash)
 - [scripts common](https://gitlab.com/bertrand-benoit/scripts-common)
 - [cosh](https://github.com/tomhrr/cosh)
-- [devops bash scripts](https://github.com/HariSekhon/DevOps-Bash-tools)
 - [the art of command line](https://github.com/jlevy/the-art-of-command-line?utm_source=tldrnewsletter)
 - [command line interface guidelines](https://clig.dev/?utm_source=tldrnewsletter) (source: tldr)
 - [neofetch - all about your computer](rew install neofetch)
@@ -455,6 +450,17 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - `du | sort -n`
 - `nc`
 - `apropos`
+
+#### bash
+- [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
+- [Bash Declare](https://www.linuxjournal.com/content/bash-declare-statement)
+- [Bash scripting cheatsheet](https://devhints.io/bash)
+- [devops bash scripts](https://github.com/HariSekhon/DevOps-Bash-tools)
+
+#### fish
+- [fish](https://fishshell.com/)
+- [fish for bash users](https://fishshell.com/docs/current/fish_for_bash_users.html)
+
 - [Wagner's ssh hints](https://www.wagner.pp.ru/fossil/advice/doc/trunk/ssh.md)
 - [Running rsync as a daemon](https://www.jveweb.net/en/archives/2011/01/running-rsync-as-a-daemon.html)
 - [J.Carlson, Embedded Linux](https://jaycarlson.net/embedded-linux/)
