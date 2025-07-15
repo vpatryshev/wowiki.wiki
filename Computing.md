@@ -320,6 +320,7 @@
 - [Forth links, by ChristopherA](https://gist.github.com/ChristopherA/a714980ee4fd6c8493ec0d85522bedad)
 - [
 Small-step operational semantics of Forth in Coq ](https://gist.github.com/siraben/4361eca01cb0395cfa3c993e0dd380f3)
+- [Forsp: A Forth+Lisp Hybrid Lambda Calculus Language](https://xorvoid.com/forsp.html)
 
 ### Gleam
 - [FAQ](https://gleam.run/frequently-asked-questions/)
