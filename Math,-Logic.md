@@ -30,6 +30,12 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Probability Theory as Extended Logic](https://bayes.wustl.edu/)
 - [José Alonzo, Cuaderno de Investigación en Lógica Computacional](https://jaalonso.github.io/vestigium/posts/2024/07/29-lecturas_compartidas_el_28-jul-24/)
 - [Куклев, Новые Основания](https://akuklev.github.io/HOCC/nf?fbclid=IwY2xjawEZom1leHRuA2FlbQIxMQABHXsBSco42Z6Ol65RgINKhDZiQDbekF47M4smu69NvhNABZzYqq6SXorMqQ_aem_kfNA4MbNUCPpB-DAVjm7fQ)
+- [Cambridge Notes](http://dec41.user.srcf.net/notes/)
+  There are currently
+
+    4266 pages of notes
+    204847 lines of source code
+    1610863 words in the source code
 
 ## Toposes
 - [A.Joyal, Topos Theory, youtube](https://www.youtube.com/watch?v=Ro8KoFFdtS4&t=1631s)
@@ -145,6 +151,7 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 - [Riehl, Categories in Context](https://math.jhu.edu/~eriehl/context.pdf)
 - [Paranatural Category Theory](https://arxiv.org/pdf/2307.09289.pdf)
 - [Fixpoint in Computer Science (including Uustalo's paper on fixpoints and Yoneda Lemma for dinaturals](https://hal.science/hal-00512377/document)
+- [Pi-calculus via presheaves](http://homepages.inf.ed.ac.uk/stark/freamp-qmul-slides.pdf)
 
 ## Type Theory
 - [Type Theory and Applications](https://metatheorem.org/includes/pubs/comp.pdf)
