@@ -79,6 +79,7 @@ the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-i
 - [Theory of Objects](https://ncatlab.org/nlab/show/theory+of+objects)
 [Geometric Model Theory](http://www.emis.de/journals/DMJDMV/xvol-icm/00/Hrushovski.MAN.ps.gz) - hard reading, manifolds, algebraic geometry
 [Model Theory and Category Theory](https://dialinf.wordpress.com/2008/07/29/model-theory-and-category-theory/) - high level, but easy reading
+[Terence Tao, The equational theories project](https://terrytao.wordpress.com/2024/10/12/the-equational-theories-project-a-brief-tour/) [github](https://github.com/teorth/equational_theories)
 
 ## Sets
 - [algebraic set theory (references)](http://www.phil.cmu.edu/projects/ast)
