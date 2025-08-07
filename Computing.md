@@ -9,7 +9,6 @@
 - [Alexandru Nedelcu's bookmarklets](https://alexn.org/wiki/bookmarklets/)
 
 ## General
-- [math cheat sheet](https://www.tug.org/texshowcase/cheat.pdf)
 - [IEEE bits for "real" numbers](https://www.h-schmidt.net/FloatConverter/IEEE754.html)
 - [Sourcegraph, search through code](sourcegraph.com)xfcli
 - [Top 24 Programming Errors](https://www.sans.org/top25-software-errors/)
@@ -310,6 +309,9 @@
 ### Dhall (aka System F)
 - [dhall-lang.org](https://dhall-lang.org/)
 - [system F evaluator](https://crypto.stanford.edu/~blynn/lambda/systemf.html)
+
+## Encryption
+- [[Deniable Encryption](https://ayende.com/blog/200993-C/deniable-encryption)
 
 ### Egison
 - [Egison Programming Language](https://www.egison.org/)
