@@ -454,6 +454,8 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - `du | sort -n`
 - `nc`
 - `apropos`
+- `dig @ch.at "what is life" TXT +short` - free request via DNS
+- [table of special terminal characters](https://mega.nz/folder/xeZFkCKL#AP3zWno3Qg7K4mlXunjmBQ)
 
 #### bash
 - [Bash-Lambda](https://github.com/spencertipping/bash-lambda)
