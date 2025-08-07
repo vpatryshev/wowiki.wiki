@@ -169,6 +169,7 @@
 - [QSV - cli for CSV](https://github.com/jqnatividad/qsv?utm_source=tldrnewsletter)
 - [fast data compression library](https://github.com/facebook/zstd)
 - [Coded Character Sets, History and Development](https://archive.org/details/mackenzie-coded-char-sets/mode/2up)
+- [State of databases](https://stateofdb.com/databases?utm_source=tldrnewsletter)
 
 ## internets
 - [Privaxy is a MITM HTTP(s) proxy](https://github.com/Barre/privaxy)
