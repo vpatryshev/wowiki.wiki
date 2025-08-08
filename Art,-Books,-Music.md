@@ -39,6 +39,7 @@
 - [Прогулки по улицам Санкт-Петербурга](https://alfa-delta.livejournal.com/18478.html)
 - [1000 free audiobooks](http://www.openculture.com/freeaudiobooks)
 - [HHGTG, аудио в переводе Печкина](https://mega.nz/folder/xeZFkCKL#AP3zWno3Qg7K4mlXunjmBQ)
+-   [и ещё части](https://smpechkin.org/x/smp/xlat/Adams_D/H2G2G/3/da_h2g2g3.html#gsc.tab=0)
 - [радиоспектакли](https://yadi.sk/d/9ZZVI48R3Si5Ah)
 - [An Introduction to Indian Philosophy]()https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc
 - [list of the greatest books](https://thegreatestbooks.org/)
