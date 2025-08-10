@@ -48,6 +48,11 @@
 - [github](https://github.com/propensive/fury)
 - [Jon talk at ScalaBay](https://www.youtube.com/embed/o_8uw6BCliU)
 - [soundness.dev](https://soundness.dev/)
+- [invariant.blog:](https://invariant.blog/)
+  - [Effective Error Handling](https://invariant.blog/error-handling/)
+  - [A Manifesto for Error Management](https://invariant.blog/error-handling-2)
+  - [Migrating to Safety](https://invariant.blog/error-handling-3/)
+  - [The Mechanics of Mitigation](https://invariant.blog/error-handling-4)
 
 ## types
 - [Generalized Type Constraints in Scala](https://blog.bruchez.name/2015/11/generalized-type-constraints-in-scala.html)
