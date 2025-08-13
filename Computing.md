@@ -438,6 +438,7 @@ Small-step operational semantics of Forth in Coq ](https://gist.github.com/sirab
 - [shell-functools](https://github.com/sharkdp/shell-functools)
 - [scsh](https://scsh.net/)
 - [shellcheck.net](https://www.shellcheck.net/)
+- [Marta - a file manager for Mac](https://marta.sh/)
 - [Vakulenko's cheat sheet](https://sergev.org/text/linux-cli)
 - [secrets of TTY](https://www.linusakesson.net/programming/tty/index.php)
 - [scripts common](https://gitlab.com/bertrand-benoit/scripts-common)
