@@ -10,6 +10,7 @@
 
 ## General
 - [IEEE bits for "real" numbers](https://www.h-schmidt.net/FloatConverter/IEEE754.html)
+- [HTML, PDF etc converter to .md](https://github.com/microsoft/markitdown)
 - [Sourcegraph, search through code](sourcegraph.com)xfcli
 - [Top 24 Programming Errors](https://www.sans.org/top25-software-errors/)
 - [Шэнь, Программирование](https://www.mccme.ru/free-books/shen/shen-progbook.pdf)
