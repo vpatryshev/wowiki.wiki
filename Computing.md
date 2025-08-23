@@ -35,6 +35,7 @@
 - [download videos from youtube](https://github.com/ytdl-org/youtube-dl); `sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl sudo chmod a+rx /usr/local/bin/youtube-dl`
 - [Eaton Phil's 'consensus resources'](https://eatonphil.com/consensus.html)
 - [From Continuation Passing Style to Krivine’s Abstract Machine](https://www.mscs.dal.ca/~selinger/papers/krivine.pdf)
+- [Traps for developers](https://qouteall.fun/qouteall-blog/2025/Traps%20to%20Developers?utm_source=tldrnewsletter)
 
 ## Popularity charts
 - [Github's Octoverse](https://github.blog/news-insights/research/the-state-of-open-source-and-ai/)
