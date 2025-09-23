@@ -255,6 +255,7 @@
 - [How Core Git Developers Configure Git](https://blog.gitbutler.com/how-git-core-devs-configure-git/?utm_source=tldrnewsletter)
 - [structure your components in git](https://github.com/goldbergyoni/nodebestpractices/blob/master/sections/projectstructre/breakintcomponents.md)
 - [GitTorrent](https://blog.printf.net/articles/2015/05/29/announcing-gittorrent-a-decentralized-github/)
+- [Git for Large Files](https://git-lfs.com/)
 
 
 ## DB
@@ -314,7 +315,8 @@
 - [system F evaluator](https://crypto.stanford.edu/~blynn/lambda/systemf.html)
 
 ## Encryption
-- [[Deniable Encryption](https://ayende.com/blog/200993-C/deniable-encryption)
+- [Deniable Encryption](https://ayende.com/blog/200993-C/deniable-encryption)
+- [Blog on Deniable encryption](https://ayende.com/blog/200993-C/deniable-encryption?utm_source=tldrnewsletter)
 
 ### Egison
 - [Egison Programming Language](https://www.egison.org/)
