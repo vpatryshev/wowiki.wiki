@@ -6,7 +6,6 @@ Concurrent Functional Programs
 - [Uli Furbach, Logic for Computer Scientists](https://en.wikibooks.org/wiki/Logic_for_Computer_Scientists)
 - [Valeria de Paiva, Encyclopedia](https://github.com/vcvpaiva/Encyclopedia)
 - [Valeria de Paiva, Dialectica Categories](https://github.com/vcvpaiva/DialecticaCategories)
-- [Intro to Indian Philosophy](https://stories.audible.com/pdp/B07DCXYK3V?ref=adbl_ent_anon_pdp_pdp_plc)
 - [Paul Downen and Zena. M. Ariola, "A Tutorial on Computational Classical Logic and
 the Sequent Calculus"](https://ix.cs.uoregon.edu/~pdownen/publications/sequent-intro.pdf)
 - [Anel, "Ambiguity in Math" (video)](https://www.youtube.com/watch?v=MTG2CGJMvaU)
