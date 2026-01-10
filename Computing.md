@@ -301,6 +301,9 @@
 ### Agda
 - [рекурсия (статья на хабре)](https://habr.com/ru/post/521100/)
 
+### Algol-60
+- [Four articles going deep into Algol-60](http://homepages.cs.ncl.ac.uk/cliff.jones/publications/OCRd/)
+
 ### APL
 - [getting started with APL](https://www.sacrideo.us/getting-started-with-apl/)
 
