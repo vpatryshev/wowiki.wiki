@@ -166,6 +166,30 @@ classes"](http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf)
 ## Optics
 - [Profunctor optics, a categorical update, by Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Emily Pillmore, and Mario Rom´an](https://arxiv.org/pdf/2001.07488v1.pdf)
 
+i
+## Lambda
+- [Federico Aschieri, Francesco A. Genco, ⅋ means Parallel: Multiplicative Linear Logic Proofs as
+Concurrent Functional Programs)
+- [Xiaojuan Cai, Yuxi Fu, The λ-calculus in the π-calculus](http://basics.sjtu.edu.cn/~yuxi/papers/Lambda_in_Pi.pdf)
+- [Barendregt, Lambda Calculus (pdf)](https://ttic.uchicago.edu/~dreyer/course/papers/barendregt.pdf)
+- [Барендрегт, Ламбда-исчисление (пдф)](http://inis.jinr.ru/sl/vol2/Mathematics/%D0%9C%D0%B0%D1%82.%D0%BB%D0%BE%D0%B3%D0%B8%D0%BA%D0%B0/%D0%91%D0%B0%D1%80%D0%B5%D0%BD%D0%B4%D1%80%D0%B5%D0%B3%D1%82,_%D0%9B%D0%B0%D0%BC%D0%B1%D0%B4%D0%B0-%D0%B8%D1%81%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5,1985.pdf)
+- [History of Lambda-calculus and Combinatory Logic](http://www.users.waitrose.com/~hindley/SomePapers_PDFs/2006CarHin,HistlamRp.pdf)
+- [Lambda for dummies](http://palmstroem.blogspot.com/2012/05/lambda-calculus-for-absolute-dummies.html?m=1&goback=.gde_41001_member_5796825318920589312#%21)
+- [Y-combinator](https://medium.com/@ayanonagon/the-y-combinator-no-not-that-one-7268d8d9c46)
+- [Augustss, "Lambda, polymorphic lambda, etc"](http://augustss.blogspot.com/2007/10/simpler-easier-in-recent-paper-simply.html)
+- [Linear Lambda Calculus](http://oleg.fi/gists/posts/2019-06-26-linear-church-encodings.html)
+- [Mogensen-Scott encoding](https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding)
+- [A Theory of Changes for Higher-Order Languages - Incrementalizing λ-Calculi by Static Differentiation](https://arxiv.org/abs/1312.0658)
+- [Fokkinga, Data Type Laws without Signatures](https://maartenfokkinga.github.io/utwente/mmf91h.pdf)
+- [Visual Lambda](https://bntr.itch.io/visual-lambda)
+
+### Some Combinators
+- <code>ι = λf.((fS)K)</code>
+- <code>C = λfλgλx f(gx)</code> // just composition
+- <code>L = λxλf = f x x</code> // lifting (?)
+- <code>S = λcLc</code> // e.g.
+
+
 ## General Math
 - [Patryshev, brief course in modern math](https://gumroad.com/l/lcbk02)
 - [Lehman, Leighton, Meyer, Mathematics for Computer Science (987 pages)](https://courses.csail.mit.edu/6.042/spring17/mcs.pdf), or [here](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), or [here](http://www.dave-reed.com/csc321.F13/LehmanLeightonMeyer.pdf)
