@@ -28,6 +28,7 @@ On the chlorinator controller, click "salinity" button, and you will see the num
 You will need 1 lb of salt per 1000 gl of water per 100 ppm.
 That is, to raise salinity from 2500 to 2600 for my pool of 26k gl, I need 3 bags of salt, preferably from Walmart (cheaper and nicer).
 How often, depends on mysterious factors. Where does sodium go, no clue. Chlorine goes up in the air.
+My chlorinator is RJ-45, from <a href="https://www.circupool.com/operation--support-guides--rj-series.html">Circupool</a>, the user manual is at <a href="">this address</a>.
 
 #### Chemistry
 There are test strips sold in Lowe's. Put one strip into water (1 foot deep), pull it out, and use Clorox pool phone app to check the chemistry. Ignore "stabilizer", we don't need it for salt water. I don't see why we should care about hardness.
