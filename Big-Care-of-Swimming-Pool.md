@@ -87,3 +87,5 @@ Water evaporates, it may also leak mysteriously. Rains adds water. But we have t
 
 ## Replacing the bulb in pool light
 [video](https://www.youtube.com/watch?v=lwontvkxz2c&t=560s)
+
+Also, my pool is 26000 gallons
